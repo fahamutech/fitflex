@@ -1,6 +1,6 @@
 # Partner Monetisation — P4b.1 requirements traceability
 
-Opened 2026-12-03; closed for P4b.1 the same day. Covers Instructions 1 to 4. The **Status** column is the final status after the P4b.1 implementation (backend commit 2d5dcb7, portal commit 5317486); the *Existing* and *Missing* columns are kept as written before the work started, so the starting point stays visible.
+Opened 2026-12-03; closed for P4b.1 the same day. Covers Instructions 1 to 4. The **Status** column is the final status after the P4b.1 implementation (backend commit 2d5dcb7, merged as 40366e4; portal commits 5317486 and 4f5c36e, merged as 75dce15); the *Existing* and *Missing* columns are kept as written before the work started, so the starting point stays visible.
 
 P4b and P4b.1 are on pull requests fitflex-functions#399 and fitflex-portal#276 (branch `feat/partner-addons-p4b-1203` in both). Merge and CI status: see the completion report.
 
@@ -299,7 +299,7 @@ All amounts are test amounts in this phase. "Invoiced" uses issued, non-void inv
 | 33 | Maker-checker remains effective | own request, own draft, wrong area all refused (P4b test; extension test) | met |
 | 34 | Cache invalidation works | cache primed, payment approved, next answer has the add-on | met |
 | 35 | Backend regression passes | local whole suite 4,358 of 4,358; CI Backend Tests pass on 2d5dcb7 | met |
-| 36 | Portal build and regression pass | local: build pass, 28 browser tests pass, switch-off run pass. CI: build and commercial job pass; the general shards were still running when this was written | met locally; CI pending |
+| 36 | Portal build and regression pass | local: build pass, 28 browser tests pass, switch-off run pass. CI: all six jobs pass on 4f5c36e; merged as 75dce15 | met |
 | 37 | Relevant mobile regression passes | whole suite on release-candidate 771ddaf: 4,922 passed, 1 skipped, 0 failed (no mobile code changed) | met |
 | 38 | Commercial CI job passes against a compatible backend | portal#276 job "commercial centre, real backend" pass against the backend branch of the same name | met |
 | 39 | No real partner charged or restricted | test-only database checks; enforcement capped at shadow; flags off | met |
