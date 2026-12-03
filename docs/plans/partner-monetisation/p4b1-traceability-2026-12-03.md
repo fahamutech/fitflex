@@ -21,7 +21,7 @@ File short names: `addon-svc` = `src/services/partner-addon-service.mjs`; `addon
 | I1-5 | Prevent purchases that cannot deliver the entitlement | Planned and metered add-ons cannot be published | Refuse when the cap, a release flag that is off, or an already-unlimited value makes the benefit undeliverable | addon-svc `eligibilityFor` | reason shown | to add | — | **met** |
 | I1-6 | Verify release-candidate CI after P4 merges | functions cff7834 success; portal e35129d success | — | — | — | CI | — | **met** |
 | I1-7 | Flaky tests in the backlog | BL-30, BL-31 | — | — | — | — | — | **met** |
-| I1-8 | Mobile whole-suite run is not a clean pass | Recorded as incomplete | One clean full run | — | — | mobile suite | — | **see completion report (mobile run)** |
+| I1-8 | Mobile whole-suite run is not a clean pass | Recorded as incomplete | One clean full run | — | — | mobile suite | — | **met** (one complete run on the release-candidate commit: 4,922 passed, 1 skipped, 0 failed; no device test) |
 | I1-9 | Commit P4b foundation, draft PRs, reconciled, compatible | functions#399, portal#276, same branch name, on latest release-candidate | — | — | — | CI green | — | **met** |
 | I1-10 | Safeguards: test-only, capped at shadow, no AzamPay / settlement / commission / payout change, no usage charging, no second payment engine | All hold | — | — | — | addon-spec last test; billing-spec | — | **met** |
 | I1-11 | Keep the operational Free plan; separate Basic / Growth / Pro; no automatic migration | Free default = explicit lists (P3); `sim_*` plans are simulation-only | — | P3 migration | — | P3 specs | — | **met** |
@@ -114,7 +114,7 @@ File short names: `addon-svc` = `src/services/partner-addon-service.mjs`; `addon
 | I3-43 | Backlog: reconciliation usability | Lists and the reversal guide | Actions from each row (open invoice, raise credit), filters, counts | — | sections-revenue | e2e | — | **part (attention counts and review reasons added; no new row actions)** |
 | I3-44 | Backlog: remaining financial integration tests | P4 closure covered six workflows | Multi-line invoice, add-on discount paths, aligned renewal | — | — | to add | — | **met** |
 | I3-45 | Guided reversal reachable in the admin portal | Yes: Revenue → Reconciliation → "Reversed payments to reconcile" | — | — | sections-revenue | e2e "a reversed payment opens a guided reconciliation…" | — | **met** |
-| I3-46 | Version-control the backlog and traceability documents; no private records, credentials, secrets or database dumps | The files are in the parent repo's `docs/plans`, **not committed** | A docs pull request into the parent repo's release-candidate (proposal: `docs/plans/partner-monetisation/`); screenshots show test accounts only | parent repo | — | — | Location and whether screenshots are included (D-20) | **see completion report (docs pull request)** |
+| I3-46 | Version-control the backlog and traceability documents; no private records, credentials, secrets or database dumps | The files are in the parent repo's `docs/plans`, **not committed** | A docs pull request into the parent repo's release-candidate (proposal: `docs/plans/partner-monetisation/`); screenshots show test accounts only | parent repo | — | — | Location and whether screenshots are included (D-20) | **met** (parent repo pull request #154 into release-candidate, `docs/plans/partner-monetisation/`; not merged) |
 | I3-47 | Record backlog items that need wider scope | Section 7 | — | — | — | — | — | **met** |
 
 ---
@@ -298,10 +298,10 @@ All amounts are test amounts in this phase. "Invoiced" uses issued, non-void inv
 | 32 | Partner APIs enforce isolation | another partner: 404; staff: 403; body cannot name another account | met |
 | 33 | Maker-checker remains effective | own request, own draft, wrong area all refused (P4b test; extension test) | met |
 | 34 | Cache invalidation works | cache primed, payment approved, next answer has the add-on | met |
-| 35 | Backend regression passes | see completion report | see report |
-| 36 | Portal build and regression pass | see completion report | see report |
-| 37 | Relevant mobile regression passes | see completion report | see report |
-| 38 | Commercial CI job passes against a compatible backend | see completion report | see report |
+| 35 | Backend regression passes | local whole suite 4,358 of 4,358; CI Backend Tests pass on 2d5dcb7 | met |
+| 36 | Portal build and regression pass | local: build pass, 28 browser tests pass, switch-off run pass. CI: build and commercial job pass; the general shards were still running when this was written | met locally; CI pending |
+| 37 | Relevant mobile regression passes | whole suite on release-candidate 771ddaf: 4,922 passed, 1 skipped, 0 failed (no mobile code changed) | met |
+| 38 | Commercial CI job passes against a compatible backend | portal#276 job "commercial centre, real backend" pass against the backend branch of the same name | met |
 | 39 | No real partner charged or restricted | test-only database checks; enforcement capped at shadow; flags off | met |
 | 40 | No production deployment | nothing promoted to main, nothing deployed | met |
 

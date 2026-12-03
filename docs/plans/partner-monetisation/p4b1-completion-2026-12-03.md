@@ -4,6 +4,8 @@ Date: 2026-12-03. Phase: P4b.1 (completion of modular add-ons). Next phase P4c h
 
 Everything described here is test-only, behind switches that are off, and non-enforcing. No real partner was charged, invoiced or restricted. Nothing was promoted to `main` and nothing was deployed.
 
+**State at the time of writing:** the backend is merged into `release-candidate`. The portal pull request is ready and waits for the last four continuous-integration jobs; it is not merged. Section 24 has the detail.
+
 Related documents (same folder): requirements traceability `p4b1-traceability-2026-12-03.md`, backlog `backlog-2026-12-01.md`, P4 and P4b report `p4b-completion-2026-12-03.md`. API: `fitflex-functions/docs/partner-addons-api.md` sections 11 to 21.
 
 ---
@@ -297,9 +299,9 @@ New browser tests (`tests/e2e/partner-addons.spec.ts`): families and rules in th
 
 | Pull request | Branch → base | Commits | CI on the final commit | State |
 |---|---|---|---|---|
-| fahamutech/fitflex-functions#399 | `feat/partner-addons-p4b-1203` → `release-candidate` | 2407583 (P4b), 2d5dcb7 (P4b.1) | Backend Tests: **pass** (15m54s) | MERGE_STATE_BACKEND |
-| fahamutech/fitflex-portal#276 | `feat/partner-addons-p4b-1203` → `release-candidate` | a7ad0ca (P4b), 5317486 (P4b.1), 4f5c36e (test fix) | PORTAL_CI | MERGE_STATE_PORTAL |
-| fahamutech/fitflex (parent), documents | `docs/p4b1-1203` → `release-candidate` | DOCS_PR | documents only | open, not merged |
+| fahamutech/fitflex-functions#399 | `feat/partner-addons-p4b-1203` → `release-candidate` | 2407583 (P4b), 2d5dcb7 (P4b.1) | Backend Tests: **pass** (15m54s) | **merged** into `release-candidate` 2026-12-03 13:00 UTC (merge commit 40366e4). Not on `main` |
+| fahamutech/fitflex-portal#276 | `feat/partner-addons-p4b-1203` → `release-candidate` | a7ad0ca (P4b), 5317486 (P4b.1), 4f5c36e (test fix) | Type-check and build: **pass**. Commercial centre job (real backend, this branch): **pass**. Three general browser shards and the build-flags job: **still running when this report was written** | open, **not merged**. It is merged only after the remaining jobs pass |
+| fahamutech/fitflex (parent), documents | `docs/p4b1-1203` → `release-candidate` | pull request #154 | documents only | open, not merged |
 
 The portal's commercial job runs against the backend branch of the same name, so it tests this portal with this backend.
 
