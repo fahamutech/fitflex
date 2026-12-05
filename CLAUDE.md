@@ -64,5 +64,15 @@ planner → design-agent
   → docs-and-tracker-sync
 ```
 
+## Active specs: WhatsApp onboarding; Programmes & Nutrition
+- Two independent specs: `docs/specs/whatsapp-onboarding.md` (flag `WHATSAPP_ONBOARDING_BOT`) and `docs/specs/programmes-nutrition.md` (flags `PROGRAMMES_CATALOGUE`, `PROGRAMMES_PAID`, `NUTRITION_LOGGING`). Read each one's §2 (fit with the current codebase) before planning a slice.
+- Each spec has its own phases (W1–W3, P1–P3). Build one phase at a time and stop at each gate until the owner says it has passed. Programmes & Nutrition goes first, then the bot (owner decision D-09, 20 Nov 2026).
+- Neither spec may require the other: the bot's programme suggestion and "today's workout" only show when `PROGRAMMES_CATALOGUE` is on; WhatsApp programme reminders wait for the Communications WhatsApp channel to have a provider.
+- Extend, don't duplicate: programmes reuse `services/training/*`, `exercise-library.mjs`, `workout-service` and `member-progress`; payments reuse the AzamPay flow; outbound WhatsApp goes through the Communications module's consent and kill switch.
+- All four flags ship dormant.
+- Visit caps and Pass prices come from `fitflex-functions/src/shared/constants.mjs`, never from the spec or copy.
+- Nutrition health inputs are sensitive personal data (PDPA 2022): consent, encryption, and coverage by account deletion/anonymisation are part of done.
+- Open items in each spec's §8 block the slices they affect; ask the owner rather than guessing.
+
 ## Running RC locally
 Check out `release-candidate` in a worktree per repo. Backend: `npm test` with the CI DB env, then start against a local DB. Portal: `npm run dev`. Mobile: `flutter run -d chrome` (or `-d web-server --web-port 7357` for UAT) with `--dart-define=API_BASE=<url>` and a `.env` containing `API_BASE`. Flags stay dormant unless the PR says otherwise.
