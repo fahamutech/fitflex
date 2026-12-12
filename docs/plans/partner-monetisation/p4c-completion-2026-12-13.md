@@ -258,7 +258,7 @@ Migrations are additive: 1 new table for BL-38, 16 for usage, wider check constr
 | Portal commercial e2e (commercial, billing, add-ons, usage) against the P4c backend, fresh database | 33 passed, 1 skipped (the flag-off case, run by the general suite). Two earlier runs failed: one reused the previous run's database; one hit a race in an existing test (fixed: the partner is picked by name) |
 | Portal production build, all partner switches on | Passed |
 | Portal type check | Passed |
-| Portal CI on the portal PR | See section 30 |
+| Portal CI on portal#305 | All six jobs passed: type-check and build, three browser shards, build-flag browser run, commercial centre against the real backend |
 | Mobile | **Not re-run.** P4c changes no mobile code; last whole-suite run on release-candidate: 4,922 passed, 1 skipped (BL-39: run in two parts) |
 
 ## 25. Usage Management Centre in test mode
@@ -310,7 +310,7 @@ billing). Every admin route needs an admin with a listed scope; partner routes r
 | Repository | Pull request | State |
 |---|---|---|
 | fitflex-functions | fahamutech/fitflex-functions#411 (slice 0 195eb78 + P4c f126b21) | CI passed; **merged into `release-candidate`** 2026-12-13 (1f134cc) |
-| fitflex-portal | fahamutech/fitflex-portal#305 | Open; CI runs against backend `release-candidate` (now with P4c) |
+| fitflex-portal | fahamutech/fitflex-portal#305 (cad8e26) | CI passed (all six jobs, incl. the commercial centre against backend `release-candidate` with P4c); **merged into `release-candidate`** 2026-12-13 (83fe351) |
 | fitflex (docs) | this pull request | Open |
 
 Nothing on `main`. Nothing deployed.
