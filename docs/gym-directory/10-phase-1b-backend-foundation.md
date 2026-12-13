@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 10 Phase 1B backend foundation
 
-Phase 1B. 2026-12-13. Backend only, dormant. In functions#412 (open, not merged), closure fixes included.
+Phase 1B. 2026-12-13. Backend only, dormant. In functions#412 (merged into `release-candidate`, 70380cc), closure fixes included.
 
 ## 1. State model (D-02)
 
@@ -68,7 +68,7 @@ No public directory endpoint, page or app screen exists.
 - Corporate and insurer visits, payment start for custom passes and trainer sessions, completion of trainer sessions, and shop orders collected at a gym now go through the gate.
 - A held custom pass or trainer session stays held when a payment is applied again, is audited once, and Finance can raise its refund.
 
-## 8. M8 — database enforcement plan (not built)
+## 8. M8 — database enforcement (M8a built, M8b planned)
 
 Full plan: 17. Summary:
 

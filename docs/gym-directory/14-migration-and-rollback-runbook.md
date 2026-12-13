@@ -10,6 +10,8 @@ Phase 1. 2026-12-13. **Nothing here has been run outside isolated local database
 | `20270227090100-gym-directory-m2-metadata.cjs` (M2) | directory details; terms nullable for listings only; terms-defaults trigger | yes |
 | `20270227090200-gym-directory-m3-publication-basis.cjs` (M3) | publication basis + note/time/person | yes |
 
+M8a adds a fourth migration, `20270228090000-gym-directory-m8a-listing-guard.cjs`: functions and triggers only, no data change. Roll it back first. If listings exist, turn `GYM_DIRECTORY` off before that.
+
 ## Before
 
 1. Owner approves the release in chat (functions first, then portal/mobile if any; Phase 1 has no portal or app change).
