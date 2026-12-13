@@ -107,3 +107,25 @@ Writing these tests and reviewing the pull request found nine defects. All are f
 - AzamPay sandbox: pending, needs separate authorisation. Payment tests use mocked events.
 - Real devices, real gym QR prints.
 - The assessment on production data (not authorised).
+
+## Outstanding checks closed (2026-12-13, after M8a)
+
+Code: `release-candidate` 476bc5a plus the dispute fix (19). Isolated databases, synthetic data.
+
+| Check | How | Result |
+|---|---|---|
+| Corporate eligibility by tier | p1c C-03, C-05 | pass |
+| Corporate eligibility by named gym | p1c C-01, C-02 | pass |
+| Insurance member eligibility | p1c C-05 | pass |
+| Flutter 1.0.5 | **real app** (web build of the released version): member home, gym list, gym pages, owner home. Plan purchase and QR check-in called directly with its requests | pass |
+| Current portal (`main` 145fff5) | **real portal**: admin gym table, owner gym page, owner members, public gym page | pass |
+| Published directory listing | present in the database during the app and portal runs | shown nowhere; plan and check-in refused as `directory_only` |
+| Payment callbacks repeated or at the same time | p1e E-1 to E-3, E-7, E-9 (mocked AzamPay) | pass |
+| Refund due | p1e E-2, E-4, E-9; p1b S-23 | pass |
+| T1 to T13 | 12 | every path has a test; all pass |
+| Gym directory tests together | p1a to p1f, M8a, lifecycle | 85 of 85 pass |
+| Full regression | new database | 4491 of 4492 pass. The other is an unrelated events test that can match random ids by chance; it passed five of five reruns |
+
+### External or device-dependent: not done
+
+AzamPay sandbox and live payments; camera scanning and push on a real phone; printed QR codes in gyms; native Swahili review; anything on production beyond the read-only count of 2026-12-13.
