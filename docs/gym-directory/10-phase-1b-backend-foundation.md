@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 10 Phase 1B backend foundation
 
-Phase 1B. 2026-12-13. Backend only, dormant. In functions#412 (open, not merged), closure fixes included.
+Phase 1B. 2026-12-13. Backend only, dormant. In functions#412 (merged into `release-candidate`, 70380cc), closure fixes included.
 
 ## 1. State model (D-02)
 
