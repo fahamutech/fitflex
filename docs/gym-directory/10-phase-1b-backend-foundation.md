@@ -68,7 +68,7 @@ No public directory endpoint, page or app screen exists.
 - Corporate and insurer visits, payment start for custom passes and trainer sessions, completion of trainer sessions, and shop orders collected at a gym now go through the gate.
 - A held custom pass or trainer session stays held when a payment is applied again, is audited once, and Finance can raise its refund.
 
-## 8. M8 — database enforcement plan (not built)
+## 8. M8 — database enforcement (M8a built, M8b planned)
 
 Full plan: 17. Summary:
 

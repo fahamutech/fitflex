@@ -1,19 +1,20 @@
 # Gym Directory & Ownership Claiming — 15 Implementation progress
 
-Updated 2026-12-13 (Phase 1 closure).
+Updated 2026-12-13 (M8a).
 
 | Item | State |
 |---|---|
-| Phase 0 docs (00–07) and Phase 1 docs (08–15) | fitflex#166, open into release-candidate |
-| Phase 1A and 1B code | functions#412, open into release-candidate, CI green, not merged |
-| Closure fixes and tests | in functions#412 |
-| Closure docs (updates, 16, 17) | in fitflex#166 |
-| Full regression on the closure code | 4473 of 4473 pass |
-| M8 database enforcement | planned (17), not built |
-| Production assessment | not run; needs separate approval |
+| Phase 0 and Phase 1 docs (00–17) | fitflex#166, **merged** into release-candidate |
+| Phase 1A, 1B and closure fixes | functions#412, **merged** into release-candidate (70380cc) |
+| M8a database guard for listings | built and tested; functions#413, open |
+| M8b database guard for suspended and closed gyms | planned (17), not built |
+| Production assessment | approved; script ready, waiting for the owner to run it (below) |
+| Promotion to `main`, flags | not requested |
 | Phase 2 | not started; not authorised |
 
-Code: `fitflex-functions` worktree `.wt-fn-gym-dir-p1-1213`, branch `feat/gym-directory-p1-1213-0126`, on top of `release-candidate` 1f134cc.
+**Production assessment.** The development machine has no production database address, so the owner runs `docs/uat/gym-directory-prod-assessment-1213.sh`. It asks for the address without showing or saving it, uses a read-only session, and prints counts plus the ids of gyms to review.
+
+Code: `fitflex-functions`, branch `feat/gym-directory-m8a-1213` on top of `release-candidate` 70380cc.
 
 ## Owner decisions
 
@@ -21,9 +22,9 @@ Decided on 2026-12-13 (recorded in 08): last owner leaving, ownerless gyms, held
 
 Still needed:
 
-1. Approval to merge functions#412 and fitflex#166 into `release-candidate`.
-2. Approval to run the read-only assessment on production.
-3. M8 split (17): M8a before the first listing, M8b later. Recommended.
+1. Run the production assessment, then decide each flagged gym.
+2. Approval to merge functions#413 (M8a) into `release-candidate`.
+3. Approval to promote to `main`, after the assessment has been reviewed.
 4. When `GYM_COMMERCE_GATE` goes to `shadow` in a shared environment.
 5. Native Swahili review of the two refusal texts.
 6. Authorisation for AzamPay sandbox testing.
