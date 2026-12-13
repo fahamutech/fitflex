@@ -8,11 +8,23 @@ Updated 2026-12-13 (M8a).
 | Phase 1A, 1B and closure fixes | functions#412, **merged** into release-candidate (70380cc) |
 | M8a database guard for listings | built and tested; functions#413, open |
 | M8b database guard for suspended and closed gyms | planned (17), not built |
-| Production assessment | approved; script ready, waiting for the owner to run it (below) |
+| Production assessment | run by the owner on 2026-12-13 (below) |
 | Promotion to `main`, flags | not requested |
 | Phase 2 | not started; not authorised |
 
-**Production assessment.** The development machine has no production database address, so the owner runs `docs/uat/gym-directory-prod-assessment-1213.sh`. It asks for the address without showing or saving it, uses a read-only session, and prints counts plus the ids of gyms to review.
+**Production assessment (2026-12-13).** Run by the owner with `docs/uat/gym-directory-prod-assessment-1213.sh`: read-only, rolled back, no names or amounts read.
+
+| Finding | Gyms |
+|---|---|
+| All gyms, every one active | 19 |
+| Active with an owner | 12 |
+| Active with no owner, to review | 7 |
+| of those, with open member plans (review first) | 2: `gym_1ca47963`, `gym_e7e39bd5` |
+| of those, without open member plans | 5: `gym_098fbf85`, `gym_27fab5ac`, `gym_7826b01f`, `gym_8c3afcba`, `gym_9337ceb8` |
+| Owner never verified by KYC (joined before 2026-09-28, exempt) | 9 |
+| Unknown status, or an owner account linked to a missing gym | 0 |
+
+Two owner accounts have no gym. Phase 1 keeps the seven gyms trading and flags them. They would only be refused if `GYM_COMMERCE_GATE` is set to `enforce`, so decide each one before that.
 
 Code: `fitflex-functions`, branch `feat/gym-directory-m8a-1213` on top of `release-candidate` 70380cc.
 
@@ -22,7 +34,7 @@ Decided on 2026-12-13 (recorded in 08): last owner leaving, ownerless gyms, held
 
 Still needed:
 
-1. Run the production assessment, then decide each flagged gym.
+1. Decide each of the seven gyms with no owner: link an owner, or suspend.
 2. Approval to merge functions#413 (M8a) into `release-candidate`.
 3. Approval to promote to `main`, after the assessment has been reviewed.
 4. When `GYM_COMMERCE_GATE` goes to `shadow` in a shared environment.

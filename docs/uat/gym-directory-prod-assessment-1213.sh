@@ -14,7 +14,7 @@ case "$URL" in
   *) echo "That does not look like a Postgres address. Nothing was run."; exit 1 ;;
 esac
 case "$URL" in
-  *@localhost*|*@127.0.0.1*) [ "${ALLOW_LOCAL_TEST:-0}" = 1 ] || { echo "That is a database on this computer, not production. Nothing was run."; exit 1; } ;;
+  *@localhost*|*@127.0.0.1*|*://localhost*|*://127.0.0.1*|*://\[::1\]*|*@\[::1\]*|*:///*) [ "${ALLOW_LOCAL_TEST:-0}" = 1 ] || { echo "That is a database on this computer, not production. Nothing was run."; exit 1; } ;;
 esac
 cd "$CODE" || exit 1
 TMP=$(mktemp) || exit 1
