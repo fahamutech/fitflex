@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 09 Phase 1A safety fixes
 
-Phase 1A. 2026-12-13. Backend only (`fitflex-functions`, branch `feat/gym-directory-p1-1213-0126`, rebased onto `release-candidate` 1f134cc). Not committed, not merged.
+Phase 1A. 2026-12-13. Backend only (`fitflex-functions`, branch `feat/gym-directory-p1-1213-0126`, rebased onto `release-candidate` 1f134cc). In functions#412 (open, not merged), closure fixes below included.
 
 ## R-01 — Gym ids could collide and a create could overwrite another gym
 
@@ -41,6 +41,11 @@ Phase 1A. 2026-12-13. Backend only (`fitflex-functions`, branch `feat/gym-direct
 
 **Tests.** R-05 ×1 covering every route with a QR issued before the suspension.
 
+## Closure fixes (2026-12-13)
+
+- **R-03 widened.** Before, only an owner removing their own gym suspended it. Now an admin deleting or unlinking the last owner, and an owner deleting their account, do the same: the gym is suspended, unlisted, flagged, audited once (`gym_suspended_last_owner_left`) and keeps its history. Handing the gym to a new owner first never interrupts it.
+- **Admin unlink of the only gym.** Sending an empty gym list left the old `gymId` on the account. An empty list now removes it. The current portal form requires at least one gym, so this only affected direct calls.
+
 ## Result
 
-13/13 new tests pass. Older specs updated for intended changes: `partner-media` (owner removal outcome), `member-scan-url-form` (entrance QR now awaited), `owner-trainer-link-consent` (its stand-in gym service gained `insertNewGym`). Full suite: see 13.
+15/15 tests pass (13 original, 2 added in closure). Older specs updated for intended changes: `partner-media` (owner removal outcome), `member-scan-url-form` (entrance QR now awaited), `owner-trainer-link-consent` (its stand-in gym service gained `insertNewGym`). Full suite: see 13.

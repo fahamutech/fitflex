@@ -39,6 +39,25 @@ SELECT status, "commercialStatus", "ownershipStatus", "ownerReviewRequired", COU
 - Plans held as `fulfilment_held` stay held (older code treats them as not active).
 - Code rollback: redeploy the previous `release-candidate`/`main` build. The Phase 1 code requires M1–M3; old code runs on either schema.
 
+## Closure rehearsal (2026-12-13)
+
+Run on an isolated database with rows shaped like live ones: up, down three times, up again.
+
+| Checked | Result |
+|---|---|
+| Active gyms with and without an owner | stayed active; ownerless ones flagged |
+| Pending, inactive, suspended | onboarding, suspended, suspended; old status kept |
+| Unknown status value | became `inactive` and flagged |
+| Gym ids, older columns, plans, visits and invoices | unchanged |
+| After rollback | no new column or trigger left; the listing has status `listed`, so older code never sells there |
+| After applying again | the listing is a directory record with no price, tier or commission |
+
+Known limits:
+- An unknown old status is rewritten to `inactive`. Rolling back does not restore the old word; it is kept in `commercialStatusReason` until then.
+- Pending gyms get publication basis `partner_agreement`.
+- After a rollback, an admin using older code could set a listing active by hand. Turn `GYM_DIRECTORY` off and remove listings before rolling back.
+- The rehearsal used synthetic rows. Production counts are unknown.
+
 ## Flags
 
 | Flag | Default | Effect |

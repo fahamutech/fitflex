@@ -23,6 +23,18 @@ Phase 1. 2026-12-13. Recorded from the owner's Phase 1 authorisation (chat, 2026
 | Q-11 | Disputes ≠ suspensions; confirmed suspension blocks new sales and check-ins; temporarily closed: no new sales/visits; permanently closed: no transactions; history kept; paid entitlements not auto-cancelled | Gate rules in 12. `disputed` never refuses. Suspending/closing changes no plan, visit, invoice or payout. A payment that arrives after a suspension is held, not activated, and marked refund-due |
 | Q-18 | Directory listings counted separately; partner/finance/corporate figures not inflated | Finance usage and period reports, B2B benefit gym lists and pass tier lists exclude never-commercial gyms (`countsAsPartner`) |
 
+## Owner decisions at Phase 1 closure (2026-12-13)
+
+| # | Decision | Applied as |
+|---|---|---|
+| 1 | Removing the last owner suspends commercial operations and keeps history | Now applied to every way an owner can go: their own removal, admin removal, admin unlinking, account deletion |
+| 2 | Active ownerless gyms are reviewed one by one after a separately authorised production assessment | Flagged only; nothing changed automatically |
+| 3 | Held payments are refunded manually by Finance/Operations, internal target 2 working days | Refund due recorded once; Finance can raise the refund for plans, custom passes and trainer sessions |
+| 4 | Keep `GYM_COMMERCE_GATE` with off / shadow / enforce | Unchanged |
+| 5 | Directory-only restrictions apply in every mode | Tested in all three modes |
+| 6 | M8 implemented and tested before listings enter shared environments | Plan in 17; not built |
+| 7 | Ownership transfer and refund management screens are separate future work | Not started |
+
 ## Interpretations made in Phase 1 [interpretation]
 
 1. **Last owner leaves (R-03).** The gym is kept with all its records and its commercial state becomes `suspended` (reason `owner_removed_pending_admin_review`) until an admin decides. Before Phase 1 the same action deleted the gym and, through cascades, its visits and invoices. Members' paid plans are kept but they cannot check in there meanwhile. Alternative the owner may prefer: keep it active with `ownerReviewRequired` (members keep checking in). See 15 §Decisions.

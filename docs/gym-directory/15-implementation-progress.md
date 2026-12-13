@@ -1,32 +1,36 @@
 # Gym Directory & Ownership Claiming — 15 Implementation progress
 
-Updated 2026-12-13.
+Updated 2026-12-13 (Phase 1 closure).
 
 | Item | State |
 |---|---|
-| Phase 0 assessment docs (00–07) | fitflex#166 open into release-candidate |
-| Phase 1A R-01, R-03, R-04, R-05 | built + tested locally; **not committed** |
-| Phase 1B M1–M3, gate, flags, admin tools, assessment script | built + tested locally; **not committed** |
-| Docs 08–15 | written in the Phase 0 docs worktree; **not committed** |
-| Full-suite regression on the final code | 4407 / 4407 pass on a fresh isolated DB |
-| Commit / PR into release-candidate | waiting for owner approval |
-| Production assessment run | waiting for owner approval |
-| Phase 2 (claims, admin directory UI) | not started — not authorised in this session |
+| Phase 0 docs (00–07) and Phase 1 docs (08–15) | fitflex#166, open into release-candidate |
+| Phase 1A and 1B code | functions#412, open into release-candidate, CI green, not merged |
+| Closure fixes and tests | in functions#412 |
+| Closure docs (updates, 16, 17) | in fitflex#166 |
+| Full regression on the closure code | 4473 of 4473 pass |
+| M8 database enforcement | planned (17), not built |
+| Production assessment | not run; needs separate approval |
+| Phase 2 | not started; not authorised |
 
-Code: `fitflex-functions` worktree `.wt-fn-gym-dir-p1-1213`, branch `feat/gym-directory-p1-1213-0126`, rebased onto `release-candidate` 1f134cc.
+Code: `fitflex-functions` worktree `.wt-fn-gym-dir-p1-1213`, branch `feat/gym-directory-p1-1213-0126`, on top of `release-candidate` 1f134cc.
 
-## Decisions needed from the owner
+## Owner decisions
 
-1. **Last owner leaves a trading gym**: suspend until an admin decides (built), or keep it trading with a review flag?
-2. **Ownerless active gyms** (flagged by the backfill): which to keep, give an owner, or suspend — after the production assessment.
-3. **Payments that arrive after a gym is suspended**: refund-due is recorded, the refund itself is manual today. Who processes it, and within what time?
-4. **When to turn `GYM_COMMERCE_GATE` to `shadow`** in a shared environment, and whether `enforce` is wanted at all for ownerless gyms.
-5. **M8 database enforcement**: build it before the first listing is created in a shared environment, or rely on the application rules?
-6. Swahili: native review of the two refusal texts (one is the owner-supplied draft, one a `[SW-DRAFT]` placeholder).
+Decided on 2026-12-13 (recorded in 08): last owner leaving, ownerless gyms, held payments, gate modes, mandatory rules, M8 timing, transfer and refund screens.
+
+Still needed:
+
+1. Approval to merge functions#412 and fitflex#166 into `release-candidate`.
+2. Approval to run the read-only assessment on production.
+3. M8 split (17): M8a before the first listing, M8b later. Recommended.
+4. When `GYM_COMMERCE_GATE` goes to `shadow` in a shared environment.
+5. Native Swahili review of the two refusal texts.
+6. Authorisation for AzamPay sandbox testing.
 
 ## Known gaps to keep in view
 
-- Flags stay off; nothing customer-facing changes until the owner turns something on.
-- Legal: publishing listings without the gym's consent (Q-01) still needs Tanzanian counsel; legal texts remain drafts pending counsel.
-- Vendor and trainer settlement status is as before (unchanged by this work).
-- Flutter and portal were not run against this backend.
+- All flags stay off.
+- Publishing a listing without the gym's consent (Q-01) still needs Tanzanian counsel; legal texts remain drafts.
+- Trainer and vendor settlement exists but payouts are still made by hand.
+- Finance has no worklist for held payments yet; they are found through the audit log.

@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 10 Phase 1B backend foundation
 
-Phase 1B. 2026-12-13. Backend only, dormant. Not committed, not merged.
+Phase 1B. 2026-12-13. Backend only, dormant. In functions#412 (open, not merged), closure fixes included.
 
 ## 1. State model (D-02)
 
@@ -61,6 +61,15 @@ No public directory endpoint, page or app screen exists.
 - Admin form: cannot edit a listing (`409 directory_listing_not_editable_here`) — it would otherwise add placeholder prices and an active status.
 - Caches: every awaited write to a gym re-reads the row, so the in-memory copy holds what the database derived; the gate reads the database itself.
 
-## 7. M8 — database enforcement plan (not built)
+## 7. Closure fixes (2026-12-13)
 
-Phase 1 enforcement is in the application (gate + trigger-derived status). M8 would add database triggers that refuse inserts of `Checkin`, `Subscription` (gym-bound), `GymPassPurchase`, `TrainerBooking` and gym-bound `PaymentRequest` rows for a gym whose `commercialStatus` is not `active` or that is closed, with history writes (settlement, refunds, voids, admin corrections) exempt by column whitelist. Order: run the gate in `shadow` in a shared environment, review the log with the owner, then ship M8 as its own release with a one-step rollback (drop the triggers). It must be in place, or the gate's mandatory rules confirmed live, **before the first listing is created in any shared environment** — the mandatory rules are already effective in every mode today.
+- `publicationBasis` no longer has a fixed default. A trigger sets `partner_agreement` for commercial gyms and `none` for listings, so rows written by older code are right.
+- `GET /admin/gyms` leaves directory records out unless `?directory=include` is sent. The current portal would have shown them as "Active".
+- Corporate and insurer visits, payment start for custom passes and trainer sessions, completion of trainer sessions, and shop orders collected at a gym now go through the gate.
+- A held custom pass or trainer session stays held when a payment is applied again, is audited once, and Finance can raise its refund.
+
+## 8. M8 — database enforcement plan (not built)
+
+Full plan: 17. Summary:
+
+Phase 1 enforcement is in the application (gate + trigger-derived status). M8 would add database triggers that refuse inserts of `Checkin`, `Subscription` (gym-bound), `GymPassPurchase`, `TrainerBooking` and gym-bound `PaymentRequest` rows for a gym whose `commercialStatus` is not `active` or that is closed, with history writes (settlement, refunds, voids, admin corrections) exempt by column whitelist. Order: run the gate in `shadow` in a shared environment, review the log with the owner, then ship M8 as its own release with a one-step rollback (drop the triggers). It must be implemented and tested **before the first listing is created in any shared environment** (owner decision 6). The mandatory rules are effective in the application in every mode today.

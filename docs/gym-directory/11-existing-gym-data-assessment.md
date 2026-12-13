@@ -34,6 +34,10 @@ FITFLEX_USE_CI_DB=1 node scripts/gym-directory-assessment.mjs --ids      # + gym
 | Owner accounts linked to missing gyms / gymId not in gymIds [REVIEW] | Broken links | unchanged | data fix |
 | After 1B: ownership_status_drift, directory_listing_with_partner_history [REVIEW] | Sync drift, impossible combinations | — | investigate |
 
+## Reviewed again at closure
+
+Confirmed: read-only transaction that is always rolled back; refuses a database that does not look like a test database unless `--i-have-approval` is given; counts only by default; `--ids` prints ids for [REVIEW] categories only. Still not run on production.
+
 ## Result on the isolated CI database (synthetic data left by test runs)
 
 `fitflex_ci_gymdir_1`, 42 gyms: 18 active_with_owner, 21 active_without_owner (all flagged), 2 active_all_owner_accounts_suspended, 3 suspended, 2 hidden, 4 with history, 0 broken owner links. These are test rows, not real gyms. The production numbers are unknown until the owner approves a run.

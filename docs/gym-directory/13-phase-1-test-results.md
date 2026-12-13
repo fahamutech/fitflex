@@ -13,6 +13,40 @@ Phase 1. 2026-12-13. All runs on isolated local CI databases (`fitflex_ci_gymdir
 | Older specs touching gyms, check-ins, owners, KYC, media (42 files, mid-build) | fitflex_ci_gymdir_1 | 488 / 488 after 2 intended expectation updates |
 | Migration up → down ×3 → up with synthetic rows | fitflex_ci_gymdir_mig | identical state after the round trip; no columns, triggers or constraints left after down; old defaults restored |
 
+## Closure runs (2026-12-13)
+
+| Run | Database | Result |
+|---|---|---|
+| Full suite, final closure code, brand-new database | fitflex_ci_gymdir_7 | **4473 of 4473 pass** |
+| Phase 1 specs only (p1a to p1f) | fitflex_ci_gymdir_5 | 68 / 68 pass |
+| Migration rehearsal with rows shaped like live ones | fitflex_ci_gymdir_mig2 | pass (14) |
+| Flutter 1.0.5 and the current portal against the local backend | fitflex_ci_gymdir_uat | pass (16) |
+
+### Why the totals differ
+
+| Code | Tests | Difference |
+|---|---|---|
+| `release-candidate` 60ec4e4 (first baseline) | 4374 | — |
+| Phase 1 on that baseline | 4407 | +33 new |
+| `release-candidate` 1f134cc (after another team's P4c merge) | 4405 | +31 from that merge |
+| Phase 1 rebased on it (functions#412) | 4438 | +33, the same 33 |
+| Closure code | 4473 | +35 new |
+
+No test was removed, skipped or renamed. Four older specs had expectations changed for intended behaviour (listed below).
+
+### Closure specs
+
+| Spec | Tests | Covers |
+|---|---|---|
+| p1a (2 added) | 15 | last owner removed by an admin or by account deletion; handover without interruption |
+| p1b | 20 | unchanged |
+| p1c corporate | 7 | employee and insurer benefits by gym, by tier and "all gyms" |
+| p1d paths | 8 | one test per commercial path in every gym state, shop pickup included |
+| p1e payments | 12 | success, duplicate, late, suspended, refund; plans, custom passes, trainer sessions. Mocked AzamPay events |
+| p1f older clients | 6 | requests and responses the 1.0.5 app and the current portal use |
+
+Writing these tests and reviewing the pull request found nine defects. All are fixed (16).
+
 ## New scenarios
 
 | # | Scenario | Spec | Result |
@@ -36,7 +70,7 @@ Phase 1. 2026-12-13. All runs on isolated local CI databases (`fitflex_ci_gymdir
 | S-21 | Direct API bypass with a listing id | p1b | pass |
 | S-22 | Old QR after suspension | p1a R-05 | pass |
 | S-23 | Payment callback after suspension; replay | p1b | pass |
-| S-24 | Corporate benefits exclude listings | code path in `b2b-program-service.checkProviders`; **NOT VERIFIED by a dedicated test** (internal function; existing B2B specs pass) |
+| S-24 | Corporate benefits exclude listings | p1c C-01 to C-07 | pass |
 | S-25 | Cache refresh / other-server suspension | p1b | pass |
 | S-26 | Reports exclude listings | p1b | pass |
 | S-27 | Assessment script read-only, aggregated | p1b | pass |
@@ -60,8 +94,8 @@ Phase 1. 2026-12-13. All runs on isolated local CI databases (`fitflex_ci_gymdir
 | 13 reviews | gym-review specs | pass |
 | 14 favourites, sharing, communications | full suite | pass |
 | 15 promotions & moderation | promotion-*, partner-media | pass |
-| 16 Flutter 1.0.5 against the new backend | — | **NOT VERIFIED**: no Flutter web run in this session; contract kept by using existing codes and keys |
-| 17 portal `/g` | web-checkin-*, web-gym-profile | pass (backend side; portal not run) |
+| 16 Flutter 1.0.5 against the new backend | real 1.0.5 web build on an isolated database, plus p1f | pass (web build; no phone) |
+| 17 portal `/g` | web-checkin-*, web-gym-profile | pass; also seen in the real portal |
 | 18 finance, analytics | finance specs, S-26 | pass |
 
 ## Older specs changed
@@ -70,8 +104,6 @@ Phase 1. 2026-12-13. All runs on isolated local CI databases (`fitflex_ci_gymdir
 
 ## Not verified
 
-- Flutter app and portal UI against this backend (no UI run).
-- AzamPay sandbox calls (specs use the existing doubles).
+- AzamPay sandbox: pending, needs separate authorisation. Payment tests use mocked events.
 - Real devices, real gym QR prints.
 - The assessment on production data (not authorised).
-- S-24 dedicated test.
