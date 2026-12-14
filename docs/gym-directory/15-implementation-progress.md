@@ -1,17 +1,17 @@
 # Gym Directory & Ownership Claiming — 15 Implementation progress
 
-Updated 2026-12-13 (M8a closed, Phase 2 readiness).
+Updated 2026-12-14 (Phase 2 plan).
 
 | Item | State |
 |---|---|
 | Phase 0 and Phase 1 docs (00–17) | fitflex#166, **merged** into release-candidate |
 | Phase 1A, 1B and closure fixes | functions#412, **merged** into release-candidate (70380cc) |
 | M8a database guard for listings | functions#413 and fitflex#168, **merged** into release-candidate (437d038, cbe20cc) |
-| M8a lifecycle (19), dispute fix, ownerless gym script (18) | built and tested; functions#415, open |
+| M8a lifecycle (19), dispute fix, ownerless gym script (18) | functions#415 and fitflex#171, **merged** into release-candidate |
 | M8b database guard for suspended and closed gyms | planned (17), not built |
 | Production assessment | run by the owner on 2026-12-13 (below) |
 | Promotion to `main`, flags | not requested |
-| Phase 2, Admin Directory Management | **ready to start** in isolated development; not started |
+| Phase 2, Admin Directory Management | plan (20) and design written; waiting for the owner's approval to build |
 | Seven ownerless gyms | separate workstream; script ready, not run (18) |
 
 **Production assessment (2026-12-13).** Run by the owner with `docs/uat/gym-directory-prod-assessment-1213.sh`: read-only, rolled back, no names or amounts read.
