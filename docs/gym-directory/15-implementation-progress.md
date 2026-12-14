@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 15 Implementation progress
 
-Updated 2026-12-14 (Phase 2 plan).
+Updated 2026-12-14 (Phase 2 built).
 
 | Item | State |
 |---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-14 (Phase 2 plan).
 | M8b database guard for suspended and closed gyms | planned (17), not built |
 | Production assessment | run by the owner on 2026-12-13 (below) |
 | Promotion to `main`, flags | not requested |
-| Phase 2, Admin Directory Management | plan (20) and design written; waiting for the owner's approval to build |
+| Phase 2, Admin Directory Management | **built and tested** (21): functions#418, portal#322, open |
 | Seven ownerless gyms | separate workstream; script ready, not run (18) |
 
 **Production assessment (2026-12-13).** Run by the owner with `docs/uat/gym-directory-prod-assessment-1213.sh`: read-only, rolled back, no names or amounts read.

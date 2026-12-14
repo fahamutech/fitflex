@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 20 Phase 2 plan: Admin Directory Management
 
-2026-12-14, revision 2: **admins can add photos to listings** (owner's request, 2026-12-14). **For the owner's approval. Nothing is built yet.** Screens: [docs/design/gym-directory-admin.md](../design/gym-directory-admin.md).
+2026-12-14, revision 2: **admins can add photos to listings** (owner's request, 2026-12-14). **Approved by the owner on 2026-12-14 and built; results in 21.** Screens: [docs/design/gym-directory-admin.md](../design/gym-directory-admin.md).
 
 ## Goal
 
@@ -25,7 +25,7 @@ FitFlex staff can create, correct, publish and tidy up directory listings. Membe
 
 ## Backend (`fitflex-functions`)
 
-One additive migration, for the photos table. Everything answers 404 `feature_disabled` while `GYM_DIRECTORY` is off.
+One additive migration: photos, their files, and pairs marked "not a duplicate". Everything answers 404 `feature_disabled` while `GYM_DIRECTORY` is off.
 
 | Route | Does |
 |---|---|
@@ -102,7 +102,10 @@ Pull requests go into `release-candidate`. Merging each needs the owner's approv
 | Database size | 5 photos a listing, two sizes each, about 0.3 MB a photo (estimate). 1,000 full listings is about 1.5 GB, so it is measured before a large import |
 | Thin area data | Only five cities and one district exist today. Neighbourhood is free text until districts are added |
 
-## Decisions for the owner
+## Decisions
+
+Approved as recommended on 2026-12-14, with photos added at the owner's request.
+
 
 | # | Question | Recommendation |
 |---|---|---|

@@ -12,6 +12,8 @@ Phase 1. 2026-12-13. **Nothing here has been run outside isolated local database
 
 M8a adds a fourth migration, `20270228090000-gym-directory-m8a-listing-guard.cjs`: functions and triggers only, no data change. Roll it back first. If listings exist, turn `GYM_DIRECTORY` off before that.
 
+Phase 2 adds a fifth migration, `20270301090000-gym-directory-p2-photos.cjs`: three new tables, nothing existing touched. Rolling it back **deletes listing photos** and forgets "not a duplicate" answers.
+
 ## Before
 
 1. Owner approves the release in chat (functions first, then portal/mobile if any; Phase 1 has no portal or app change).
