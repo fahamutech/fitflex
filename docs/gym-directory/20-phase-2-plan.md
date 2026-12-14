@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 20 Phase 2 plan: Admin Directory Management
 
-2026-12-14. **For the owner's approval. Nothing is built yet.** Screens: [docs/design/gym-directory-admin.md](../design/gym-directory-admin.md).
+2026-12-14, revision 2: **admins can add photos to listings** (owner's request, 2026-12-14). **For the owner's approval. Nothing is built yet.** Screens: [docs/design/gym-directory-admin.md](../design/gym-directory-admin.md).
 
 ## Goal
 
@@ -11,7 +11,8 @@ FitFlex staff can create, correct, publish and tidy up directory listings. Membe
 | # | What | Notes |
 |---|---|---|
 | 1 | Directory list with search, filters and counts | Listings only. Partner gyms stay on the Gyms page |
-| 2 | Create and edit a listing | Name, area, address, map pin, public phone, email and website, opening hours, amenities, description, source. **No price, tier, commission, payout, owner or photo fields** |
+| 2 | Create and edit a listing | Name, area, address, map pin, public phone, email and website, opening hours, amenities, description, source. **No price, tier, commission, payout or owner fields** |
+| 2b | Photos | Up to 5 per listing. Add, describe, reorder, choose the main one, remove. Each records who allowed it |
 | 3 | Publish and unpublish | Needs a reason and a recorded basis for showing the gym |
 | 4 | Open, temporarily closed, permanently closed | Closing for good also unpublishes |
 | 5 | "Checked today" | Records when the details were last confirmed; old ones are flagged |
@@ -20,11 +21,11 @@ FitFlex staff can create, correct, publish and tidy up directory listings. Membe
 | 8 | History of every change | Who, when, what, why |
 | 9 | Three follow-ups from 19 | A new basis when a former partner is published; internal status fields removed from the owner's gym screen; gyms still onboarding counted apart from partners |
 
-**Not in scope:** public or app screens, claims, activation, imports, photos, M8b, anything for the seven ownerless gyms.
+**Not in scope:** public or app screens, claims, activation, imports, M8b, anything for the seven ownerless gyms.
 
 ## Backend (`fitflex-functions`)
 
-No migration. Everything answers 404 `feature_disabled` while `GYM_DIRECTORY` is off.
+One additive migration, for the photos table. Everything answers 404 `feature_disabled` while `GYM_DIRECTORY` is off.
 
 | Route | Does |
 |---|---|
@@ -39,6 +40,8 @@ No migration. Everything answers 404 `feature_disabled` while `GYM_DIRECTORY` is
 | `POST …/:id/merge` | Merge into another gym, with reason |
 | `POST …/:id/separate` | Undo a mistaken merge. The record comes back unpublished; favourites stay where they are |
 | `GET …/:id/history` | Changes to this listing |
+| `POST …/:id/photos`, `PATCH` and `DELETE …/photos/:photoId` | Add, describe, reorder or remove a photo |
+| `GET …/photos/:photoId/file` | The picture, for directory staff only |
 
 Rules:
 
@@ -47,6 +50,16 @@ Rules:
 - **Duplicates warn, never block.** Likely means the same name within 300 m, the same public phone, or the same address. Saving again with "not a duplicate" goes through and is recorded.
 - **Merge:** the kept record is unchanged. The other is unpublished and points to it. Saved favourites move across. Refused when the merged record was ever commercial, so two partners can never be merged and no visit, plan or payment moves.
 - **History has its own route**, because the existing audit viewer needs the `audit` permission and shows everything.
+
+### Photos
+
+- **Stored in our own database**, in a new table `GymListingPhoto`, as partner photos already are. The portal's ordinary upload is **not** used: it gives each file a permanent public address that cannot be deleted, and a gym that never signed up must be able to have a photo removed.
+- **Not public.** Only directory staff can open the files until Phase 3 decides how they are shown. `Gym.images` stays empty for a listing, so no app or page changes.
+- **Every photo says who allowed it:** FitFlex took it with the gym's permission, the gym supplied it, or FitFlex holds a licence. A note is required: who, and when. "Found online" is not an option.
+- **Not allowed:** stock pictures shown as the gym, and recognisable people who have not agreed. Staff confirm this when adding a photo.
+- JPEG, PNG, WebP or phone photos, up to 15 MB. Location data is stripped and the picture is made smaller, with the checks partner photos use.
+- Removing a photo deletes the file from the live database. Copies in older database backups go when those backups expire. The history keeps who removed it and why, never the picture.
+- Merging leaves photos with the record they belong to. What happens to them when an owner claims the gym is decided in Phase 4; the suggestion is that the owner reviews them first.
 
 ## Portal (`fitflex-portal`)
 
@@ -58,8 +71,9 @@ One page, `/admin/gym-directory`, behind `NEXT_PUBLIC_GYM_DIRECTORY` (off) and t
 |---|---|---|
 | B1 | Permission, list, read, edit, publish, operating, checked, history | functions pull request |
 | B2 | Duplicates, merge, the three follow-ups | functions pull request |
+| B3 | Photos: table, checks, routes | functions pull request |
 | P1 | Portal page: list, editor, publish, history | portal pull request |
-| P2 | Portal: duplicates and merge | same or second portal pull request |
+| P2 | Portal: photos, duplicates and merge | second portal pull request |
 | Q | Full tests, browser run with the 1.0.5 app and portal, accessibility, report | completion report |
 
 Pull requests go into `release-candidate`. Merging each needs the owner's approval. Work stops after Q.
@@ -74,7 +88,8 @@ Pull requests go into `release-candidate`. Merging each needs the owner's approv
 6. A near-duplicate warns. A merge keeps one record, moves favourites and loses nothing.
 7. A partner gym cannot be edited, unpublished or merged away through these routes.
 8. A published listing still appears in no public list, in the 1.0.5 app or on `/g`.
-9. Labels are in English, with marked Swahili placeholders.
+9. A photo cannot be added without saying who allowed it. Someone without the permission, or not signed in, cannot open it. Once removed, its file is gone from the database.
+10. Labels are in English, with marked Swahili placeholders.
 
 ## Risks
 
@@ -83,6 +98,8 @@ Pull requests go into `release-candidate`. Merging each needs the owner's approv
 | A published listing leaks to members early | Public reads still require an active partner. Tested again with the real app and portal |
 | Wrong merge | Nothing is deleted. The merged record keeps its details and history, and can be separated again by an admin |
 | Personal numbers entered as business contacts | Form hint, recorded source, Phase 3 privacy review |
+| A gym objects to a photo | It can be deleted, apart from older database backups. The wording of the permission rules goes to Tanzanian counsel with Q-01 |
+| Database size | 5 photos a listing, two sizes each, about 0.3 MB a photo (estimate). 1,000 full listings is about 1.5 GB, so it is measured before a large import |
 | Thin area data | Only five cities and one district exist today. Neighbourhood is free text until districts are added |
 
 ## Decisions for the owner
@@ -92,7 +109,7 @@ Pull requests go into `release-candidate`. Merging each needs the owner's approv
 | P2-1 | Who may manage listings? | A new `directory` permission for view, edit, publish and merge. Super-admins have it; nobody else until granted. The `gyms` permission alone does not include it |
 | P2-2 | May staff mark a listing "published" before Tanzanian counsel answers Q-01? | Yes, on test systems only. It shows nowhere until Phase 3. The production flag stays off |
 | P2-3 | When are details "due a check"? | After 6 months (Q-06). Flag only, never unpublish |
-| P2-4 | Photos on listings? | None until the gym is claimed (Q-03) |
+| P2-4 | Photos on listings? | **Decided 2026-12-14: admins may add them.** This replaces the Q-03 recommendation of none until claimed. Still to confirm: up to 5 per listing, and only photos someone allowed |
 | P2-5 | Who may merge? | One person, with a reason. No second approver, because nothing is lost |
 | P2-6 | Where does the first listing data come from? | Staff visits and calls, with the source recorded. No copying from other websites (Q-04) |
 
