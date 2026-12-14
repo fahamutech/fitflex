@@ -1,10 +1,10 @@
 # Gym Directory & Ownership Claiming — 21 Phase 2 completion report
 
-2026-12-14. Admin Directory Management: functions#418 and portal#322, both open. **Dormant: off in every environment.**
+2026-12-14. Admin Directory Management: functions#418 and portal#322, **merged** into release-candidate on 2026-12-14. **Dormant: off in every environment.**
 
 ## Recommendation
 
-Ready to merge into `release-candidate` when the checks on both pass and the owner approves. Backend first.
+Merged after all GitHub checks passed and the owner approved. Nothing is on `main`. Phase 3 needs the owner's approval.
 
 ## Acceptance
 
