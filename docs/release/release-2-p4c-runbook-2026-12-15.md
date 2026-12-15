@@ -6,7 +6,7 @@ go-ahead in chat, and stops at the marked points.
 
 ## 1. Proposed release contents
 
-Backend `fitflex-functions`, branch `release/p4c-r2-1215` (local, not pushed), cut from `main`:
+Backend `fitflex-functions`, branch `release/p4c-r2-1215` (pushed 2026-12-15; draft PR fahamutech/fitflex-functions#435, head `1fb9388`), cut from `main`:
 
 | Commit | What |
 |---|---|
@@ -43,7 +43,7 @@ not exercise.
 | Contract | P4c adds routes only; no existing route changed. Portal#305 calls only P4c routes. The app calls none |
 | Switches | `PARTNER_USAGE`, `PARTNER_USAGE_ADAPTERS`, `PARTNER_USAGE_SYNTHETIC`, `PARTNER_ADDONS_SELF_SERVICE` are off unless set to a true value. Whether any is set in production is for the owner to confirm in the BFast console before deploying (I have no production access) |
 | Test-only ceiling | Every P4c financial table has a database check `isTest = true`; nothing removes it |
-| CI on the exact head | **Not run yet**: it needs a pull request from `release/p4c-r2-1215` into `main`. Waiting for the owner's OK to open it |
+| CI on the exact head | **Green** (2026-12-15): backend fahamutech/fitflex-functions#435 head `1fb9388` (Backend Unit Tests pass); portal fahamutech/fitflex-portal#341 head `dc6fad9` (build pass; local commercial e2e on the same heads 33 passed, 1 skipped). Both PRs are open only; **not merged**, waiting for the owner's merge approval |
 
 ## 4. Deployment runbook (on the owner's go-ahead only)
 
