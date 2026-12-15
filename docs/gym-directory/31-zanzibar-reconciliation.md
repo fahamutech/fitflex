@@ -95,7 +95,7 @@ These match one-to-one. The names differ because of renaming or because the FitF
 
 I have **not** checked whether any of these councils were upgraded (for example to City) after the 2022 census. NBS 2022 is a census-date snapshot, so a "City" label may be newer and correct. The names need a decision; the counts do not depend on it.
 
-### Fix: fahamutech/fitflex-functions#439 (open, into release-candidate, stacked on #432)
+### Fix: fahamutech/fitflex-functions#439, MERGED into release-candidate 15 December 2026 (457308f, after #432 at 38f2ff9; not main)
 
 Approved by the owner on 15 December 2026. Migration `20270306090000`, data only, flags still off:
 
