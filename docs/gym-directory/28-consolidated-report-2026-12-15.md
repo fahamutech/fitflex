@@ -25,8 +25,8 @@ The run for `2cb5bd4` alone was cancelled by GitHub when the next commit arrived
 
 | PR | What | Local result | CI |
 |---|---|---|---|
-| fahamutech/fitflex-functions#423 | National coverage: `AdminArea` with 31 regions and 193 districts, lookup to targeting areas, three new gym columns, `GET /admin/gym-directory/areas`, ward and shehia import script | 126 of 126 directory specs; 590 of 590 discovery, promotion, shop and gym specs; migration up, down, up | See section 10 |
-| fahamutech/fitflex-portal#331 | Region > district > ward or shehia picker in the editor, Quick Add, list filter, map and overview | Type check passes; directory e2e 46 of 47 on the first run (one timing failure on the iPhone size, fixed, then 9 of 9) | See section 10 |
+| fahamutech/fitflex-functions#423 | National coverage: `AdminArea` with 31 regions and 193 districts, lookup to targeting areas, three new gym columns, `GET /admin/gym-directory/areas`, ward and shehia import script | 126 of 126 directory specs; 590 of 590 discovery, promotion, shop and gym specs; migration up, down, up | Running when this was written |
+| fahamutech/fitflex-portal#331 | Region > district > ward or shehia picker in the editor, Quick Add, list filter, map and overview | Type check passes; directory e2e 46 of 47 on the first run (one timing failure on the iPhone size, fixed, then 9 of 9) | Running when this was written |
 | Parent docs PR (this report and docs 23–28) | Review pack | — | — |
 
 **Changes to call out:** a new route (`GET /admin/gym-directory/areas`), new fields on the directory create and edit requests (`adminRegionId`, `adminDistrictId`, `adminWardId`), and the duplicate reason renamed `same_name_same_district`. Deploy order: functions, then portal. Details are in doc 23.
