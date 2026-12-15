@@ -55,17 +55,57 @@ The text was extracted from the PDF with macOS PDFKit, read table by table, then
 
 ## 6. The national "193 districts" figure
 
-**Not verified.** The FitFlex list (from migration `20270303090000`) holds 193 districts, now 195 rows with 194 active after this change. The official comparison needs NBS Volume 1a (Tanzania) or 1b (Mainland):
+**Checked on 15 December 2026** against NBS, *Administrative Units Population Distribution Report, Tanzania, Volume 1a* (2022 PHC), downloaded with the owner's permission:
 
-- https://www.nbs.go.tz/uploads/statistics/documents/en-1705484562-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf
-- https://www.nbs.go.tz/uploads/statistics/documents/en-1705484561-Administrative_units_Population_Distribution_Report_Tanzania_Mainland_volume1b.pdf
+- URL: https://www.nbs.go.tz/uploads/statistics/documents/en-1705484562-Administrative_units_Population_Distribution_Report_Tanzania_volume1a.pdf
+- 290 pages, 15,016,674 bytes, SHA-256 `6f41eee70eefd764efaea876e0b13546666a69c5b91c1f50e5d9b38c3f78d1b9`
+- The council table at the start of each region's chapter (Table N.0) was read with macOS PDFKit, so no new software was installed. The list is in [`data/nbs-2022-councils.csv`](data/nbs-2022-councils.csv), with 195 rows.
 
-Both are over the 10 MB the web-reading tool accepts, so they need a direct download, which needs your permission.
+### Totals
 
-What is known so far:
+| | NBS 2022 (councils) | FitFlex list (migration `20270303090000` + Scope C1) |
+|---|---|---|
+| Regions | 31 (26 Mainland, 5 Zanzibar) | 31, matches |
+| Mainland councils | **184** | **183** |
+| Zanzibar councils | 11 | 11 active (Zanzibar West retired, Magharibi A and B added), matches |
+| Total | **195** | **194 active** |
 
-- The **Zanzibar** part was 10 districts and is now 11 councils. So any national total built on "Zanzibar West" as one district was one short for Zanzibar.
-- NBS counts **councils**; some older lists count administrative districts, and the two are not the same thing on the Mainland. The 193 figure must be checked against the same unit (councils) before any mainland change. Mainland districts were not changed.
+So the "193" was 183 Mainland + 10 Zanzibar. C1 corrected Zanzibar. The Mainland is still one council short, and one Mainland council has the wrong name.
+
+### Real differences (need a fix)
+
+| Region | FitFlex | NBS 2022 | What it means |
+|---|---|---|---|
+| Pwani | *(missing)* | **Kibiti District** | The FitFlex list has 8 Pwani councils and NBS has 9. Kibiti District Council (split from Rufiji) is not in our list, so a gym there can only be filed under Rufiji. |
+| Mtwara | **Nanyumbu Urban** | **Nanyamba Town** | There is no "Nanyumbu Urban" council. The urban council is Nanyamba Town, which sits in Mtwara District, not in Nanyumbu. Nanyumbu District itself is correct. The row looks like a mix-up of two similar names. |
+
+### Same council, different name (no count difference)
+
+These match one-to-one. The names differ because of renaming or because the FitFlex list says "City" or "Urban" where NBS says "Municipal" or "Town".
+
+| Region | FitFlex | NBS 2022 |
+|---|---|---|
+| Dar es Salaam | Ilala | Dar es Salaam City |
+| Katavi | Mpanda | Tanganyika District |
+| Lindi | Lindi | Mtama District |
+| Morogoro | Kilombero | Mlimba District |
+| Kigoma | Kigoma-Ujiji | Kigoma Municipal |
+| Several | Iringa City, Bukoba City, Moshi City, Lindi City, Mtwara City, Musoma City, Songea City, Sumbawanga City, Shinyanga City, Kahama City | … Municipal |
+| Several | "… Urban" (e.g. Kondoa Urban, Geita Urban, Ilemela Urban) | "… Town" or "… Municipal" |
+
+I have **not** checked whether any of these councils were upgraded (for example to City) after the 2022 census. NBS 2022 is a census-date snapshot, so a "City" label may be newer and correct. The names need a decision; the counts do not depend on it.
+
+### Recommendation (not done; needs your approval)
+
+A new, small backend migration on release-candidate, with the flags still off:
+
+1. Add **Pwani → Kibiti** as a district (`source` = NBS 2022 vol 1a).
+2. Correct **Mtwara → Nanyumbu Urban** to **Nanyamba Town**. The safest way is to add the new row and retire the old one, the same pattern C1 used for Zanzibar West, so any gym already pointing at it keeps a valid value and a supervisor reassigns it. A read-only count on live would show whether any gym uses it.
+3. Optionally, align the four renamed councils (Ilala, Mpanda, Lindi, Kilombero) with their official names. I'd keep this display-only (`name`/`nameSw`) and leave the ids unchanged.
+
+The migration `20270303090000` is already in release-candidate, so it is not edited in place.
+
+What is known about the unit: NBS counts **councils**. The FitFlex list is also one row per council (city/municipal/town councils appear separately from the district council of the same name), so the two lists are directly comparable.
 - Nationwide ward import stays deferred, as approved.
 
 ## 7. Tests
