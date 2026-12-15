@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-16T00:25:00+03:00",
   "brand": "7458423",
-  "state": "draft (not scheduled; publishes only after the owner schedules it in Metricool)",
+  "state": "scheduled 2026-12-16 on owner instruction (\"schedule all 18 drafts in Metricool\"); autoPublish on",
   "networks": [
     "instagram",
     "facebook"
@@ -10,109 +10,109 @@
   "drafts": [
     {
       "id": "P01",
-      "metricool_post_id": "470195228",
+      "metricool_post_id": "470213816",
       "uuid": "4116328594858264404",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4116328594858264404"
     },
     {
       "id": "X01",
-      "metricool_post_id": "470196482",
+      "metricool_post_id": "470214483",
       "uuid": "847695105026376727",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=847695105026376727"
     },
     {
       "id": "P04",
-      "metricool_post_id": "470196527",
+      "metricool_post_id": "470214503",
       "uuid": "-6833820605685676792",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-6833820605685676792"
     },
     {
       "id": "P05",
-      "metricool_post_id": "470196578",
+      "metricool_post_id": "470214527",
       "uuid": "7658990057150300356",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=7658990057150300356"
     },
     {
       "id": "P06",
-      "metricool_post_id": "470196611",
+      "metricool_post_id": "470214542",
       "uuid": "3298695753800435085",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=3298695753800435085"
     },
     {
       "id": "P07",
-      "metricool_post_id": "470196638",
+      "metricool_post_id": "470214560",
       "uuid": "2985946798993391667",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=2985946798993391667"
     },
     {
       "id": "P08",
-      "metricool_post_id": "470196679",
+      "metricool_post_id": "470215210",
       "uuid": "-2413764929416968446",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-2413764929416968446"
     },
     {
       "id": "P09",
-      "metricool_post_id": "470197703",
+      "metricool_post_id": "470215234",
       "uuid": "-1661565403817425826",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-1661565403817425826"
     },
     {
       "id": "P10",
-      "metricool_post_id": "470197727",
+      "metricool_post_id": "470215257",
       "uuid": "4613844501543603138",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4613844501543603138"
     },
     {
       "id": "P12",
-      "metricool_post_id": "470197751",
+      "metricool_post_id": "470215278",
       "uuid": "-5928959068589569415",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-5928959068589569415"
     },
     {
       "id": "P16",
-      "metricool_post_id": "470197779",
+      "metricool_post_id": "470215298",
       "uuid": "4492339786776792479",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4492339786776792479"
     },
     {
       "id": "P17",
-      "metricool_post_id": "470197802",
+      "metricool_post_id": "470215315",
       "uuid": "4392973240768545262",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4392973240768545262"
     },
     {
       "id": "P19",
-      "metricool_post_id": "470197829",
+      "metricool_post_id": "470216143",
       "uuid": "-7392956788441398730",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-7392956788441398730"
     },
     {
       "id": "P20",
-      "metricool_post_id": "470198537",
+      "metricool_post_id": "470216174",
       "uuid": "-7481471455492223245",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-7481471455492223245"
     },
     {
       "id": "P21",
-      "metricool_post_id": "470198562",
+      "metricool_post_id": "470216198",
       "uuid": "1061609283667906080",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=1061609283667906080"
     },
     {
       "id": "P23",
-      "metricool_post_id": "470198592",
+      "metricool_post_id": "470216238",
       "uuid": "5167179229089645086",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=5167179229089645086"
     },
     {
       "id": "P29",
-      "metricool_post_id": "470198622",
+      "metricool_post_id": "470216268",
       "uuid": "-6325744947756709065",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-6325744947756709065"
     },
     {
       "id": "P31",
-      "metricool_post_id": "470198641",
+      "metricool_post_id": "470216294",
       "uuid": "5999708236831146498",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=5999708236831146498"
     }
