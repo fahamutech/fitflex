@@ -145,8 +145,46 @@ Nothing is estimated for them.
 
 ## 5. BL-53 hot-account optimisation (Instruction 7)
 
-See section 5 of the completion report for measured figures (1k / 10k / 100k), and `scripts/perf/partner-usage-bl53-compare.mjs`
-and `scripts/perf/partner-usage-bl53-profile.mjs` in fitflex-functions to reproduce them.
+Order followed:
+1. Indexes and SQL aggregation first: no lasting gain.
+2. Profile: at 68k ratings the cap-check sum is about 42 ms of each event and grows linearly; EXPLAIN shows a full
+   scan is the correct plan.
+3. Only then a running total, `PartnerUsageOverageUse`, kept by database triggers on every rating write. The exact
+   sum is the fallback.
+
+Same data, three ways, at each checkpoint (one account, isolated database, 2026-12-16):
+- **rows** = the P5b behaviour (summed in the application, no BL-53 indexes);
+- **sql** = summed in the database with the indexes;
+- **running** = the trigger-kept total.
+
+| History | Mode | Median | p95 | Events/s (sequential) | Events/s (4 writers) | Lock-wait share | Max connections | Peak heap |
+|---|---|---|---|---|---|---|---|---|
+| 1k | rows | 15.2 ms | 18.8 ms | 64 | 68 | 0.97 | 4 | 69 MB |
+| 1k | sql | 15.8 ms | 20.9 ms | 61 | 68 | 0.98 | 4 | 61 MB |
+| 1k | running | **9.9 ms** | 12.6 ms | 99 | 101 | 0.97 | 4 | 59 MB |
+| 10k | rows | 27.0 ms | 47.5 ms | 33 | 53 | 0.98 | 4 | 60 MB |
+| 10k | sql | 23.4 ms | 45.2 ms | 39 | 45 | 0.98 | 4 | 60 MB |
+| 10k | running | **8.4 ms** | 10.3 ms | 116 | 116 | 0.97 | 4 | 59 MB |
+| 100k | rows | 69.8 ms | 168.2 ms | 11 | 15 | 0.99 | 4 | 196 MB |
+| 100k | sql | 43.0 ms | 55.6 ms | 22 | 22 | 0.99 | 6 | 96 MB |
+| 100k | running | **4.6 ms** | 8.2 ms | 190 | 277 | 0.94 | 4 | 106 MB |
+
+Correctness:
+- The cap check gave identical results in all three modes at every checkpoint.
+- The running total matched an exact recount: zero drift.
+
+How to read the other columns:
+- The lock-wait share stays near 1 by design: four writers on ONE account queue on its lock, which is what keeps the
+  money exact. Throughput is the number to watch.
+- The running total's cost no longer depends on history.
+- The process heap of the rows mode grows with history, because it loads every rating; the other two modes do not.
+
+Limits of this measurement:
+- Local Postgres 18 on a laptop, not BFast.
+- Numbers from separate runs are not comparable to each other; compare within a row group.
+
+Reproduce with `scripts/perf/partner-usage-bl53-compare.mjs` and `scripts/perf/partner-usage-bl53-profile.mjs` in
+fitflex-functions.
 
 ## 6. Staging rehearsal (Instruction 9)
 
