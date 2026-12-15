@@ -2,46 +2,321 @@
   "_about": "Marketing claims register. Every product claim in a v2 post cites a claim id here; lint-v2 refuses a post whose claim is not LIVE_AND_VERIFIED unless the post uses early-access wording for it. Statuses: LIVE_AND_VERIFIED, AVAILABLE_IN_CLOSED_TESTING, IMPLEMENTED_NOT_RELEASED, IN_DEVELOPMENT, PLANNED, REQUIRES_CONFIRMATION. 'Live' means in production (main branch, deployed, flag on) and seen working; code on release-candidate is never live.",
   "reviewed_at": "2026-12-15",
   "reviewed_by": "claude (from repo, release notes and project memory notes); owner to confirm every REQUIRES_CONFIRMATION line",
-  "publishable_statuses": ["LIVE_AND_VERIFIED"],
-  "early_access_statuses": ["AVAILABLE_IN_CLOSED_TESTING", "IMPLEMENTED_NOT_RELEASED", "IN_DEVELOPMENT", "PLANNED"],
-  "early_access_phrases": ["Tunajenga", "Majaribio ya awali", "Early access", "Coming soon", "Inakuja", "Kuwa miongoni mwa washirika wetu wa kwanza", "Be one of our first partners", "Join the early access"],
+  "publishable_statuses": [
+    "LIVE_AND_VERIFIED"
+  ],
+  "early_access_statuses": [
+    "AVAILABLE_IN_CLOSED_TESTING",
+    "IMPLEMENTED_NOT_RELEASED",
+    "IN_DEVELOPMENT",
+    "PLANNED"
+  ],
+  "early_access_phrases": [
+    "Tunajenga",
+    "Majaribio ya awali",
+    "Early access",
+    "Coming soon",
+    "Inakuja",
+    "Kuwa miongoni mwa washirika wetu wa kwanza",
+    "Be one of our first partners",
+    "Join the early access"
+  ],
   "claims": [
-    {"id": "C01", "area": "Passes", "claim": "One FitFlex pass opens many partner gyms in its tier", "status": "LIVE_AND_VERIFIED", "evidence": "Pass tiers and tier gym list on main; Play 1.0.5 production 2026-12-07", "caveat": "Say 'partner gyms'; never imply a gym count"},
-    {"id": "C02", "area": "Passes", "claim": "Pass prices: Basic TZS 60,000/16 visits, Pro 150,000/18, Premium 250,000/20, Executive 400,000/24", "status": "REQUIRES_CONFIRMATION", "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04", "caveat": "Owner must confirm the prices are active in production before any price post. Keep prices out of Feb posts."},
-    {"id": "C03", "area": "Passes", "claim": "Upgrade a pass in place: pay the difference, keep end date and used visits", "status": "REQUIRES_CONFIRMATION", "evidence": "Code on main (functions#148, mobile#102). Depends on in-app payment, which runs on the AzamPay sandbox in production", "caveat": "Describe the rule only once real payments are live"},
-    {"id": "C04", "area": "Payments", "claim": "Pay by M-Pesa or Airtel Money inside the app", "status": "AVAILABLE_IN_CLOSED_TESTING", "evidence": "AzamPay is wired on main, but production uses AZAMPAY_ENV=sandbox (payments settle without real money; owner decision 2026-12-07)", "caveat": "Do not say members can pay in the app until AzamPay is switched to live. Already claimed in approved December posts: owner to decide."},
-    {"id": "C05", "area": "Coverage", "claim": "Partner gyms in Dar es Salaam", "status": "REQUIRES_CONFIRMATION", "evidence": "Public /gyms list 2026-12-15: 18 active entries (15 Dar es Salaam, 1 Dodoma, 1 Tanga, 1 bad pin); many are named 'Test Gym'", "caveat": "Never state a number of gyms. Never name Zanzibar, Arusha or any city without a live partner gym there. Test gyms should be hidden before a coverage campaign."},
-    {"id": "C06", "area": "Coverage", "claim": "Zanzibar availability", "status": "PLANNED", "evidence": "No partner gym in Zanzibar in the live list", "caveat": "Only 'coming soon' wording, and only if the owner confirms Zanzibar is in the market-entry plan"},
-    {"id": "C07", "area": "Check-in", "claim": "Members check in with a QR code at the gym desk; every visit is counted", "status": "LIVE_AND_VERIFIED", "evidence": "App QR check-in live; browser check-in flags on in production 2026-11-14; owner confirmed QR on a phone 2026-11-29", "caveat": ""},
-    {"id": "C08", "area": "Gyms", "claim": "Every gym is visited and scored (equipment, amenities, facility, staff) before it joins", "status": "REQUIRES_CONFIRMATION", "evidence": "Inspection scoring exists in the product and was said publicly in November posts", "caveat": "Owner to confirm every listed gym was actually inspected; the live list contains test gyms"},
-    {"id": "C09", "area": "Gyms", "claim": "Verified badge after KYC; profile-complete badge", "status": "LIVE_AND_VERIFIED", "evidence": "Partner KYC module and badge live by 2026-09-29", "caveat": "KYC legal text still draft pending Tanzanian counsel"},
-    {"id": "C10", "area": "Gyms", "claim": "Reviews come only from members who trained there; owners are notified of new reviews", "status": "LIVE_AND_VERIFIED", "evidence": "Review UI live 2026-09-28; partner notifications live 2026-10-12", "caveat": ""},
-    {"id": "C11", "area": "Gyms", "claim": "Save gyms with the heart and filter to saved", "status": "LIVE_AND_VERIFIED", "evidence": "Shown in the app demo recording (Saved filter)", "caveat": ""},
-    {"id": "C12", "area": "Gym owners", "claim": "Renewal reminders go out 3 days before, 1 day before and on the day", "status": "REQUIRES_CONFIRMATION", "evidence": "Gym communication module M1-M12 live, push on in production 2026-10-02; renewal notices merged 2026-10-12", "caveat": "Confirm the exact 3/1/0-day schedule is switched on in production"},
-    {"id": "C13", "area": "Gym owners", "claim": "Members grouped as slipping, at risk and stopped; message them in-app, push or SMS", "status": "REQUIRES_CONFIRMATION", "evidence": "Claimed in approved November posts; communication module live", "caveat": "Owner to confirm the three groups appear in the live owner app"},
-    {"id": "C14", "area": "Gym owners", "claim": "Owner dashboard shows members, check-ins and monthly statements", "status": "LIVE_AND_VERIFIED", "evidence": "Owner demo recording; settlement figures on owner dashboard", "caveat": "Screens in posts show sample data and must say so"},
-    {"id": "C15", "area": "Gym owners", "claim": "Apply in the app, inspection visit, KYC once, then listed on the map", "status": "LIVE_AND_VERIFIED", "evidence": "Partner onboarding and KYC live; gym joins flow claimed since November", "caveat": "Do not promise a timeline for listing"},
-    {"id": "C16", "area": "Gym owners", "claim": "Gyms are paid for network visits", "status": "REQUIRES_CONFIRMATION", "evidence": "Settlement engine live but the job runs in shadow mode; payouts are made by hand", "caveat": "Do not promise automatic or scheduled payouts"},
-    {"id": "C17", "area": "Trainers", "claim": "Trainer profile: who you help, photos, specialties, own price, slots, reviews from clients who booked", "status": "LIVE_AND_VERIFIED", "evidence": "Trainer interface released through 2026-10-12; profile shown in trainer demo", "caveat": ""},
-    {"id": "C18", "area": "Trainers", "claim": "Build plans from the exercise library; client accepts first; edits notify the client", "status": "LIVE_AND_VERIFIED", "evidence": "Training plans engine and trainer-made plans merged 2026-10-11/12", "caveat": ""},
-    {"id": "C19", "area": "Trainers", "claim": "Clients book and pay before the session; cancellation rules shown at booking; refunds tracked", "status": "REQUIRES_CONFIRMATION", "evidence": "Booking and refund flows live; payment runs on the AzamPay sandbox", "caveat": "Booking and the rules are fine to show; 'pay before the session' waits for live payments"},
-    {"id": "C20", "area": "Trainers", "claim": "In-app messaging; the trainer's phone number is not shared", "status": "LIVE_AND_VERIFIED", "evidence": "Confirmed by owner 2026-11-04", "caveat": ""},
-    {"id": "C21", "area": "Trainers", "claim": "Weekly trainer statement of sessions delivered", "status": "LIVE_AND_VERIFIED", "evidence": "Trainer payouts statements live 2026-10-03", "caveat": "Payouts themselves are made by hand: do not promise automatic payouts"},
-    {"id": "C22", "area": "Trainers", "claim": "Trainers are verified (KYC) before they appear", "status": "REQUIRES_CONFIRMATION", "evidence": "Partner KYC covers partners; trainer enforcement not separately confirmed", "caveat": ""},
-    {"id": "C23", "area": "Marketplace", "claim": "Members order gear and supplements in the app and collect at a partner gym", "status": "AVAILABLE_IN_CLOSED_TESTING", "evidence": "Marketplace readiness 2026-10-14: conditionally ready, manual payments only", "caveat": "Use early-access wording; ordering works, in-app payment does not settle real money yet"},
-    {"id": "C24", "area": "Vendors", "claim": "Vendors list products with photos and categories; orders arrive in the app with a notification; vendors verified before selling", "status": "LIVE_AND_VERIFIED", "evidence": "Vendor tools S1-S9 on main; vendor notifications live 2026-10-12; suspended vendors hidden", "caveat": "Vendor payouts by hand"},
-    {"id": "C25", "area": "Corporate", "claim": "Company sponsors gym access; chooses eligible staff and how much is covered", "status": "LIVE_AND_VERIFIED", "evidence": "B2B foundation, programmes, sponsor billing live 2026-09-30 to 2026-10-04", "caveat": ""},
-    {"id": "C26", "area": "Corporate", "claim": "Monthly insights: participation, gyms and trainers used, billing, CSV download", "status": "LIVE_AND_VERIFIED", "evidence": "B2B analytics merged 2026-10-07", "caveat": "Any chart in a post is illustrative and must be labelled"},
-    {"id": "C27", "area": "Corporate", "claim": "Company challenges and groups with a leaderboard", "status": "LIVE_AND_VERIFIED", "evidence": "B2B org challenges merged 2026-10-04", "caveat": ""},
-    {"id": "C28", "area": "Insurance", "claim": "Partnerships with insurance providers", "status": "PLANNED", "evidence": "Nothing in the product or records", "caveat": "Only an invitation to talk; never imply an existing insurer partnership"},
-    {"id": "C29", "area": "Social", "claim": "Groups, challenges and leaderboards (first name, last initial; can opt out)", "status": "LIVE_AND_VERIFIED", "evidence": "Activity sharing live 2026-09-26; sharing on by default 2026-10-19", "caveat": "Since 2026-10-19 sharing is ON by default: say members can switch it off, not that it is private"},
-    {"id": "C30", "area": "Activity", "claim": "Weekly goal and streaks", "status": "LIVE_AND_VERIFIED", "evidence": "Activity engine live 2026-09-24", "caveat": ""},
-    {"id": "C31", "area": "Activity", "claim": "Phone step counting and GPS run recording", "status": "LIVE_AND_VERIFIED", "evidence": "Android, Play production", "caveat": "Android only. iPhone run recording is on TestFlight, not the App Store"},
-    {"id": "C32", "area": "Platform", "claim": "App available on Google Play", "status": "LIVE_AND_VERIFIED", "evidence": "Play production 1.0.5, 2026-12-07", "caveat": ""},
-    {"id": "C33", "area": "Platform", "claim": "App available on the App Store (iPhone)", "status": "AVAILABLE_IN_CLOSED_TESTING", "evidence": "iOS 1.0.5 on TestFlight only (2026-12-12); not submitted", "caveat": "Several direct-to-Instagram reels already say 'Google Play & App Store': owner to decide"},
-    {"id": "C34", "area": "Lead capture", "claim": "Comment a keyword and we send you a DM", "status": "REQUIRES_CONFIRMATION", "evidence": "social/ops/comment-to-dm-design.md: docs only, nothing built in Meta", "caveat": "Only promise a DM if someone answers keyword comments by hand within 24 hours. Owner to name who."},
-    {"id": "C35", "area": "Marketplace", "claim": "Delivery of orders", "status": "REQUIRES_CONFIRMATION", "evidence": "Product says collect at a partner gym; some direct posts say 'delivery chap'", "caveat": "Say 'collect at a partner gym', never 'delivery'"},
-    {"id": "C37", "area": "Trainers", "claim": "Clients book a session from the trainer's open slots; cancellation rules are shown at booking", "status": "LIVE_AND_VERIFIED", "evidence": "Trainer booking live; refund and cancellation flows live (functions#73, mobile#48)", "caveat": "Do not add 'paid before the session' (C19)"},
-    {"id": "C36", "area": "Ecosystem", "claim": "Gyms, trainers, fitness products and activity in one app", "status": "LIVE_AND_VERIFIED", "evidence": "All four areas live in the Play app (marketplace payment caveat above)", "caveat": "The flagship ecosystem message is safe; individual parts keep their own caveats"}
+    {
+      "id": "C01",
+      "area": "Passes",
+      "claim": "One FitFlex pass opens many partner gyms in its tier",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Pass tiers and tier gym list on main; Play 1.0.5 production 2026-12-07",
+      "caveat": "Say 'partner gyms'; never imply a gym count"
+    },
+    {
+      "id": "C02",
+      "area": "Passes",
+      "claim": "Pass prices: Basic TZS 60,000/16 visits, Pro 150,000/18, Premium 250,000/20, Executive 400,000/24",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04",
+      "caveat": "Owner must confirm the prices are active in production before any price post. Keep prices out of Feb posts."
+    },
+    {
+      "id": "C03",
+      "area": "Passes",
+      "claim": "Upgrade a pass in place: pay the difference, keep end date and used visits",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Code on main (functions#148, mobile#102). Depends on in-app payment, which runs on the AzamPay sandbox in production",
+      "caveat": "Describe the rule only once real payments are live"
+    },
+    {
+      "id": "C04",
+      "area": "Payments",
+      "claim": "Pay by M-Pesa or Airtel Money inside the app",
+      "status": "AVAILABLE_IN_CLOSED_TESTING",
+      "evidence": "AzamPay is wired on main, but production uses AZAMPAY_ENV=sandbox (payments settle without real money; owner decision 2026-12-07)",
+      "caveat": "Do not say members can pay in the app until AzamPay is switched to live. Already claimed in approved December posts: owner to decide."
+    },
+    {
+      "id": "C05",
+      "area": "Coverage",
+      "claim": "Partner gyms in Dar es Salaam",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Public /gyms list 2026-12-15: 18 active entries (15 Dar es Salaam, 1 Dodoma, 1 Tanga, 1 bad pin); many are named 'Test Gym'",
+      "caveat": "Never state a number of gyms. Never name Zanzibar, Arusha or any city without a live partner gym there. Test gyms should be hidden before a coverage campaign."
+    },
+    {
+      "id": "C06",
+      "area": "Coverage",
+      "claim": "Zanzibar availability",
+      "status": "PLANNED",
+      "evidence": "No partner gym in Zanzibar in the live list",
+      "caveat": "Only 'coming soon' wording, and only if the owner confirms Zanzibar is in the market-entry plan"
+    },
+    {
+      "id": "C07",
+      "area": "Check-in",
+      "claim": "Members check in with a QR code at the gym desk; every visit is counted",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "App QR check-in live; browser check-in flags on in production 2026-11-14; owner confirmed QR on a phone 2026-11-29",
+      "caveat": ""
+    },
+    {
+      "id": "C08",
+      "area": "Gyms",
+      "claim": "Every gym is visited and scored (equipment, amenities, facility, staff) before it joins",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Inspection scoring exists in the product and was said publicly in November posts",
+      "caveat": "Owner to confirm every listed gym was actually inspected; the live list contains test gyms"
+    },
+    {
+      "id": "C09",
+      "area": "Gyms",
+      "claim": "Verified badge after KYC; profile-complete badge",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Partner KYC module and badge live by 2026-09-29",
+      "caveat": "KYC legal text still draft pending Tanzanian counsel"
+    },
+    {
+      "id": "C10",
+      "area": "Gyms",
+      "claim": "Reviews come only from members who trained there; owners are notified of new reviews",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Review UI live 2026-09-28; partner notifications live 2026-10-12",
+      "caveat": ""
+    },
+    {
+      "id": "C11",
+      "area": "Gyms",
+      "claim": "Save gyms with the heart and filter to saved",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Shown in the app demo recording (Saved filter)",
+      "caveat": ""
+    },
+    {
+      "id": "C12",
+      "area": "Gym owners",
+      "claim": "Renewal reminders go out 3 days before, 1 day before and on the day",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Gym communication module M1-M12 live, push on in production 2026-10-02; renewal notices merged 2026-10-12",
+      "caveat": "Confirm the exact 3/1/0-day schedule is switched on in production"
+    },
+    {
+      "id": "C13",
+      "area": "Gym owners",
+      "claim": "Members grouped as slipping, at risk and stopped; message them in-app, push or SMS",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Claimed in approved November posts; communication module live",
+      "caveat": "Owner to confirm the three groups appear in the live owner app"
+    },
+    {
+      "id": "C14",
+      "area": "Gym owners",
+      "claim": "Owner dashboard shows members, check-ins and monthly statements",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Owner demo recording; settlement figures on owner dashboard",
+      "caveat": "Screens in posts show sample data and must say so"
+    },
+    {
+      "id": "C15",
+      "area": "Gym owners",
+      "claim": "Apply in the app, inspection visit, KYC once, then listed on the map",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Partner onboarding and KYC live; gym joins flow claimed since November",
+      "caveat": "Do not promise a timeline for listing"
+    },
+    {
+      "id": "C16",
+      "area": "Gym owners",
+      "claim": "Gyms are paid for network visits",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Settlement engine live but the job runs in shadow mode; payouts are made by hand",
+      "caveat": "Do not promise automatic or scheduled payouts"
+    },
+    {
+      "id": "C17",
+      "area": "Trainers",
+      "claim": "Trainer profile: who you help, photos, specialties, own price, slots, reviews from clients who booked",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Trainer interface released through 2026-10-12; profile shown in trainer demo",
+      "caveat": ""
+    },
+    {
+      "id": "C18",
+      "area": "Trainers",
+      "claim": "Build plans from the exercise library; client accepts first; edits notify the client",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Training plans engine and trainer-made plans merged 2026-10-11/12",
+      "caveat": ""
+    },
+    {
+      "id": "C19",
+      "area": "Trainers",
+      "claim": "Clients book and pay before the session; cancellation rules shown at booking; refunds tracked",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Booking and refund flows live; payment runs on the AzamPay sandbox",
+      "caveat": "Booking and the rules are fine to show; 'pay before the session' waits for live payments"
+    },
+    {
+      "id": "C20",
+      "area": "Trainers",
+      "claim": "In-app messaging; the trainer's phone number is not shared",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Confirmed by owner 2026-11-04",
+      "caveat": ""
+    },
+    {
+      "id": "C21",
+      "area": "Trainers",
+      "claim": "Weekly trainer statement of sessions delivered",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Trainer payouts statements live 2026-10-03",
+      "caveat": "Payouts themselves are made by hand: do not promise automatic payouts"
+    },
+    {
+      "id": "C22",
+      "area": "Trainers",
+      "claim": "Trainers are verified (KYC) before they appear",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Partner KYC covers partners; trainer enforcement not separately confirmed",
+      "caveat": ""
+    },
+    {
+      "id": "C23",
+      "area": "Marketplace",
+      "claim": "Members order gear and supplements in the app and collect at a partner gym",
+      "status": "AVAILABLE_IN_CLOSED_TESTING",
+      "evidence": "Marketplace readiness 2026-10-14: conditionally ready, manual payments only",
+      "caveat": "Use early-access wording; ordering works, in-app payment does not settle real money yet"
+    },
+    {
+      "id": "C24",
+      "area": "Vendors",
+      "claim": "Vendors list products with photos and categories; orders arrive in the app with a notification; vendors verified before selling",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Vendor tools S1-S9 on main; vendor notifications live 2026-10-12; suspended vendors hidden",
+      "caveat": "Vendor payouts by hand"
+    },
+    {
+      "id": "C25",
+      "area": "Corporate",
+      "claim": "Company sponsors gym access; chooses eligible staff and how much is covered",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "B2B foundation, programmes, sponsor billing live 2026-09-30 to 2026-10-04",
+      "caveat": ""
+    },
+    {
+      "id": "C26",
+      "area": "Corporate",
+      "claim": "Monthly insights: participation, gyms and trainers used, billing, CSV download",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "B2B analytics merged 2026-10-07",
+      "caveat": "Any chart in a post is illustrative and must be labelled"
+    },
+    {
+      "id": "C27",
+      "area": "Corporate",
+      "claim": "Company challenges and groups with a leaderboard",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "B2B org challenges merged 2026-10-04",
+      "caveat": ""
+    },
+    {
+      "id": "C28",
+      "area": "Insurance",
+      "claim": "Partnerships with insurance providers",
+      "status": "PLANNED",
+      "evidence": "Nothing in the product or records",
+      "caveat": "Only an invitation to talk; never imply an existing insurer partnership"
+    },
+    {
+      "id": "C29",
+      "area": "Social",
+      "claim": "Groups, challenges and leaderboards (first name, last initial; can opt out)",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Activity sharing live 2026-09-26; sharing on by default 2026-10-19",
+      "caveat": "Since 2026-10-19 sharing is ON by default: say members can switch it off, not that it is private"
+    },
+    {
+      "id": "C30",
+      "area": "Activity",
+      "claim": "Weekly goal and streaks",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Activity engine live 2026-09-24",
+      "caveat": ""
+    },
+    {
+      "id": "C31",
+      "area": "Activity",
+      "claim": "Phone step counting and GPS run recording",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Android, Play production",
+      "caveat": "Android only. iPhone run recording is on TestFlight, not the App Store"
+    },
+    {
+      "id": "C32",
+      "area": "Platform",
+      "claim": "App available on Google Play",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Play production 1.0.5, 2026-12-07",
+      "caveat": ""
+    },
+    {
+      "id": "C33",
+      "area": "Platform",
+      "claim": "App available on the App Store (iPhone)",
+      "status": "AVAILABLE_IN_CLOSED_TESTING",
+      "evidence": "iOS 1.0.5 on TestFlight only (2026-12-12); not submitted",
+      "caveat": "Several direct-to-Instagram reels already say 'Google Play & App Store': owner to decide"
+    },
+    {
+      "id": "C34",
+      "area": "Lead capture",
+      "claim": "Comment a keyword and we send you a DM (answered by hand)",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Owner confirmed in chat 2026-12-16 that they answer PASS, PARTNER, TRAINER, VENDOR and TEAM comments themselves. No automation is built (social/ops/comment-to-dm-design.md).",
+      "caveat": "Manual: reply within 24 hours. Instagram private replies must be sent within 7 days of the comment, one message per comment. Facebook comments are answered the same way. Revisit if the owner hands this over."
+    },
+    {
+      "id": "C35",
+      "area": "Marketplace",
+      "claim": "Delivery of orders",
+      "status": "REQUIRES_CONFIRMATION",
+      "evidence": "Product says collect at a partner gym; some direct posts say 'delivery chap'",
+      "caveat": "Say 'collect at a partner gym', never 'delivery'"
+    },
+    {
+      "id": "C37",
+      "area": "Trainers",
+      "claim": "Clients book a session from the trainer's open slots; cancellation rules are shown at booking",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Trainer booking live; refund and cancellation flows live (functions#73, mobile#48)",
+      "caveat": "Do not add 'paid before the session' (C19)"
+    },
+    {
+      "id": "C36",
+      "area": "Ecosystem",
+      "claim": "Gyms, trainers, fitness products and activity in one app",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "All four areas live in the Play app (marketplace payment caveat above)",
+      "caveat": "The flagship ecosystem message is safe; individual parts keep their own caveats"
+    }
   ]
 }
