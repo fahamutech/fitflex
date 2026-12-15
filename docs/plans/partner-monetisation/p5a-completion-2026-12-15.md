@@ -109,8 +109,8 @@ the M3 late-review age alert (future).
 
 Proposed commits: `9f67c4a` (#411), `760abf6` (#414), merged with main `4a93787` (#431). Migrations
 `20270226090000` and `20270226090100`, additive, unique, sorted after main's last. Rehearsal on a schema rebuilt from
-main: up/down/up passed. Full backend suite on main + #411 + #414: 4413/4413. Rerun on the head with main 4a93787: see
-§17. Mobile regression passed. Switches default off; test-only database checks intact. Runbook with deployment,
+main: up/down/up passed. Full backend suite on main + #411 + #414: 4413/4413. Rerun on the head with main 4a93787
+(`aeae0df`): 4415/4415. Mobile regression passed. Switches default off; test-only database checks intact. Runbook with deployment,
 verification and rollback: `docs/release/release-2-p4c-runbook-2026-12-15.md`. **Stopped before any production step.**
 Open: CI on the exact main-bound head (needs a PR into main), your BFast backup confirmation, your BFast settings check.
 

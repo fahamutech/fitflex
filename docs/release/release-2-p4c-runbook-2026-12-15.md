@@ -38,7 +38,7 @@ not exercise.
 | Check | Result |
 |---|---|
 | Full backend suite on main + #411 + #414 (b945623 base) | 4413 pass, 0 fail (636 s), isolated `fitflex_ci_r2_full_1215` |
-| Full backend suite on the head with main 4a93787 merged | see the P5a completion report (rerun 2026-12-15) |
+| Full backend suite on the head with main 4a93787 merged (`aeae0df`) | **4415 pass, 0 fail** (506 s), fresh isolated `fitflex_ci_r2_full_1215` |
 | Mobile regression (RC head `ddb484e`) | 2106 + 2821 pass, 1 skipped, 0 fail |
 | Contract | P4c adds routes only; no existing route changed. Portal#305 calls only P4c routes. The app calls none |
 | Switches | `PARTNER_USAGE`, `PARTNER_USAGE_ADAPTERS`, `PARTNER_USAGE_SYNTHETIC`, `PARTNER_ADDONS_SELF_SERVICE` are off unless set to a true value. Whether any is set in production is for the owner to confirm in the BFast console before deploying (I have no production access) |
