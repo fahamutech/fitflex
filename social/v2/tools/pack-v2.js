@@ -16,7 +16,7 @@ const register = JSON.parse(fs.readFileSync(path.join(CFG, 'claims-register.json
 const claims = Object.fromEntries(register.claims.map(c => [c.id, c]));
 const batch = JSON.parse(fs.readFileSync(batchPath, 'utf8'));
 const lint = lintPath && fs.existsSync(lintPath) ? JSON.parse(fs.readFileSync(lintPath, 'utf8')).findings : [];
-const plain = s => String(s || '').replace(/\*/g, '').replace(/\n/g, ' ').trim();
+const plain = s => String(s || '').replace(/\s*\[SW\?\]/g, '').replace(/\*/g, '').replace(/\n/g, ' ').trim().replace(/\.$/, '');
 
 function altFor(s) {
   const t = s.type;
