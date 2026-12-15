@@ -1527,8 +1527,7 @@
           "theme": "ink",
           "kicker": "Kutoka kwa mwanzilishi · From the founder",
           "sw": "Kwa nini tunajenga *FitFlex?*",
-          "en": "Why we're building FitFlex.",
-          "note": "Video: 30–45 s, founder to camera"
+          "en": "Why we're building FitFlex."
         }
       ],
       "production": {
@@ -1570,7 +1569,8 @@
           "B: two cutaways of the founder's real phone with the app (sample data visible)",
           "C: one wide of a real gym, only with the gym's permission and no member faces without consent"
         ],
-        "rules": "Nothing in the script may be invented: no member counts, no partner names, no quotes from anyone else. The founder's real story replaces the bracketed block."
+        "rules": "Nothing in the script may be invented: no member counts, no partner names, no quotes from anyone else. The founder's real story replaces the bracketed block.",
+        "format_note": "Video: 30–45 s, founder to camera"
       },
       "qa": {
         "scores": {

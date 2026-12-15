@@ -21,7 +21,7 @@ const base = path.dirname(path.resolve(batchPath));
 const abs = p => (p && !path.isAbsolute(p) ? path.resolve(base, p) : p);
 const W = 1080, H = 1920, FPS = 30;
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ffreel-'));
-const ff = args => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args], { stdio: 'inherit' });
+const ff = args => { try { execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args], { stdio: ['ignore', 'ignore', 'pipe'] }); } catch (e) { throw new Error(`ffmpeg exit ${e.status ?? e.signal}: ${String(e.stderr || '').trim().slice(-300) || 'no message (killed?)'}`); } };
 
 function card(slide, post, i, n, png) {
   const f = path.join(tmp, `${post.id}-${i}.html`);
@@ -75,9 +75,10 @@ for (const post of batch.posts) {
         // real app recording: phone screen cropped and placed on a branded backdrop card
         const bg = path.join(tmp, `${post.id}-bg${i}.png`); card(sc.backdrop || { type: 'statement', sw: '', theme: 'ink', chrome: true }, post, i, reel.scenes.length, bg);
         const c = sc.clip; const crop = c.crop || '720:1560:180:236'; const sw = c.width || 720;
-        ff(['-loop', '1', '-t', String(dur), '-i', bg, '-ss', String(c.from), '-t', String(dur), '-i', abs(c.src),
-          '-filter_complex', `[1:v]crop=${crop},scale=${sw}:-2,pad=iw+16:ih+16:8:8:color=0x1E293B[p];[0:v][p]overlay=(W-w)/2:${c.y || 300},setsar=1,fps=${FPS},format=yuv420p,${fade}[v]`,
-          '-map', '[v]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', seg]);
+        // shortest=1 + capped threads: without them ffmpeg can be killed for memory (exit 137) on this Mac
+        ff(['-threads', '2', '-loop', '1', '-t', String(dur), '-i', bg, '-threads', '2', '-ss', String(c.from), '-t', String(dur), '-i', abs(c.src), '-filter_threads', '2',
+          '-filter_complex', `[1:v]crop=${crop},scale=${sw}:-2,pad=iw+16:ih+16:8:8:color=0x1E293B[p];[0:v][p]overlay=(W-w)/2:${c.y || 300}:shortest=1,setsar=1,fps=${FPS},format=yuv420p,${fade}[v]`,
+          '-map', '[v]', '-an', '-c:v', 'libx264', '-threads', '2', '-preset', 'veryfast', '-crf', '19', seg]);
       } else throw new Error(`scene ${i} has neither card nor clip`);
       segs.push(seg);
     });

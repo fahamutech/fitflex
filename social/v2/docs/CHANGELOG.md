@@ -17,3 +17,13 @@ Added (all new files under `social/v2`; nothing in `social/tools`, `social/data`
 - `pilot/batch-pilot.json`, `plan/2027-01..02-calendar.json`, docs.
 
 Known limits: decisions in the dashboard live in the browser until exported and do not write `approvals.jsonl`; AI video, real filming, voiceover and licensed music are outside this system; the plugin skill SK-005 is unchanged and still produces v1-style batches if used.
+
+## 2.0.1 — 2026-12-16 (Phase 4: full January–February batch)
+
+- `batch/build-2027-01-02.js` → `batch/2027-01..02.json`: all 31 posts (8 approved pilots + 23 new), QA scores and notes.
+- Renderer: `[SW?]` reviewer markers are never drawn on slides.
+- Lint: blocks production notes on slides ("Video:", "follows this cover", TODO, bracketed fill-ins).
+- Reel builder: clip scenes use `shortest=1` and capped threads (ffmpeg was killed for memory, exit 137); ffmpeg errors now show their real message.
+- Screens README: owner-members / owner-earnings show sample amounts that read like prices; prefer check-ins / dashboard.
+- History: `history/2027-01..02-v2.jsonl` for next month's checks.
+- Calendar: P09 CTA changed to save (three lead CTAs in a row); P10 hook revised after QA.

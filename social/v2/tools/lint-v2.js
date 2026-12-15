@@ -75,6 +75,8 @@ posts.forEach((p, idx) => {
   // production honesty
   if (p.format === 'reel' && p.production_state === 'ready' && !p.reel_audio_verified) E(p, 'a reel cannot be "ready" until its exported file is checked for audio (use motion_ready or set reel_audio_verified)');
   if (p.template === 'G_story' && /testimonial|"[^"]+" —/i.test(text)) E(p, 'human story looks like a testimonial: real, consented quotes only');
+  for (const s of [...(p.slides || []), ...((p.reel?.scenes) || []).map(x => x.card || x.backdrop).filter(Boolean), p.reel?.cover].filter(Boolean))
+    for (const k of ['sw', 'en', 'note', 'why', 'footer', 'kicker']) if (/\bvideo:|follows this|\btodo\b|\[(?!SW\?)[A-Z]|founder to|timu ijaze|mwanzilishi ajaze/i.test(s[k] || '')) E(p, `production note visible on a slide (${k}): "${s[k]}"`);
   for (const s of p.slides || []) if (s.type === 'chart' && !/illustrative|mfano/i.test((s.source || 'illustrative') + (s.kicker || ''))) E(p, 'chart without an "illustrative" label or a real source');
   // diversity against the previous posts
   const prev = posts.slice(Math.max(0, idx - strategy.template_no_repeat_window), idx);

@@ -21,7 +21,8 @@ const C = {
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // *word* → highlight span; line breaks with \n
-const rich = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+// [SW?] marks a line for the Swahili reviewer: kept in the data, never rendered
+const rich = s => esc(String(s ?? '').replace(/\s*\[SW\?\]/g, '')).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
 const fileUrl = p => 'file://' + path.resolve(p).split(path.sep).map(encodeURIComponent).join('/').replace(/^%2F|^\/?/, '/');
 
 function fontCss() {

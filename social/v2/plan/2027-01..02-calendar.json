@@ -178,16 +178,15 @@
       "week": 3,
       "pillar": "partner_growth",
       "template": "B_versus",
-      "cta_type": "lead",
-      "keyword": "VENDOR",
+      "cta_type": "save",
+      "keyword": null,
       "claims": [
-        "C24",
-        "C34"
+        "C24"
       ],
       "hook_sw": "Mteja akikupata Instagram, atajuaje anaweza kukuamini?",
       "hook_en": "If a buyer finds you on Instagram, how do they know they can trust you?",
       "angle": "Trust: unknown seller vs verified vendor with photos, categories and clear prices.",
-      "change": ""
+      "change": "CTA changed to save to avoid three lead CTAs in a row."
     },
     {
       "id": "P10",
@@ -206,10 +205,10 @@
         "C09",
         "C34"
       ],
-      "hook_sw": "Gym inakuwaje mshirika wa FitFlex?",
-      "hook_en": "How does a gym become a FitFlex partner?",
+      "hook_sw": "Unadhani kujiunga na FitFlex ni makaratasi mengi?",
+      "hook_en": "Think joining FitFlex means a pile of paperwork?",
       "angle": "Four steps (apply, visit, KYC once, on the map) with real owner screens.",
-      "change": "Merges v1 P27 (same topic). Inspection claim C08 kept out until confirmed."
+      "change": "Merges v1 P27 (same topic). Inspection claim C08 kept out until confirmed. Hook revised after QA (myth-busting)."
     },
     {
       "id": "P11",
