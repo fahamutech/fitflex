@@ -38,7 +38,12 @@ function readiness(p, renderQa, reelQa) {
   const block = [];
   const f = lint.filter(x => x.id === p.id);
   f.filter(x => x.level === 'error').forEach(x => block.push(`lint: ${x.msg}`));
-  for (const id of p.claims || []) { const c = claims[id]; if (c && id !== 'C34' && c.status !== 'LIVE_AND_VERIFIED') block.push(`claim ${id} is ${c.status}`); }
+  for (const id of p.claims || []) {
+    const c = claims[id]; if (!c || id === 'C34' || c.status === 'LIVE_AND_VERIFIED') continue;
+    // early-access claims are fine when lint confirmed early-access wording for them (a warning, not an error)
+    const earlyOk = register.early_access_statuses.includes(c.status) && f.some(x => x.level === 'warn' && x.msg.startsWith(`claim ${id} (`) && /early-access wording/.test(x.msg));
+    block.push(earlyOk ? `Swahili native review` : `claim ${id} is ${c.status}`);
+  }
   if (p.cta?.type === 'lead' && claims.C34.status !== 'LIVE_AND_VERIFIED') block.push('owner must name who answers keyword comments (C34)');
   (renderQa?.slides || []).filter(s => s.problems.length).forEach(s => block.push(`slide ${s.slide}: ${s.problems.join(', ')}`));
   if (reelQa?.problems?.length) block.push(`reel: ${reelQa.problems.join(', ')}`);
