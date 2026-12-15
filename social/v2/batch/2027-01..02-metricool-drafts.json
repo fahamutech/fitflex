@@ -117,19 +117,61 @@
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=5999708236831146498"
     }
   ],
-  "not_created": {
-    "P02": "needs footage",
-    "P11": "needs street interviews",
-    "P13": "below QA target",
-    "P14": "below QA target / marketplace in testing",
-    "F01": "needs founder story",
-    "P18": "below QA target",
-    "P22": "below QA target",
-    "P24": "below QA target",
-    "P25": "needs footage",
-    "P26": "below QA target",
-    "F02": "needs photos",
-    "P28": "below QA target",
-    "P30": "below QA target"
-  }
+  "not_created": [
+    "P02",
+    "P11",
+    "F01",
+    "P25",
+    "F02"
+  ],
+  "revision_2": [
+    {
+      "id": "P13",
+      "metricool_post_id": "470255764",
+      "uuid": "-3411468829427088614",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P14",
+      "metricool_post_id": "470255796",
+      "uuid": "-4415327303764916289",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P18",
+      "metricool_post_id": "470255830",
+      "uuid": "-7763357557745563652",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P22",
+      "metricool_post_id": "470255884",
+      "uuid": "-7486308113697847408",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P24",
+      "metricool_post_id": "470255915",
+      "uuid": "742764225399636068",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P26",
+      "metricool_post_id": "470255942",
+      "uuid": "-4248283995668068004",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P28",
+      "metricool_post_id": "470255977",
+      "uuid": "34246127042841233",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P30",
+      "metricool_post_id": "470256011",
+      "uuid": "-7759696556718144469",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    }
+  ]
 }
