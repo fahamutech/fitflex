@@ -101,7 +101,7 @@ Approved by the owner on 15 December 2026. Migration `20270306090000`, data only
 
 1. Adds **Pwani → Kibiti** (`source` = `nbs-2022-phc-admin-units-vol1a`).
 2. Adds **Mtwara → Nanyamba Urban** (Nanyamba Town Council, named like the other town councils) and **retires "Nanyumbu Urban"**. No gym is moved. A gym that has it keeps it and still shows it; nobody can newly choose it.
-3. The renamed councils (Ilala, Mpanda, Lindi, Kilombero, and "City" versus "Municipal") are **not** changed. That needs a decision on names.
+3. The renamed councils (Ilala, Mpanda, Lindi, Kilombero, and "City" versus "Municipal") are **not** changed. **Owner decision, 15 December 2026: keep the current names for now.**
 
 After #432 and #439: **195 districts in use**, the same as NBS. Spec `gym-directory-mainland-areas` checks every Mainland region's count against `db/data/mainland-councils-nbs-2022.csv`. The full backend regression passes: 4551 of 4551.
 
