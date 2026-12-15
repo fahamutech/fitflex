@@ -258,7 +258,7 @@
       "week": 4,
       "pillar": "demo",
       "template": "C_demo",
-      "cta_type": "conversation",
+      "cta_type": "share",
       "keyword": null,
       "claims": [
         "C01",
@@ -268,7 +268,7 @@
       "hook_sw": "Gym yako inaonekana kwa watu wanaoitafuta?",
       "hook_en": "Can the people looking for a gym see yours?",
       "angle": "How members pick from their tier list: photos, reviews, saved gyms; real member-gyms screen.",
-      "change": ""
+      "change": " Revision 2: share CTA."
     },
     {
       "id": "P14",
@@ -278,17 +278,17 @@
       "reel_type": null,
       "audience": "member",
       "week": 4,
-      "pillar": "promo",
-      "template": "I_poster",
+      "pillar": "educational",
+      "template": "D_educational",
       "cta_type": "follow",
       "keyword": null,
       "claims": [
         "C23"
       ],
-      "hook_sw": "Umesahau gloves za gym tena?",
+      "hook_sw": "Umesahau gloves tena? Begi la gym, vitu 5.",
       "hook_en": "Forgot your gym gloves again?",
       "angle": "Early-access poster: 'Inakuja: agiza vifaa vya mazoezi, chukua kwenye gym yako.' Follow to know when it opens.",
-      "change": "Marketplace buying is AVAILABLE_IN_CLOSED_TESTING: early-access wording only."
+      "change": "Marketplace buying is AVAILABLE_IN_CLOSED_TESTING: early-access wording only. Revision 2: evergreen gym-bag checklist."
     },
     {
       "id": "F01",
@@ -356,20 +356,20 @@
       "date": "2027-02-02",
       "slot_was": "P18",
       "format": "reel",
-      "reel_type": "pov",
+      "reel_type": "educational",
       "audience": "member",
       "week": 6,
       "pillar": "educational",
-      "template": "A_lifestyle",
+      "template": "H_statement",
       "cta_type": "save",
       "keyword": null,
       "claims": [
         "C10"
       ],
-      "hook_sw": "Gym inaonekana vizuri Instagram. Ukiingia ndani je?",
-      "hook_en": "The gym looks great on Instagram. What about inside?",
+      "hook_sw": "Umeacha gym wiki mbili? Hivi ndivyo unavyorudi.",
+      "hook_en": "Skipped the gym for two weeks? Here’s how to come back.",
       "angle": "POV 'Instagram vs reality' walk-through with what to check; ends on reviews from people who trained there.",
-      "change": ""
+      "change": "Revision 2: replaced the Instagram-vs-reality angle (overlapped P04) with a comeback plan."
     },
     {
       "id": "P19",
@@ -451,7 +451,7 @@
       "hook_sw": "“Coach, bei gani? Unapatikana saa ngapi?”",
       "hook_en": "“Coach, how much? When are you free?”",
       "angle": "Chat reel: the same two questions, 20 times a day; turn: price and open slots on your profile.",
-      "change": ""
+      "change": " Revision 2: no app clip; adds a practical tip."
     },
     {
       "id": "P23",
@@ -609,10 +609,10 @@
         "C01",
         "C34"
       ],
-      "hook_sw": "Kabla hujalipa, jua gym unazoweza kutumia.",
-      "hook_en": "Before you pay, know which gyms you can use.",
+      "hook_sw": "Ulilipia gym ambayo hukuitumia?",
+      "hook_en": "Ever paid for a gym you never used?",
       "angle": "Single image with the real member-gyms screen: every partner gym in your tier, before you pay. No prices (February).",
-      "change": "Was a slide reel; a single demo image is clearer."
+      "change": "Was a slide reel; a single demo image is clearer. Revision 2: relatable hook."
     },
     {
       "id": "P31",

@@ -2276,11 +2276,11 @@
         "feel": "Curiosity about their own profile",
         "value": "What makes a profile get chosen",
         "fitflex": "Members see every partner gym in their tier, save favourites, read reviews",
-        "action": "Answer: how many photos does your profile have?",
+        "action": "Share with another gym owner",
         "save_share": "save"
       },
       "cta": {
-        "type": "conversation"
+        "type": "share"
       },
       "claims": [
         "C01",
@@ -2289,8 +2289,8 @@
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Mwanachama mwenye FitFlex pass hatafuti gym Google. Anafungua daraja lake, anaangalia picha, anasoma reviews, kisha anahifadhi anazopenda. 👀\n\nProfile yako ndipo anapoamua: picha za kweli, masaa sahihi, huduma zilizoorodheshwa, na reviews za waliofanya mazoezi kwako.\n\nGym yako ina picha ngapi kwenye profile? 👇",
-        "en": "A FitFlex pass holder doesn’t search Google for a gym. They open their tier, look at photos, read reviews and save the ones they like. 👀\n\nYour profile is where they decide: real photos, correct hours, amenities listed, and reviews from people who trained with you.\n\nHow many photos does your gym profile have? 👇"
+        "sw": "Mwanachama mwenye FitFlex pass hatafuti gym Google. Anafungua daraja lake, anaangalia picha, anasoma reviews, kisha anahifadhi anazopenda. 👀\n\nProfile yako ndipo anapoamua: picha za kweli, masaa sahihi, huduma zilizoorodheshwa, na reviews za waliofanya mazoezi kwako.\n\nMtumie mwenye gym anayehitaji kuona hii 👇",
+        "en": "A FitFlex pass holder doesn’t search Google for a gym. They open their tier, look at photos, read reviews and save the ones they like. 👀\n\nYour profile is where they decide: real photos, correct hours, amenities listed, and reviews from people who trained with you.\n\nSend this to a gym owner who needs to see it 👇"
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -2302,7 +2302,7 @@
       "production_state": "ready",
       "original": {
         "v1_slot": "P13",
-        "change": "",
+        "change": " Revision 2: share CTA.",
         "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P13/contact.png",
         "v1_hook": "Wanachama wanakuchagua kwenye orodha."
       },
@@ -2381,10 +2381,10 @@
         },
         {
           "type": "cta",
-          "cta": "conversation",
+          "cta": "share",
           "theme": "volt",
-          "sw": "Gym yako ina picha ngapi kwenye *profile?*",
-          "en": "How many photos does your gym profile have? Tell us 👇"
+          "sw": "Mtumie mwenye gym *anayehitaji kuona hii.*",
+          "en": "Send this to a gym owner who needs to see it."
         }
       ],
       "qa": {
@@ -2398,12 +2398,12 @@
           "swahili": 7,
           "audience_fit": 9,
           "value": 8,
-          "shareability": 6,
+          "shareability": 8,
           "cta_clarity": 8,
           "accuracy": 9,
           "originality": 7
         },
-        "notes": "Revision 1 (7.8 → 7.9): photo cover instead of type; still below target on shareability.",
+        "notes": "Revision 2 (7.9 → 8.1): share CTA aimed at other gym owners.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -2414,31 +2414,32 @@
       "audience": "member",
       "campaign": "ANZA NA FITFLEX",
       "week": 4,
-      "pillar": "promo",
-      "objective": "awareness",
+      "pillar": "educational",
+      "objective": "saves",
       "journey_stage": "discover",
-      "template": "I_poster",
+      "template": "D_educational",
       "series": "Tafuta · Find & train",
-      "hook": "Umesahau gloves za gym tena?",
+      "hook": "Umesahau gloves tena? Begi la gym, vitu 5.",
       "hook_en": "Forgot your gym gloves again?",
       "preflight": {
         "problem": "Forgetting gear on the way to the gym",
-        "feel": "A small, familiar annoyance",
-        "value": "Advance notice of a convenience",
-        "fitflex": "Early access: order gear in the app and collect at your gym",
-        "action": "Follow to know when it opens",
-        "save_share": "follow"
+        "feel": "A small laugh, then organised",
+        "value": "A five-item gym-bag checklist anyone can use",
+        "fitflex": "Phone for QR check-in; early-access note that gear ordering is coming",
+        "action": "Follow for more tips",
+        "save_share": "save"
       },
       "cta": {
         "type": "follow"
       },
       "claims": [
+        "C07",
         "C23"
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Umefika gym, umefungua begi… gloves hazipo. Tena. 🧤😩\n\nInakuja kwenye FitFlex: agiza vifaa vya mazoezi ndani ya app na uvichukue kwenye gym unayofanyia mazoezi. Tuko kwenye majaribio ya awali.\n\nFollow FitFlex Africa ujue ikianza.",
-        "en": "You get to the gym, open your bag… no gloves. Again. 🧤😩\n\nComing soon to FitFlex: order gym gear in the app and collect it at the gym where you train. We’re in early testing.\n\nFollow FitFlex Africa to know when it opens."
+        "sw": "Umefika gym, umefungua begi… gloves hazipo. Tena. 🧤😩\n\nBegi la gym, vitu 5: maji, taulo, gloves na viatu, nguo za kubadilisha, na simu yako (QR ya kuingia iko humo).\n\nInakuja kwenye FitFlex: kuagiza vifaa vya mazoezi ndani ya app na kuvichukua kwenye gym yako. Tuko kwenye majaribio ya awali.\n\nFollow FitFlex Africa kwa tips zaidi 💪",
+        "en": "You get to the gym, open your bag… no gloves. Again. 🧤😩\n\nThe gym bag, five things: water, a towel, gloves and trainers, a change of clothes, and your phone (your check-in QR is on it).\n\nComing soon to FitFlex: order gym gear in the app and collect it at your gym. We’re in early testing.\n\nFollow FitFlex Africa for more tips 💪"
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -2450,37 +2451,61 @@
       "production_state": "ready",
       "original": {
         "v1_slot": "P14",
-        "change": "Marketplace buying is AVAILABLE_IN_CLOSED_TESTING: early-access wording only.",
+        "change": "Marketplace buying is AVAILABLE_IN_CLOSED_TESTING: early-access wording only. Revision 2: evergreen gym-bag checklist.",
         "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P14/contact.png",
         "v1_hook": "Protein imeisha katikati ya wiki?"
       },
       "slides": [
         {
-          "type": "poster",
-          "theme": "ink",
-          "kicker": "Inakuja · Coming soon",
-          "sw": "Umesahau gloves za gym *tena?* 🧤",
-          "en": "Forgot your gym gloves again?",
-          "footer": "Inakuja: agiza vifaa, chukua gym yako"
+          "type": "tips",
+          "theme": "calm",
+          "title": "Umesahau gloves *tena?* 🧤",
+          "items": [
+            {
+              "icon": "water",
+              "sw": "Maji",
+              "en": "A water bottle"
+            },
+            {
+              "icon": "check",
+              "sw": "Taulo",
+              "en": "A small towel"
+            },
+            {
+              "icon": "dumbbell",
+              "sw": "Gloves na viatu",
+              "en": "Gloves and trainers"
+            },
+            {
+              "icon": "bag",
+              "sw": "Nguo za kubadilisha",
+              "en": "A change of clothes"
+            },
+            {
+              "icon": "qr",
+              "sw": "Simu yako, QR iko humo",
+              "en": "Your phone: your check-in QR is on it"
+            }
+          ]
         }
       ],
       "qa": {
         "scores": {
           "hook": 8,
           "relatability": 9,
-          "storytelling": 6,
+          "storytelling": 7,
           "visual": 8,
           "readability": 9,
           "brand": 9,
           "swahili": 8,
-          "audience_fit": 8,
-          "value": 6,
-          "shareability": 7,
+          "audience_fit": 9,
+          "value": 8,
+          "shareability": 8,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 8
+          "originality": 7
         },
-        "notes": "Revise or postpone: a teaser for a feature still in testing has little value today. Consider publishing when marketplace payments are live.",
+        "notes": "Revision 2 (7.9 → 8.2): now an evergreen gym-bag checklist; the marketplace mention stays early-access in the caption.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -3011,35 +3036,35 @@
       "id": "P18",
       "date": "2027-02-02T17:00:00",
       "format": "reel",
-      "reel_type": "pov",
+      "reel_type": "educational",
       "audience": "member",
       "campaign": "ENDELEA NA FITFLEX",
       "week": 6,
       "pillar": "educational",
       "objective": "saves",
-      "journey_stage": "consider",
-      "template": "A_lifestyle",
+      "journey_stage": "retain",
+      "template": "H_statement",
       "series": "Tafuta · Find & train",
-      "hook": "Gym inaonekana vizuri Instagram. Ukiingia ndani je?",
-      "hook_en": "The gym looks great on Instagram. What about inside?",
+      "hook": "Umeacha gym wiki mbili? Hivi ndivyo unavyorudi.",
+      "hook_en": "Skipped the gym for two weeks? Here’s how to come back.",
       "preflight": {
-        "problem": "Gyms look better on Instagram than inside",
-        "feel": "Knowing laugh, then savvy",
-        "value": "Four checks before paying",
-        "fitflex": "Reviews from people who trained there",
-        "action": "Save it",
+        "problem": "After two missed weeks, going back feels harder than starting",
+        "feel": "Permission to restart without guilt",
+        "value": "A four-step comeback plan",
+        "fitflex": "Weekly goal and streak restart in the app",
+        "action": "Save it for the day they go back",
         "save_share": "save"
       },
       "cta": {
         "type": "save"
       },
       "claims": [
-        "C10"
+        "C30"
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Instagram: gym ya ndoto. ✨ Ukiingia ndani: treadmill 2 kati ya 6 zinafanya kazi. 😅\n\nKabla ya kulipa: angalia picha za ndani, omba kuzunguka gym, muulize mwanachama aliyepo, na soma reviews za waliofanya mazoezi pale. Kwenye FitFlex, reviews zinatoka kwa wanachama waliofanya mazoezi pale tu.\n\n📌 Hifadhi hii kabla ya ziara yako ijayo.",
-        "en": "On Instagram: dream gym. ✨ Inside: 2 of 6 treadmills work. 😅\n\nBefore you pay: look for photos of the inside, ask for a walk-through, ask a member who’s there, and read reviews from people who trained there. On FitFlex, reviews come only from members who trained there.\n\n📌 Save this before your next gym visit."
+        "sw": "Umeacha gym wiki mbili? Hutakiwi kuanza upya, unatakiwa kurudi tu. 💪\n\n1. Anza na siku mbili wiki hii\n2. Anza mwepesi kuliko ulivyoacha\n3. Chagua muda mmoja wa kudumu\n4. Mwambie rafiki akusubiri\n\nKwenye FitFlex weka lengo la wiki, na streak yako ianze upya.\n\n📌 Hifadhi hii kwa siku utakayorudi.",
+        "en": "Skipped the gym for two weeks? You don’t need to start over, just come back. 💪\n\n1. Start with two days this week\n2. Start lighter than where you stopped\n3. Pick one fixed time\n4. Tell a friend to expect you\n\nOn FitFlex set a weekly goal and restart your streak.\n\n📌 Save this for the day you go back."
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -3047,22 +3072,21 @@
         "#FitnessTanzania"
       ],
       "assets_required": [],
-      "assets_optional": [
-        "Filmed POV walk-through of a real partner gym (with the owner’s permission) to replace the cards"
-      ],
+      "assets_optional": [],
       "production_state": "motion_ready",
       "original": {
         "v1_slot": "P18",
-        "change": "",
+        "change": "Revision 2: replaced the Instagram-vs-reality angle (overlapped P04) with a comeback plan.",
         "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P18/contact.png",
         "v1_hook": "Bango zuri. Na ndani?"
       },
       "reel": {
         "cover": {
-          "type": "photo",
-          "photo": "../../brand/photos/pexels-9545914.jpg",
-          "kicker": "POV",
-          "sw": "Instagram vs *ndani.* 😅"
+          "type": "statement",
+          "sw": "Umeacha gym wiki *mbili?*",
+          "en": "How to come back",
+          "theme": "volt",
+          "kicker": "Februari"
         },
         "sound": {
           "bpm": 104,
@@ -3098,22 +3122,24 @@
             "t0": 0,
             "t1": 2.6,
             "card": {
-              "type": "photo",
-              "photo": "../../brand/photos/pexels-9545914.jpg",
-              "sw": "Instagram: *gym ya ndoto.* ✨",
-              "en": "On Instagram: dream gym.",
-              "zoom": true
-            },
-            "zoom": true
+              "type": "statement",
+              "sw": "Umeacha gym wiki *mbili?*",
+              "en": "Skipped the gym for two weeks?",
+              "theme": "ink",
+              "kicker": "Februari"
+            }
           },
           {
             "t0": 2.6,
             "t1": 5.6,
             "card": {
-              "type": "statement",
-              "sw": "Ukiingia ndani: treadmill 2 kati ya 6 *zinafanya kazi.* 😅",
-              "en": "Inside: 2 of 6 treadmills work.",
-              "theme": "fuel"
+              "type": "tipcard",
+              "step": "1",
+              "icon": "calendar",
+              "sw": "Anza na siku *mbili* tu wiki hii.",
+              "en": "Start with just two days this week.",
+              "why": "",
+              "theme": "ink"
             }
           },
           {
@@ -3121,12 +3147,12 @@
             "t1": 8.6,
             "card": {
               "type": "tipcard",
-              "step": "Angalia · Check",
-              "icon": "search",
-              "sw": "Picha za *ndani*, si za nje tu.",
-              "en": "Photos of the inside, not just the outside.",
+              "step": "2",
+              "icon": "dumbbell",
+              "sw": "Anza *mwepesi* kuliko ulivyoacha.",
+              "en": "Start lighter than where you stopped.",
               "why": "",
-              "theme": "ink"
+              "theme": "calm"
             }
           },
           {
@@ -3134,12 +3160,12 @@
             "t1": 11.6,
             "card": {
               "type": "tipcard",
-              "step": "Uliza · Ask",
-              "icon": "pin",
-              "sw": "Omba kuzunguka gym *kabla ya kulipa.*",
-              "en": "Ask for a walk-through before you pay.",
+              "step": "3",
+              "icon": "clock",
+              "sw": "Chagua muda *mmoja* wa kudumu.",
+              "en": "Pick one fixed time and keep it.",
               "why": "",
-              "theme": "calm"
+              "theme": "ink"
             }
           },
           {
@@ -3147,12 +3173,12 @@
             "t1": 14.6,
             "card": {
               "type": "tipcard",
-              "step": "Sikiliza · Listen",
+              "step": "4",
               "icon": "users",
-              "sw": "Muulize mwanachama *aliyepo.*",
-              "en": "Ask a member who’s there.",
+              "sw": "Mwambie *rafiki* akusubiri.",
+              "en": "Tell a friend to expect you.",
               "why": "",
-              "theme": "ink"
+              "theme": "calm"
             }
           },
           {
@@ -3160,9 +3186,9 @@
             "t1": 18,
             "card": {
               "type": "fragment",
-              "icon": "star",
-              "sw": "Kwenye FitFlex, reviews zinatoka kwa *waliofanya mazoezi pale.*",
-              "en": "On FitFlex, reviews come from people who trained there.",
+              "icon": "calendar",
+              "sw": "Weka *lengo la wiki* kwenye FitFlex, streak ianze upya.",
+              "en": "Set a weekly goal in FitFlex and restart your streak.",
               "theme": "green"
             }
           },
@@ -3173,8 +3199,8 @@
               "type": "cta",
               "cta": "save",
               "theme": "volt",
-              "sw": "Hifadhi hii kabla ya ziara yako *ijayo.*",
-              "en": "Save this before your next gym visit."
+              "sw": "Hifadhi hii kwa siku *utakayorudi.*",
+              "en": "Save this for the day you go back."
             }
           }
         ],
@@ -3182,63 +3208,62 @@
           {
             "t0": 0.15,
             "t1": 2.45,
-            "text": "Instagram: gym ya ndoto. ✨"
+            "text": "Umeacha gym wiki mbili?"
           },
           {
             "t0": 2.75,
             "t1": 5.45,
-            "text": "Ukiingia ndani: treadmill 2 kati ya 6 zinafanya kazi. 😅"
+            "text": "Anza na siku mbili tu wiki hii."
           },
           {
             "t0": 5.75,
             "t1": 8.45,
-            "text": "Picha za ndani, si za nje tu."
+            "text": "Anza mwepesi kuliko ulivyoacha."
           },
           {
             "t0": 8.75,
             "t1": 11.45,
-            "text": "Omba kuzunguka gym kabla ya kulipa."
+            "text": "Chagua muda mmoja wa kudumu."
           },
           {
             "t0": 11.75,
             "t1": 14.45,
-            "text": "Muulize mwanachama aliyepo."
+            "text": "Mwambie rafiki akusubiri."
           },
           {
             "t0": 14.75,
             "t1": 17.85,
-            "text": "Kwenye FitFlex, reviews zinatoka kwa waliofanya mazoezi pale."
+            "text": "Weka lengo la wiki kwenye FitFlex, streak ianze upya."
           },
           {
             "t0": 18.15,
             "t1": 20.85,
-            "text": "Hifadhi hii kabla ya ziara yako ijayo."
+            "text": "Hifadhi hii kwa siku utakayorudi."
           }
         ]
       },
       "production": {
         "versions": {
-          "motion_ready": "Rendered educational motion reel with original sound.",
-          "pov": "Optional filmed version: phone at chest height walking into a gym, cut on each check."
+          "motion_ready": "Rendered educational motion reel with original sound."
         }
       },
       "qa": {
         "scores": {
           "hook": 8,
-          "relatability": 8,
-          "storytelling": 7,
+          "relatability": 9,
+          "storytelling": 8,
           "visual": 8,
           "readability": 8,
           "brand": 9,
           "swahili": 7,
           "audience_fit": 9,
-          "value": 8,
+          "value": 9,
           "shareability": 7,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 6
+          "originality": 8
         },
-        "notes": "Revise: overlaps P04 (gym checks). A filmed POV walk-through would make it distinct.",
+        "notes": "Revision 2 (7.8 → 8.2): replaced with a February comeback plan; no longer overlaps P04.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -3695,8 +3720,8 @@
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "“Coach bei gani?” “Unapatikana saa ngapi?” Mara 20 kwa siku. 😮‍💨\n\nKwenye FitFlex bei yako na nafasi zako ziko kwenye profile. Mteja anachagua nafasi, anabook, na sheria za kughairi anaziona wakati wa booking.\n\nSwali gani unaulizwa mara nyingi zaidi? 👇",
-        "en": "“Coach, how much?” “When are you free?” Twenty times a day. 😮‍💨\n\nOn FitFlex your price and open slots are on your profile. The client picks a slot, books, and sees the cancellation rules at booking.\n\nWhich question do you get asked most? 👇"
+        "sw": "“Coach bei gani?” “Unapatikana saa ngapi?” Mara 20 kwa siku. 😮‍💨\n\nTip: weka majibu matatu mahali mteja anaangalia kwanza: bei, muda, na unamsaidia nani.\n\nKwenye FitFlex bei yako na nafasi zako ziko kwenye profile, mteja anabook, na sheria za kughairi anaziona wakati wa booking.\n\nSwali gani unaulizwa mara nyingi zaidi? 👇",
+        "en": "“Coach, how much?” “When are you free?” Twenty times a day. 😮‍💨\n\nTip: put three answers where clients look first: price, times, and who you help.\n\nOn FitFlex your price and open slots are on your profile, the client books, and they see the cancellation rules at booking.\n\nWhich question do you get asked most? 👇"
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -3708,7 +3733,7 @@
       "production_state": "motion_ready",
       "original": {
         "v1_slot": "P22",
-        "change": "",
+        "change": " Revision 2: no app clip; adds a practical tip.",
         "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P22/contact.png",
         "v1_hook": "Bei na muda, wazi tangu mwanzo."
       },
@@ -3752,20 +3777,12 @@
               "at": 5.9
             },
             {
-              "type": "tap",
-              "at": 7.5
-            },
-            {
-              "type": "tap",
-              "at": 9.5
+              "type": "whoosh",
+              "at": 10.3
             },
             {
               "type": "whoosh",
-              "at": 11.1
-            },
-            {
-              "type": "whoosh",
-              "at": 15.1
+              "at": 14.3
             }
           ]
         },
@@ -3805,34 +3822,44 @@
           },
           {
             "t0": 6,
-            "t1": 11.2,
-            "clip": {
-              "src": "/Users/chollo/FitFlex/AppDemo/FitFlex_Trainer_Demo_9x16.mp4",
-              "from": 24.6,
-              "width": 520,
-              "y": 640
-            },
-            "backdrop": {
-              "type": "banner",
-              "theme": "ink",
-              "sw": "Bei yako na nafasi zako *ziko kwenye profile.*",
-              "en": "Your price and slots are on your profile. (Sample data)"
+            "t1": 10.4,
+            "card": {
+              "type": "tips",
+              "theme": "calm",
+              "title": "Weka majibu *3* mahali wanapoangalia",
+              "items": [
+                {
+                  "icon": "cash",
+                  "sw": "Bei yako",
+                  "en": "Your price"
+                },
+                {
+                  "icon": "calendar",
+                  "sw": "Muda unaopatikana",
+                  "en": "When you’re free"
+                },
+                {
+                  "icon": "users",
+                  "sw": "Unamsaidia nani",
+                  "en": "Who you help"
+                }
+              ]
             }
           },
           {
-            "t0": 11.2,
-            "t1": 15.2,
+            "t0": 10.4,
+            "t1": 14.4,
             "card": {
               "type": "fragment",
               "icon": "calendar",
-              "sw": "Mteja anachagua nafasi, *anabook.*",
-              "en": "The client picks a slot and books. Cancellation rules show at booking.",
+              "sw": "Kwenye FitFlex ziko kwenye *profile yako.* Mteja anabook.",
+              "en": "On FitFlex they’re on your profile. The client books, and sees the cancellation rules.",
               "theme": "ink"
             }
           },
           {
-            "t0": 15.2,
-            "t1": 19.2,
+            "t0": 14.4,
+            "t1": 18.4,
             "card": {
               "type": "cta",
               "cta": "conversation",
@@ -3854,44 +3881,39 @@
             "text": "Jibu lile lile, kila siku."
           },
           {
-            "t0": 6.15,
-            "t1": 11.05,
-            "text": "Bei yako na nafasi zako ziko kwenye profile."
+            "t0": 10.55,
+            "t1": 14.25,
+            "text": "Kwenye FitFlex ziko kwenye profile yako. Mteja anabook."
           },
           {
-            "t0": 11.35,
-            "t1": 15.05,
-            "text": "Mteja anachagua nafasi, anabook."
-          },
-          {
-            "t0": 15.35,
-            "t1": 19.05,
+            "t0": 14.55,
+            "t1": 18.25,
             "text": "Swali gani unaulizwa mara nyingi zaidi?"
           }
         ]
       },
       "production": {
         "versions": {
-          "motion_ready": "Rendered with the real trainer-profile recording (sample data)."
+          "motion_ready": "Rendered chat and tips reel with original sound; no app recording needed."
         }
       },
       "qa": {
         "scores": {
           "hook": 8,
           "relatability": 9,
-          "storytelling": 7,
+          "storytelling": 8,
           "visual": 8,
           "readability": 8,
           "brand": 9,
           "swahili": 7,
           "audience_fit": 9,
-          "value": 7,
+          "value": 8,
           "shareability": 7,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 7
+          "originality": 8
         },
-        "notes": "Revise: the edit-profile recording is less clear than a public profile view; record the public trainer profile.",
+        "notes": "Revision 2 (7.9 → 8.2): dropped the unclear edit-profile clip; adds a practical three-answers tip.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -4091,8 +4113,8 @@
       "claims": [],
       "publish_language": "sw",
       "caption": {
-        "sw": "Swali la leo 😄 Valentine’s hii, mnaenda gym pamoja au mnaangalia movie?\n\nJibu kwenye comments 👇\n1️⃣ Gym date\n2️⃣ Movie date",
-        "en": "Question of the day 😄 This Valentine’s, are you hitting the gym together or watching a movie?\n\nAnswer in the comments 👇\n1️⃣ Gym date\n2️⃣ Movie date"
+        "sw": "Swali la leo 😄 Valentine’s hii, mnaenda gym pamoja au mnaangalia movie?\n\nMkichagua gym date, jaribuni hii ya dakika 20: squats 10 kwa zamu, plank ya pamoja, na high-five kila seti 🙌\n\nJibu kwenye comments 👇\n1️⃣ Gym date\n2️⃣ Movie date",
+        "en": "Question of the day 😄 This Valentine’s, gym together or a movie?\n\nIf it’s a gym date, try this 20-minute one: 10 squats each in turns, a plank together, and a high five after every set 🙌\n\nAnswer below 👇\n1️⃣ Gym date\n2️⃣ Movie date"
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -4116,26 +4138,26 @@
           "kicker": "Valentine’s · 14.02",
           "sw": "*Gym date* au movie date?",
           "en": "Gym date or movie date?",
-          "footer": "Jibu 1 au 2 kwenye comments 👇"
+          "footer": "Gym date: dakika 20 · plank pamoja 🙌"
         }
       ],
       "qa": {
         "scores": {
           "hook": 8,
           "relatability": 8,
-          "storytelling": 5,
+          "storytelling": 6,
           "visual": 9,
           "readability": 9,
           "brand": 9,
           "swahili": 8,
           "audience_fit": 8,
-          "value": 5,
+          "value": 7,
           "shareability": 8,
           "cta_clarity": 9,
           "accuracy": 10,
           "originality": 7
         },
-        "notes": "Engagement poster; low value by design. Ramadan-aware wording.",
+        "notes": "Revision 2 (7.9 → 8.2): caption adds a 20-minute partner workout; still Ramadan-aware.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -4426,8 +4448,8 @@
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Coach, wateja wako wanasemaje kuhusu wewe? 💬\nMteja mpya anataka kujua kabla ya kukutumia ujumbe.\n\nKwenye FitFlex, profile yako inaonyesha unamsaidia nani, picha, utaalamu wako, na reviews za wateja waliobook.\n\nWewe ni coach? Andika TRAINER tukutumie hatua za kujiunga kama trainer.",
-        "en": "Coach, what do your clients say about you? 💬\nA new client wants to know before they message you.\n\nOn FitFlex your profile shows who you help, your photos, your specialties and reviews from clients who booked.\n\nAre you a coach? Comment TRAINER and we’ll send you the steps to join as a trainer."
+        "sw": "Coach, wateja wako wanasemaje kuhusu wewe? 💬\nMteja mpya anataka kujua kabla ya kukutumia ujumbe.\n\nKwenye FitFlex, profile yako inaonyesha unamsaidia nani, picha, utaalamu wako, na reviews za wateja waliobook.\n\nTip: omba review baada ya session ya tatu, na umkumbushe mteja ndani ya app.\n\nWewe ni coach? Andika TRAINER tukutumie hatua za kujiunga kama trainer.",
+        "en": "Coach, what do your clients say about you? 💬\nA new client wants to know before they message you.\n\nOn FitFlex your profile shows who you help, your photos, your specialties and reviews from clients who booked.\n\nTip: ask for a review after the third session, and remind the client in the app.\n\nAre you a coach? Comment TRAINER and we’ll send you the steps to join as a trainer."
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -4472,11 +4494,11 @@
             },
             {
               "type": "whoosh",
-              "at": 10.3
+              "at": 10.1
             },
             {
               "type": "whoosh",
-              "at": 13.700000000000001
+              "at": 14.700000000000001
             }
           ]
         },
@@ -4509,7 +4531,7 @@
           },
           {
             "t0": 7,
-            "t1": 10.4,
+            "t1": 10.2,
             "card": {
               "type": "fragment",
               "icon": "star",
@@ -4519,19 +4541,34 @@
             }
           },
           {
-            "t0": 10.4,
-            "t1": 13.8,
+            "t0": 10.2,
+            "t1": 14.8,
             "card": {
-              "type": "fragment",
-              "icon": "users",
-              "sw": "Unamsaidia nani, picha, *utaalamu.*",
-              "en": "Who you help, your photos, your specialties.",
-              "theme": "calm"
+              "type": "tips",
+              "theme": "calm",
+              "title": "Review *3* za kwanza, hivi",
+              "items": [
+                {
+                  "icon": "calendar",
+                  "sw": "Omba baada ya session ya 3",
+                  "en": "Ask after the third session, not the first"
+                },
+                {
+                  "icon": "chat",
+                  "sw": "Mkumbushe ndani ya app",
+                  "en": "Remind them in the app, not on WhatsApp"
+                },
+                {
+                  "icon": "star",
+                  "sw": "Moja ya kweli > sifa kumi",
+                  "en": "One real review beats ten compliments"
+                }
+              ]
             }
           },
           {
-            "t0": 13.8,
-            "t1": 17.8,
+            "t0": 14.8,
+            "t1": 18.8,
             "card": {
               "type": "cta",
               "cta": "lead",
@@ -4555,17 +4592,12 @@
           },
           {
             "t0": 7.15,
-            "t1": 10.25,
+            "t1": 10.05,
             "text": "Reviews kutoka kwa wateja waliobook."
           },
           {
-            "t0": 10.55,
-            "t1": 13.65,
-            "text": "Unamsaidia nani, picha, utaalamu."
-          },
-          {
-            "t0": 13.95,
-            "t1": 17.65,
+            "t0": 14.95,
+            "t1": 18.65,
             "text": "Wewe ni coach? Andika"
           }
         ]
@@ -4579,19 +4611,19 @@
         "scores": {
           "hook": 8,
           "relatability": 8,
-          "storytelling": 7,
+          "storytelling": 8,
           "visual": 8,
           "readability": 8,
           "brand": 9,
           "swahili": 7,
           "audience_fit": 9,
-          "value": 7,
+          "value": 8,
           "shareability": 7,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 7
+          "originality": 8
         },
-        "notes": "Revise: record the public trainer profile with reviews visible; the list view shows ratings small.",
+        "notes": "Revision 2 (7.8 → 8.1): adds how to earn the first three reviews.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -4713,8 +4745,8 @@
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Kutembea, kukimbia au gym? Zote zinahesabika. 💪\n\n1️⃣ Tembea dakika 20 baada ya kazi\n2️⃣ Kimbia polepole kiasi cha kuongea\n3️⃣ Gym siku 2–3 kwa wiki zinatosha kuanza\n\nKwenye FitFlex weka lengo la wiki; kuhesabu hatua na mbio za GPS ni kwa Android kwa sasa.\n\nWewe ni timu ipi? 1, 2 au 3 👇",
-        "en": "Walking, running or the gym? They all count. 💪\n\n1️⃣ Walk 20 minutes after work\n2️⃣ Run slowly enough to talk\n3️⃣ Two or three gym days a week is enough to start\n\nOn FitFlex set a weekly goal; step counting and GPS runs are Android only for now.\n\nWhich team are you? 1, 2 or 3 👇"
+        "sw": "Kutembea, kukimbia au gym? Zote zinahesabika. 💪\n\n1️⃣ Shuka daladala kituo kimoja kabla, tembea kilichobaki\n2️⃣ Kimbia mapema, kabla ya jua kali, polepole kiasi cha kuongea\n3️⃣ Gym siku 2–3 kwa wiki zinatosha kuanza\n\nKwenye FitFlex weka lengo la wiki; kuhesabu hatua na mbio za GPS ni kwa Android kwa sasa.\n\nWewe ni timu ipi? 1, 2 au 3 👇",
+        "en": "Walking, running or the gym? They all count. 💪\n\n1️⃣ Get off the daladala one stop early and walk the rest\n2️⃣ Run early, before the sun gets strong, slowly enough to talk\n3️⃣ Two or three gym days a week is enough to start\n\nOn FitFlex set a weekly goal; step counting and GPS runs are Android only for now.\n\nWhich team are you? 1, 2 or 3 👇"
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -4780,8 +4812,8 @@
               "type": "tipcard",
               "step": "1 · Kutembea",
               "icon": "run",
-              "sw": "Tembea dakika 20 *baada ya kazi.*",
-              "en": "Walk 20 minutes after work.",
+              "sw": "Shuka daladala *kituo kimoja kabla.*",
+              "en": "Get off the daladala one stop early and walk the rest.",
               "why": "",
               "theme": "ink"
             }
@@ -4792,9 +4824,9 @@
             "card": {
               "type": "tipcard",
               "step": "2 · Kukimbia",
-              "icon": "run",
-              "sw": "Kimbia polepole kiasi cha *kuongea.*",
-              "en": "Run slowly enough to hold a conversation.",
+              "icon": "clock",
+              "sw": "Kimbia mapema, *kabla ya jua kali.*",
+              "en": "Run early, before the sun gets strong, slowly enough to talk.",
               "why": "",
               "theme": "calm"
             }
@@ -4844,12 +4876,12 @@
           {
             "t0": 2.75,
             "t1": 6.05,
-            "text": "Tembea dakika 20 baada ya kazi."
+            "text": "Shuka daladala kituo kimoja kabla."
           },
           {
             "t0": 6.35,
             "t1": 9.65,
-            "text": "Kimbia polepole kiasi cha kuongea."
+            "text": "Kimbia mapema, kabla ya jua kali."
           },
           {
             "t0": 9.95,
@@ -4880,7 +4912,7 @@
       "qa": {
         "scores": {
           "hook": 8,
-          "relatability": 8,
+          "relatability": 9,
           "storytelling": 7,
           "visual": 8,
           "readability": 8,
@@ -4891,9 +4923,9 @@
           "shareability": 7,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 7
+          "originality": 8
         },
-        "notes": "Revise: tips are generic; a voiceover by a real coach would lift it.",
+        "notes": "Revision 2 (7.8 → 8.0): local, practical tips (daladala stop, before the heat).",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },
@@ -5027,8 +5059,8 @@
       "journey_stage": "convert",
       "template": "C_demo",
       "series": "Tafuta · Find & train",
-      "hook": "Kabla hujalipa, jua gym unazoweza kutumia.",
-      "hook_en": "Before you pay, know which gyms you can use.",
+      "hook": "Ulilipia gym ambayo hukuitumia?",
+      "hook_en": "Ever paid for a gym you never used?",
       "preflight": {
         "problem": "People hesitate to pay for a pass without knowing which gyms it covers",
         "feel": "Confidence",
@@ -5049,8 +5081,8 @@
       ],
       "publish_language": "sw",
       "caption": {
-        "sw": "Usilipie pass kabla ya kujua gym utakazotumia. 👀\n\nKwenye app ya FitFlex unaona gym zote washirika za daraja lako kabla ya kulipa, unahifadhi unazopenda, na unasoma reviews za waliofanya mazoezi pale.\n\nAndika PASS tukutumie link ya kupakua app.",
-        "en": "Don’t pay for a pass before you know which gyms you’ll use. 👀\n\nIn the FitFlex app you see every partner gym in your tier before you pay, save the ones you like, and read reviews from people who trained there.\n\nComment PASS and we’ll send you the app download link."
+        "sw": "Ulishawahi kulipia gym ambayo hukuitumia? 😅 Mbali sana, au haikuwa unavyotarajia.\n\nKwenye app ya FitFlex unaona gym zote washirika za daraja lako kabla ya kulipa, unahifadhi zilizo karibu na nyumbani na kazini, na unasoma reviews za waliofanya mazoezi pale.\n\nAndika PASS tukutumie link ya kupakua app.",
+        "en": "Ever paid for a gym you never used? 😅 Too far, or not what you expected.\n\nIn the FitFlex app you see every partner gym in your tier before you pay, save the ones near home and work, and read reviews from people who trained there.\n\nComment PASS and we’ll send you the app download link."
       },
       "hashtags": [
         "#FitFlexAfrica",
@@ -5062,7 +5094,7 @@
       "production_state": "ready",
       "original": {
         "v1_slot": "P30",
-        "change": "Was a slide reel; a single demo image is clearer.",
+        "change": "Was a slide reel; a single demo image is clearer. Revision 2: relatable hook.",
         "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P30/contact.png",
         "v1_hook": "Ona gym kabla ya kulipa."
       },
@@ -5072,9 +5104,9 @@
           "type": "phone",
           "theme": "ink",
           "screen": "../assets/screens/member-gyms.png",
-          "kicker": "FitFlex pass",
-          "sw": "Kabla hujalipa, jua gym *unazoweza kutumia.*",
-          "en": "Before you pay, see every partner gym your pass covers.",
+          "kicker": "Kabla hujalipa",
+          "sw": "Ulilipia gym ambayo *hukuitumia?*",
+          "en": "Ever paid for a gym you never used? See every partner gym your pass covers first.",
           "callouts": [
             {
               "icon": "pin",
@@ -5098,20 +5130,20 @@
       "qa": {
         "scores": {
           "hook": 8,
-          "relatability": 7,
-          "storytelling": 6,
+          "relatability": 9,
+          "storytelling": 7,
           "visual": 8,
           "readability": 9,
           "brand": 9,
           "swahili": 7,
           "audience_fit": 9,
           "value": 8,
-          "shareability": 6,
+          "shareability": 7,
           "cta_clarity": 8,
           "accuracy": 9,
-          "originality": 6
+          "originality": 7
         },
-        "notes": "Revise: plain demo single; consider a before/after caption or a member-voice line on the image.",
+        "notes": "Revision 2 (7.7 → 8.1): opens with a relatable hook; same real app screen.",
         "scored_by": "claude (editorial judgement, not an engagement prediction)"
       }
     },

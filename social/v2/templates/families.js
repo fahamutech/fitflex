@@ -293,6 +293,7 @@ em{font-style:normal;color:${t.hl}}
 .reel .mega{font-size:124px}.reel .h1{font-size:100px}.reel .h2{font-size:72px}.reel .en{font-size:42px}.reel .en.big{font-size:48px}
 .reel .kicker{font-size:30px}.reel .ichip.big{width:170px;height:170px}
 .reel .pad{top:220px;bottom:220px}
+.reel .tips{gap:28px}.reel .tip{padding:36px 34px}.reel .tip-h{font-size:56px}.reel .tip-en{font-size:38px}.reel .tip-ic svg{width:60px;height:60px}
 .msg{max-width:78%;padding:20px 24px 14px;border-radius:24px;font-weight:700;font-size:36px;line-height:1.25;color:#E9EDEF;display:flex;flex-direction:column}
 .msg i{font-style:normal;font-family:Mono;font-size:20px;color:#8696A0;align-self:flex-end;margin-top:6px}
 .msg.them{background:#202C33;align-self:flex-start;border-top-left-radius:6px}

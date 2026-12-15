@@ -368,6 +368,75 @@ const NEW = {
   },
 };
 
+
+// ---- Revision 2 (2026-12-16): fixes for the eight posts below the QA target ----
+NEW.P13.cta = { type: 'share' };
+NEW.P13.slides[NEW.P13.slides.length - 1] = cta('share', 'Mtumie mwenye gym *anayehitaji kuona hii.*', 'Send this to a gym owner who needs to see it.');
+NEW.P13.caption.sw = NEW.P13.caption.sw.replace('Gym yako ina picha ngapi kwenye profile? 👇', 'Mtumie mwenye gym anayehitaji kuona hii 👇');
+NEW.P13.caption.en = NEW.P13.caption.en.replace('How many photos does your gym profile have? 👇', 'Send this to a gym owner who needs to see it 👇');
+NEW.P13.preflight.action = 'Share with another gym owner';
+
+NEW.P14 = {
+  format: 'single', template: 'D_educational', objective: 'saves', journey_stage: 'discover', publish_language: 'sw', production_state: 'ready',
+  preflight: { problem: 'Forgetting gear on the way to the gym', feel: 'A small laugh, then organised', value: 'A five-item gym-bag checklist anyone can use', fitflex: 'Phone for QR check-in; early-access note that gear ordering is coming', action: 'Follow for more tips', save_share: 'save' },
+  claims: ['C07', 'C23'], cta: { type: 'follow' },
+  caption: { sw: 'Umefika gym, umefungua begi… gloves hazipo. Tena. 🧤😩\n\nBegi la gym, vitu 5: maji, taulo, gloves na viatu, nguo za kubadilisha, na simu yako (QR ya kuingia iko humo).\n\nInakuja kwenye FitFlex: kuagiza vifaa vya mazoezi ndani ya app na kuvichukua kwenye gym yako. Tuko kwenye majaribio ya awali.\n\nFollow FitFlex Africa kwa tips zaidi 💪', en: 'You get to the gym, open your bag… no gloves. Again. 🧤😩\n\nThe gym bag, five things: water, a towel, gloves and trainers, a change of clothes, and your phone (your check-in QR is on it).\n\nComing soon to FitFlex: order gym gear in the app and collect it at your gym. We’re in early testing.\n\nFollow FitFlex Africa for more tips 💪' },
+  slides: [{ type: 'tips', theme: 'calm', title: 'Umesahau gloves *tena?* 🧤', items: [{ icon: 'water', sw: 'Maji', en: 'A water bottle' }, { icon: 'check', sw: 'Taulo', en: 'A small towel' }, { icon: 'dumbbell', sw: 'Gloves na viatu', en: 'Gloves and trainers' }, { icon: 'bag', sw: 'Nguo za kubadilisha', en: 'A change of clothes' }, { icon: 'qr', sw: 'Simu yako, QR iko humo', en: 'Your phone: your check-in QR is on it' }] }],
+};
+
+NEW.P18 = {
+  format: 'reel', reel_type: 'educational', template: 'H_statement', objective: 'saves', journey_stage: 'retain', publish_language: 'sw', production_state: 'motion_ready',
+  preflight: { problem: 'After two missed weeks, going back feels harder than starting', feel: 'Permission to restart without guilt', value: 'A four-step comeback plan', fitflex: 'Weekly goal and streak restart in the app', action: 'Save it for the day they go back', save_share: 'save' },
+  claims: ['C30'], cta: { type: 'save' },
+  caption: { sw: 'Umeacha gym wiki mbili? Hutakiwi kuanza upya, unatakiwa kurudi tu. 💪\n\n1. Anza na siku mbili wiki hii\n2. Anza mwepesi kuliko ulivyoacha\n3. Chagua muda mmoja wa kudumu\n4. Mwambie rafiki akusubiri\n\nKwenye FitFlex weka lengo la wiki, na streak yako ianze upya.\n\n📌 Hifadhi hii kwa siku utakayorudi.', en: 'Skipped the gym for two weeks? You don’t need to start over, just come back. 💪\n\n1. Start with two days this week\n2. Start lighter than where you stopped\n3. Pick one fixed time\n4. Tell a friend to expect you\n\nOn FitFlex set a weekly goal and restart your streak.\n\n📌 Save this for the day you go back.' },
+  reel: reel([
+    [2.6, st('Umeacha gym wiki *mbili?*', 'Skipped the gym for two weeks?', { theme: 'ink', kicker: 'Februari' })],
+    [3, tip('1', 'calendar', 'Anza na siku *mbili* tu wiki hii.', 'Start with just two days this week.', '', { theme: 'ink' })],
+    [3, tip('2', 'dumbbell', 'Anza *mwepesi* kuliko ulivyoacha.', 'Start lighter than where you stopped.', '', { theme: 'calm' })],
+    [3, tip('3', 'clock', 'Chagua muda *mmoja* wa kudumu.', 'Pick one fixed time and keep it.', '', { theme: 'ink' })],
+    [3, tip('4', 'users', 'Mwambie *rafiki* akusubiri.', 'Tell a friend to expect you.', '', { theme: 'calm' })],
+    [3.4, frag('calendar', 'Weka *lengo la wiki* kwenye FitFlex, streak ianze upya.', 'Set a weekly goal in FitFlex and restart your streak.', { theme: 'green' })],
+    [3, cta('save', 'Hifadhi hii kwa siku *utakayorudi.*', 'Save this for the day you go back.')],
+  ], st('Umeacha gym wiki *mbili?*', 'How to come back', { theme: 'volt', kicker: 'Februari' })),
+  production: { versions: { motion_ready: 'Rendered educational motion reel with original sound.' } },
+};
+
+NEW.P22 = {
+  ...NEW.P22, template: 'H_statement',
+  caption: { sw: '“Coach bei gani?” “Unapatikana saa ngapi?” Mara 20 kwa siku. 😮‍💨\n\nTip: weka majibu matatu mahali mteja anaangalia kwanza: bei, muda, na unamsaidia nani.\n\nKwenye FitFlex bei yako na nafasi zako ziko kwenye profile, mteja anabook, na sheria za kughairi anaziona wakati wa booking.\n\nSwali gani unaulizwa mara nyingi zaidi? 👇', en: '“Coach, how much?” “When are you free?” Twenty times a day. 😮‍💨\n\nTip: put three answers where clients look first: price, times, and who you help.\n\nOn FitFlex your price and open slots are on your profile, the client books, and they see the cancellation rules at booking.\n\nWhich question do you get asked most? 👇' },
+  reel: reel([
+    [3.2, chat('DM · Instagram', [m('them', 'Coach bei gani?', '09:12'), m('them', 'Unapatikana saa ngapi?', '09:12')], { caption: 'Mara 20 kwa siku. 😮‍💨', caption_en: 'Twenty times a day.' })],
+    [2.8, st('Jibu lile lile, *kila siku.*', 'Same answer, every day.', { theme: 'fuel' })],
+    [4.4, { type: 'tips', theme: 'calm', title: 'Weka majibu *3* mahali wanapoangalia', items: [{ icon: 'cash', sw: 'Bei yako', en: 'Your price' }, { icon: 'calendar', sw: 'Muda unaopatikana', en: 'When you’re free' }, { icon: 'users', sw: 'Unamsaidia nani', en: 'Who you help' }] }],
+    [4, frag('calendar', 'Kwenye FitFlex ziko kwenye *profile yako.* Mteja anabook.', 'On FitFlex they’re on your profile. The client books, and sees the cancellation rules.', { theme: 'ink' })],
+    [4, cta('conversation', 'Swali gani unaulizwa mara nyingi *zaidi?*', 'Which question do you get asked most? 👇')],
+  ], chat('DM · Instagram', [m('them', 'Coach bei gani?', '09:12'), m('them', 'Unapatikana saa ngapi?', '09:12')], { caption: 'Mara 20 kwa siku. 😮‍💨', caption_en: 'Twenty times a day.' })),
+  production: { versions: { motion_ready: 'Rendered chat and tips reel with original sound; no app recording needed.' } },
+};
+
+NEW.P24.caption = { sw: 'Swali la leo 😄 Valentine’s hii, mnaenda gym pamoja au mnaangalia movie?\n\nMkichagua gym date, jaribuni hii ya dakika 20: squats 10 kwa zamu, plank ya pamoja, na high-five kila seti 🙌\n\nJibu kwenye comments 👇\n1️⃣ Gym date\n2️⃣ Movie date', en: 'Question of the day 😄 This Valentine’s, gym together or a movie?\n\nIf it’s a gym date, try this 20-minute one: 10 squats each in turns, a plank together, and a high five after every set 🙌\n\nAnswer below 👇\n1️⃣ Gym date\n2️⃣ Movie date' };
+NEW.P24.slides[0].footer = 'Gym date: dakika 20 · plank pamoja 🙌';
+
+NEW.P26.reel = reel([
+  [2.6, st('Coach, wateja wako wanasemaje *kuhusu wewe?*', 'Coach, what do your clients say about you?', { theme: 'volt' })],
+  [4.4, { clip: { src: DEMO('FitFlex_App_Demo_9x16_v3.mp4'), from: 20.5, width: 520, y: 640 }, backdrop: { type: 'banner', theme: 'ink', sw: 'Mteja anaona profile yako *kabla ya kukutumia ujumbe.*', en: 'Clients see your profile before they message you. (Sample data)' } }],
+  [3.2, frag('star', 'Reviews kutoka kwa wateja *waliobook.*', 'Reviews from clients who booked you.', { theme: 'ink' })],
+  [4.6, { type: 'tips', theme: 'calm', title: 'Review *3* za kwanza, hivi', items: [{ icon: 'calendar', sw: 'Omba baada ya session ya 3', en: 'Ask after the third session, not the first' }, { icon: 'chat', sw: 'Mkumbushe ndani ya app', en: 'Remind them in the app, not on WhatsApp' }, { icon: 'star', sw: 'Moja ya kweli > sifa kumi', en: 'One real review beats ten compliments' }] }],
+  [4, cta('lead', 'Wewe ni coach? Andika', 'We’ll send you the steps to join as a trainer.', { keyword: 'TRAINER' })],
+], st('Wateja wako wanasemaje *kuhusu wewe?*', 'What do your clients say about you?', { theme: 'volt', kicker: 'Coach' }));
+NEW.P26.caption.sw = NEW.P26.caption.sw.replace('Wewe ni coach? Andika TRAINER', 'Tip: omba review baada ya session ya tatu, na umkumbushe mteja ndani ya app.\n\nWewe ni coach? Andika TRAINER');
+NEW.P26.caption.en = NEW.P26.caption.en.replace('Are you a coach? Comment TRAINER', 'Tip: ask for a review after the third session, and remind the client in the app.\n\nAre you a coach? Comment TRAINER');
+
+NEW.P28.caption.sw = NEW.P28.caption.sw.replace('1️⃣ Tembea dakika 20 baada ya kazi\n2️⃣ Kimbia polepole kiasi cha kuongea', '1️⃣ Shuka daladala kituo kimoja kabla, tembea kilichobaki\n2️⃣ Kimbia mapema, kabla ya jua kali, polepole kiasi cha kuongea');
+NEW.P28.caption.en = NEW.P28.caption.en.replace('1️⃣ Walk 20 minutes after work\n2️⃣ Run slowly enough to talk', '1️⃣ Get off the daladala one stop early and walk the rest\n2️⃣ Run early, before the sun gets strong, slowly enough to talk');
+NEW.P28.reel.scenes[1].card = tip('1 · Kutembea', 'run', 'Shuka daladala *kituo kimoja kabla.*', 'Get off the daladala one stop early and walk the rest.', '', { theme: 'ink' });
+NEW.P28.reel.scenes[2].card = tip('2 · Kukimbia', 'clock', 'Kimbia mapema, *kabla ya jua kali.*', 'Run early, before the sun gets strong, slowly enough to talk.', '', { theme: 'calm' });
+NEW.P28.reel.subtitles[1].text = 'Shuka daladala kituo kimoja kabla.'; NEW.P28.reel.subtitles[2].text = 'Kimbia mapema, kabla ya jua kali.';
+
+NEW.P30.caption.sw = 'Ulishawahi kulipia gym ambayo hukuitumia? 😅 Mbali sana, au haikuwa unavyotarajia.\n\nKwenye app ya FitFlex unaona gym zote washirika za daraja lako kabla ya kulipa, unahifadhi zilizo karibu na nyumbani na kazini, na unasoma reviews za waliofanya mazoezi pale.\n\nAndika PASS tukutumie link ya kupakua app.';
+NEW.P30.caption.en = 'Ever paid for a gym you never used? 😅 Too far, or not what you expected.\n\nIn the FitFlex app you see every partner gym in your tier before you pay, save the ones near home and work, and read reviews from people who trained there.\n\nComment PASS and we’ll send you the app download link.';
+NEW.P30.slides[0] = { ...NEW.P30.slides[0], kicker: 'Kabla hujalipa', sw: 'Ulilipia gym ambayo *hukuitumia?*', en: 'Ever paid for a gym you never used? See every partner gym your pass covers first.' };
+
 const posts = [];
 for (const c of cal.posts) {
   const p = pilot.posts.find(x => x.id === c.id);
@@ -399,21 +468,21 @@ const QA = {
   P10: [[8, 8, 7, 8, 9, 9, 7, 9, 9, 6, 8, 9, 7], 'Revision 1 (7.8 → 8.0): myth-busting cover hook.'],
   P11: [[8, 9, 7, null, null, 9, 7, 9, 6, 8, 8, 10, 8], 'Concept only until filmed; visual and readability scored after the edit.'],
   P12: [[9, 9, 8, 8, 8, 9, 7, 9, 6, 9, 9, 9, 8], 'Strong comedy beat; chips joke may need a native check for tone.'],
-  P13: [[8, 8, 7, 9, 8, 9, 7, 9, 8, 6, 8, 9, 7], 'Revision 1 (7.8 → 7.9): photo cover instead of type; still below target on shareability.'],
-  P14: [[8, 9, 6, 8, 9, 9, 8, 8, 6, 7, 8, 9, 8], 'Revise or postpone: a teaser for a feature still in testing has little value today. Consider publishing when marketplace payments are live.'],
+  P13: [[8, 8, 7, 9, 8, 9, 7, 9, 8, 8, 8, 9, 7], 'Revision 2 (7.9 → 8.1): share CTA aimed at other gym owners.'],
+  P14: [[8, 9, 7, 8, 9, 9, 8, 9, 8, 8, 8, 9, 7], 'Revision 2 (7.9 → 8.2): now an evergreen gym-bag checklist; the marketplace mention stays early-access in the caption.'],
   P16: [[9, 9, 8, 8, 8, 9, 7, 9, 6, 9, 9, 9, 8], 'Very shareable; leaderboard wording kept to what the product does.'],
   P17: [[8, 9, 8, 8, 8, 9, 7, 9, 7, 7, 8, 9, 7], 'The 34/31/40 line is the hook; labelled as an example.'],
-  P18: [[8, 8, 7, 8, 8, 9, 7, 9, 8, 7, 8, 9, 6], 'Revise: overlaps P04 (gym checks). A filmed POV walk-through would make it distinct.'],
+  P18: [[8, 9, 8, 8, 8, 9, 7, 9, 9, 7, 8, 9, 8], 'Revision 2 (7.8 → 8.2): replaced with a February comeback plan; no longer overlaps P04.'],
   P19: [[8, 8, 8, 8, 8, 9, 7, 9, 9, 6, 8, 9, 7], 'Useful owner routine; check-ins screen chosen to avoid sample prices.'],
   P21: [[8, 8, 7, 8, 9, 9, 7, 9, 9, 8, 8, 9, 8], 'Publish only once Ramadan’s start is confirmed; tone kept respectful, no medical claims.'],
-  P22: [[8, 9, 7, 8, 8, 9, 7, 9, 7, 7, 8, 9, 7], 'Revise: the edit-profile recording is less clear than a public profile view; record the public trainer profile.'],
-  P24: [[8, 8, 5, 9, 9, 9, 8, 8, 5, 8, 9, 10, 7], 'Engagement poster; low value by design. Ramadan-aware wording.'],
+  P22: [[8, 9, 8, 8, 8, 9, 7, 9, 8, 7, 8, 9, 8], 'Revision 2 (7.9 → 8.2): dropped the unclear edit-profile clip; adds a practical three-answers tip.'],
+  P24: [[8, 8, 6, 9, 9, 9, 8, 8, 7, 8, 9, 10, 7], 'Revision 2 (7.9 → 8.2): caption adds a 20-minute partner workout; still Ramadan-aware.'],
   P25: [[8, 8, 7, 6, 8, 9, 7, 8, 7, 8, 8, 9, 7], 'Animatic only; needs lifestyle footage and a real challenge recording.'],
-  P26: [[8, 8, 7, 8, 8, 9, 7, 9, 7, 7, 8, 9, 7], 'Revise: record the public trainer profile with reviews visible; the list view shows ratings small.'],
+  P26: [[8, 8, 8, 8, 8, 9, 7, 9, 8, 7, 8, 9, 8], 'Revision 2 (7.8 → 8.1): adds how to earn the first three reviews.'],
   F02: [[7, 8, 7, null, null, 9, 7, 8, 6, 6, 8, 10, 7], 'Needs real behind-the-scenes photos and the team’s two true sentences.'],
-  P28: [[8, 8, 7, 8, 8, 9, 7, 8, 8, 7, 8, 9, 7], 'Revise: tips are generic; a voiceover by a real coach would lift it.'],
+  P28: [[8, 9, 7, 8, 8, 9, 7, 8, 8, 7, 8, 9, 8], 'Revision 2 (7.8 → 8.0): local, practical tips (daladala stop, before the heat).'],
   P29: [[8, 8, 8, 8, 8, 9, 7, 9, 9, 6, 8, 9, 7], 'Practical owner timeline.'],
-  P30: [[8, 7, 6, 8, 9, 9, 7, 9, 8, 6, 8, 9, 6], 'Revise: plain demo single; consider a before/after caption or a member-voice line on the image.'],
+  P30: [[8, 9, 7, 8, 9, 9, 7, 9, 8, 7, 8, 9, 7], 'Revision 2 (7.7 → 8.1): opens with a relatable hook; same real app screen.'],
 };
 for (const p of out.posts) {
   const q = QA[p.id]; if (!q) continue;
