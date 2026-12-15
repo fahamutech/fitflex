@@ -234,7 +234,16 @@ Docs (this PR): reconciliation, this report, P5b plan, P5c assessment, Release 2
 
 ## 17. PR and CI status
 
-Filled in at merge time (see the end of this file).
+| PR | Head tested by CI | CI | Merged into release-candidate |
+|---|---|---|---|
+| fahamutech/fitflex-functions#434 | `1c9a454` | Backend unit tests: pass (4569 tests) | **yes**, `48dffb7` (2026-12-15) |
+| fahamutech/fitflex-portal#339 | `2dc949e` | Type-check and build, e2e 1/3, 2/3, 3/3, build flags, commercial centre with real backend: all pass | **yes**, `f49c622` (2026-12-15) |
+| fahamutech/fitflex#187 (docs) | | no checks in this repo | merged after this table |
+
+The run on the previous backend head `5ef3564` had one failure outside P5a: gym directory test E-19
+(`gym-directory-p2-corrections.specs.mjs:340`, two identical Quick Add sends at the same moment, one answered
+`possible_duplicate` 409 instead of 201). It passed on the next head. Recorded as a flaky test for the gym directory
+workstream (BL-54); not changed here. Nothing is on `main`; nothing is deployed.
 
 ## 18. Security and privacy
 
@@ -253,6 +262,7 @@ person yet.
 | BL-51 (new) | Late-review age alert (M3) | future |
 | BL-52 (new) | Retention setting (no value = keep) | future; period needs counsel (BL-19) |
 | BL-53 (new) | Hot-account throughput falls as its month grows (per-account totals recomputed) | future; measure in P5b |
+| BL-54 (new) | Gym directory E-19 concurrent Quick Add test is flaky in CI (another workstream) | report to that workstream |
 | BL-44 | Advanced rating models | future unless you approve a requirement |
 | BL-46 | Meta WhatsApp production | open |
 | BL-14 / BL-19 | Accountant on tax and recognition; counsel on retention | open |
