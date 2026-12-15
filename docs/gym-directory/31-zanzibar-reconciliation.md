@@ -95,15 +95,17 @@ These match one-to-one. The names differ because of renaming or because the FitF
 
 I have **not** checked whether any of these councils were upgraded (for example to City) after the 2022 census. NBS 2022 is a census-date snapshot, so a "City" label may be newer and correct. The names need a decision; the counts do not depend on it.
 
-### Recommendation (not done; needs your approval)
+### Fix: fahamutech/fitflex-functions#439 (open, into release-candidate, stacked on #432)
 
-A new, small backend migration on release-candidate, with the flags still off:
+Approved by the owner on 15 December 2026. Migration `20270306090000`, data only, flags still off:
 
-1. Add **Pwani → Kibiti** as a district (`source` = NBS 2022 vol 1a).
-2. Correct **Mtwara → Nanyumbu Urban** to **Nanyamba Town**. The safest way is to add the new row and retire the old one, the same pattern C1 used for Zanzibar West, so any gym already pointing at it keeps a valid value and a supervisor reassigns it. A read-only count on live would show whether any gym uses it.
-3. Optionally, align the four renamed councils (Ilala, Mpanda, Lindi, Kilombero) with their official names. I'd keep this display-only (`name`/`nameSw`) and leave the ids unchanged.
+1. Adds **Pwani → Kibiti** (`source` = `nbs-2022-phc-admin-units-vol1a`).
+2. Adds **Mtwara → Nanyamba Urban** (Nanyamba Town Council, named like the other town councils) and **retires "Nanyumbu Urban"**. No gym is moved. A gym that has it keeps it and still shows it; nobody can newly choose it.
+3. The renamed councils (Ilala, Mpanda, Lindi, Kilombero, and "City" versus "Municipal") are **not** changed. That needs a decision on names.
 
-The migration `20270303090000` is already in release-candidate, so it is not edited in place.
+After #432 and #439: **195 districts in use**, the same as NBS. Spec `gym-directory-mainland-areas` checks every Mainland region's count against `db/data/mainland-councils-nbs-2022.csv`. The full backend regression passes: 4551 of 4551.
+
+Still needed before live: a read-only count of gyms with `adminDistrictId = 'tzd-mtwara-nanyumbu-urban'`, which needs the owner's go-ahead.
 
 What is known about the unit: NBS counts **councils**. The FitFlex list is also one row per council (city/municipal/town councils appear separately from the district council of the same name), so the two lists are directly comparable.
 - Nationwide ward import stays deferred, as approved.
