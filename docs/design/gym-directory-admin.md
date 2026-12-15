@@ -75,3 +75,7 @@ Adding one asks who allowed it. Save stays off until that, the note, the descrip
 3. Names, focus and keyboard use are checked in the browser tests. No automated scanner exists in the portal, and adding one is a new dependency (not done).
 4. No price, tier, commission, payout or owner field appears.
 5. A photo cannot be saved without who allowed it, a note, a description and the confirmation.
+
+## Phase 2 corrections (22)
+
+Added on 2026-12-14: overview, map, checking queue, Quick Add for phones, owner permission card, archive and restore, preview, social links and internal notes. Buttons follow the two permissions. Screenshots are in `docs/gym-directory/phase-2-corrections-screens/`.

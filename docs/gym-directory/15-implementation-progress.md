@@ -1,6 +1,6 @@
 # Gym Directory & Ownership Claiming — 15 Implementation progress
 
-Updated 2026-12-14 (Phase 2 built).
+Updated 2026-12-15 (Phase 2 corrections built, waiting for review).
 
 | Item | State |
 |---|---|
@@ -12,6 +12,7 @@ Updated 2026-12-14 (Phase 2 built).
 | Production assessment | run by the owner on 2026-12-13 (below) |
 | Promotion to `main`, flags | not requested |
 | Phase 2, Admin Directory Management | **merged** into release-candidate (21): functions#418, portal#322; switched off |
+| Phase 2 corrections | built, **not merged** (22): functions#421, portal#329; switched off |
 | Seven ownerless gyms | separate workstream; script ready, not run (18) |
 
 **Production assessment (2026-12-13).** Run by the owner with `docs/uat/gym-directory-prod-assessment-1213.sh`: read-only, rolled back, no names or amounts read.

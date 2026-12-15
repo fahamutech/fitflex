@@ -2,6 +2,8 @@
 
 2026-12-14. Admin Directory Management: functions#418 and portal#322, **merged** into release-candidate on 2026-12-14. **Dormant: off in every environment.**
 
+> Corrected by 22: who may use the older routes, what is needed to publish, and HEIC photos, which do **not** work as this report says.
+
 ## Recommendation
 
 Merged after all GitHub checks passed and the owner approved. Nothing is on `main`. Phase 3 needs the owner's approval.
