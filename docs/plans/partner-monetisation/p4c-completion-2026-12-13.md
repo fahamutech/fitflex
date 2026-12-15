@@ -10,6 +10,11 @@ Related documents (same folder): `p4c-reconciliation-2026-12-12.md` (receipt, co
 before building), `p4c-traceability-2026-12-13.md` (53 acceptance criteria and the required tests, with evidence),
 `backlog-2026-12-01.md`. Backend design and API: `fitflex-functions/docs/partner-usage-api.md`.
 
+**Status update 2026-12-15** (section 37 has the detail): P4c is complete and merged into `release-candidate` in all three
+repositories (functions#411, portal#305, docs fitflex#167). It is **not on `main`** and not deployed: the fix-only
+Release 1 to `main` on 2026-12-15 left it out on purpose. Putting P4c on `main` needs your explicit go-ahead; P5 needs
+your explicit authorisation. Nothing in P4c has changed since the merge.
+
 How to read this report: **Implemented** = built, tested, switched off. **Test-only configuration** = exists only in
 tests (no real rate, allowance or pack anywhere). **Future** = designed, not built. **Undecided** = waits for you.
 
@@ -311,7 +316,7 @@ billing). Every admin route needs an admin with a listed scope; partner routes r
 |---|---|---|
 | fitflex-functions | fahamutech/fitflex-functions#411 (slice 0 195eb78 + P4c f126b21) | CI passed; **merged into `release-candidate`** 2026-12-13 (1f134cc) |
 | fitflex-portal | fahamutech/fitflex-portal#305 (cad8e26) | CI passed (all six jobs, incl. the commercial centre against backend `release-candidate` with P4c); **merged into `release-candidate`** 2026-12-13 (83fe351) |
-| fitflex (docs) | this pull request | Open |
+| fitflex (docs) | fahamutech/fitflex#167 (9d724b5, 1cb926b) | **Merged into `release-candidate`** 2026-12-13 (d19f059) |
 
 Nothing on `main`. Nothing deployed.
 
@@ -321,6 +326,12 @@ None open in P4c code. Found and fixed during the full run: usage read routes li
 scope-registry test cannot read (now literals); the add-on vs next-tier comparison counted the base plan twice and used
 the partner's own plan rank instead of the previewed plan's (fixed, tested). Two older specs asserted that no usage
 table exists; they now assert that nothing writes to them and that no shadow observation becomes usage.
+
+Found after the merge: the slice-0 test "failed observations at the alert level" (BL-34) failed now and then. The test
+before it records four failures without waiting for them; the last could land after its clean-up, so the next test
+counted three instead of two. Test only, no application defect. Fixed by fahamutech/fitflex-functions#414 (merged into
+`release-candidate` 2026-12-13, 476bc5a; 8 of 8 passes with the race forced). #414 is not on `main` because it needs the
+P4c code.
 
 ## 32. Updated backlog and risk register
 
@@ -359,10 +370,40 @@ production holds usage data.
 
 ## 36. Recommended P5 scope
 
-To be authorised by you; nothing started. Recommendation: (1) the decisions still open (D-11, D-15, D-19, D-25, D-27,
-allowance numbers D-8); (2) BL-41 and BL-43; (3) a live read-only shadow of usage on real (test-data) production sources
+To be authorised by you; nothing started. Recommendation: (1) the decisions still open (D-11, D-15, D-19, D-25, D-26,
+D-27, allowance numbers D-8); (2) BL-41 and BL-43; (3) a live read-only shadow of usage on real (test-data) production sources
 with the adapters on and nothing billable, to measure volumes and reconciliation quality before any price is set;
 (4) a provider-cost table and margin report. Partner screens stay in P6.
+
+## 37. Status refresh, 2026-12-15
+
+| Item | State |
+|---|---|
+| functions `release-candidate` | Contains P4c (1f134cc). CI on the merge commit: passed. Eight later merges by other work (gym directory, AzamPay slow reply, owner counters, #414); none touches the usage service, routes or P4c migrations. Every completed CI run since: passed. The newest head (45f9636) was still running at the time of writing |
+| portal `release-candidate` | Contains P4c (83fe351). CI on the merge commit: passed. Later merges (gym directory, Phase 2B fixes, organiser and trainer fixes) touch no usage screen or usage client. Two later runs failed one browser test each, both outside P4c (events reward-desk ledger, the known flake BL-31; member-portal activity); runs after them passed |
+| parent `release-candidate` | Contains the P4c documents (d19f059) |
+| `main`, all three repositories | **P4c not included.** Release 1 (functions#420 3a77322, portal#327 b35e5d1, parent fitflex#179) promoted fixes only, on 2026-12-15 |
+| Production | Nothing deployed from P4c. No P4c migration has run on production. Every usage switch off |
+| Release plan | The RC-to-main plan of 2026-12-14 lists P4c as Release 2, Group B, with the gate "owner go-ahead to put P4c on `main`" still open. Release 2 also carries the gym-directory work and the shared gates there (back-up, migrations in order, switches confirmed off, full CI on the exact head) |
+
+### What is pending
+
+| # | Item | Who |
+|---|---|---|
+| 1 | Review this report and accept P4c (or list changes) | You |
+| 2 | Go-ahead to put P4c on `main` (Release 2, Group B). Two migrations (`20270226090000-partner-unapplied-p4c0`, `20270226090100-partner-usage-p4c`) would then run on production; all switches stay off | You |
+| 3 | Open decisions: D-11, D-15, D-19, D-25, D-26, D-27; allowance numbers (D-8); campaign packs (D-4); new questions P4C-Q1 to Q4 (section 3) | You |
+| 4 | Native Swahili review of the Usage Centre strings (English placeholders today) | Native reviewer |
+| 5 | Counsel: pack expiry, overage authorisation wording, retention (BL-19); tax and invoice numbering (BL-14, BL-16) | Counsel / accountant |
+| 6 | Before any meter can be billable: BL-41 (one extra connection per usage transaction) and BL-43 (provider cost table) | Build, after your go-ahead |
+| 7 | Not verified: a live (production) run of anything in P4c. Mobile suite not re-run (no mobile change) | — |
+
+### What is next
+
+1. Nothing proceeds without you. P5 is not started.
+2. If you accept P4c: say whether it joins Release 2 (to `main`) now or waits.
+3. If you authorise P5: the recommendation is section 36 (decisions, BL-41 and BL-43, a read-only shadow of real usage
+   volumes with nothing billable, provider costs and margin). Partner screens stay in P6.
 
 ## Standing reminders
 
