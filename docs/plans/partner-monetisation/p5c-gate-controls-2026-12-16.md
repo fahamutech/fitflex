@@ -103,7 +103,7 @@ No code path deletes or edits an approved row to get around the check, and none 
 
 ### B2. Frequency
 - **Proposed:** once per lifecycle run (the scheduled job), for all accounts. Also on demand: `POST /admin/partner-usage/overage/reconcile` (operate scope), optionally for one account.
-- **Not yet scheduled:** today it runs only on demand. Wiring it into the scheduled run is part of the follow-up (B4). Usage charging is off, so nothing needs it before then.
+- **Scheduled (dormant):** the hourly `partner-usage` job now reconciles after its sweep (branch `feat/partner-p5c-controls-1216`). The job only runs when `PARTNER_USAGE` and `PARTNER_BILLING_JOBS` are on; both are off.
 
 ### B3. Alert handling
 1. The reconciliation takes a read-only snapshot (REPEATABLE READ).
@@ -114,9 +114,9 @@ No code path deletes or edits an approved row to get around the check, and none 
 6. To close an alert, one person files `usage_overage_use_repair` and a second approves it. The approval locks the account, recounts, writes the exact figure and closes the alert.
 7. No partner is charged, refunded or restricted by an alert.
 
-### B4. Stale reconciliation detection (to build in the follow-up)
-- **Gap today:** a reconciliation run leaves no record of itself, so a job that silently stops running cannot be detected.
-- **Planned:** each run records when it started and finished, what it checked and how many differences it found, as a `PartnerBillingEvent` kind `usage_overage_reconciled` (no new table). The usage health view would then show the time of the last successful run and flag it as **stale** when it is older than a set threshold. The threshold is a setting; 26 hours for a daily job is proposed for testing only.
+### B4. Stale reconciliation detection (built, branch `feat/partner-p5c-controls-1216`)
+- Each completed run writes a `PartnerBillingEvent` of kind `usage_overage_reconciled`: scope, rows checked, differences, alerts opened, start and finish. No personal data.
+- `GET /admin/partner-usage/overage/alerts` returns `reconciliation { lastFullRunAt, staleAfterHours, stale, neverRun }`. The threshold is `PARTNER_USAGE_RECONCILE_STALE_HOURS`; the default of 26 hours is a test value for the owner to confirm.
 - Live usage charging must not start while reconciliation is stale. That is part of the "operational monitoring before live charging" condition in §9.
 
 ### B5. Recovery
@@ -126,9 +126,72 @@ No code path deletes or edits an approved row to get around the check, and none 
 - **A rating written between snapshot and repair:** the repair recounts under the lock, so the figure it writes is current.
 
 ### B6. Before live charging (§9)
-1. Scheduled reconciliation.
-2. The stale-run indicator (B4).
+1. Scheduled reconciliation (built, dormant).
+2. The stale-run indicator (B4, built).
 3. A named owner of the alert queue, with a response time.
 4. The alert routed to the operations channel. This needs `OPS_ALERT_EMAILS` or equivalent; it is not configured for partner billing today.
 
-None of these is in place yet, and live charging is not authorised.
+Items 3 and 4 are not in place, and live charging is not authorised.
+
+## Part C: R-14 request idempotency and business duplicates (owner §5)
+
+Branch `feat/partner-p5c-controls-1216` (functions and portal). Reusable helper: `src/shared/request-idempotency.mjs`.
+
+**Idempotency key.** Financial requests (`POST /admin/partner-billing/requests`) accept an optional key, either as an `Idempotency-Key` header or as `idempotencyKey` in the body.
+- The key is 8 to 100 characters and belongs to the person who sent it.
+- The same key with the same canonical request (kind plus payload) returns the original request: 200, `replayed: true`.
+- The same key with a different request is refused: 409 `idempotency_key_conflict`, with the original request's id.
+- Simultaneous sends with one key create exactly one request (advisory lock, plus a unique index on person and key).
+- Partner usage reservations already followed this rule (P5c gate R-14).
+
+**Business duplicates.** For kinds that move or owe money and can legitimately repeat, a later request that would do the same thing as an earlier one is flagged `possible_duplicate` in its summary. "The same thing" means the same kind, account and normalised payload. The earlier request must be pending, or approved within the last 24 hours (a test setting).
+- These kinds are watched: `one_time_charge`, `credit_note`, `account_credit`, `debit_adjustment`, `unused_prepaid_credit`, `duplicate_payment_credit`, `refund_request` and `usage_correction`.
+- A flagged request is never refused outright. To approve it, the approver must send `acknowledgeDuplicate`. The portal offers this as "Approve: not a duplicate", and the audit records which requests it was acknowledged against.
+- The first request of a pair is approved normally.
+- Kinds that consume a single state (reversal, void, cancel, reconcile, unapplied resolution) already refuse a second application, so they are not flagged.
+
+**Payment initiation.** AzamPay payment attempts are part of P5c and will use the same helper.
+
+**Not covered:**
+- Member and B2B refunds outside partner billing. These belong to the R-01 platform workstream.
+- Commercial requests. These already refuse a second pending request of the same kind for the same subject.
+
+## Part D: R-08 finance lookup limits (owner §7)
+
+Applies only to `/admin/partner-billing-lookup` (search and view). No other admin workflow is affected.
+- **Per administrator:** 20 lookups a minute and 200 an hour. These are the owner's initial test settings, configurable with `PARTNER_LOOKUP_PER_MINUTE` and `PARTNER_LOOKUP_PER_HOUR`.
+- **How it is counted:** from the person's own lookup audit rows, under a per-person lock, so simultaneous requests cannot slip past.
+- **Over a limit:** 429 `rate_limited` (window, limit, retry-after), plus an audit row `partner_billing_lookup_rate_limited`. The refused lookup itself is not counted.
+- **Search terms and results:** the minimum search term is 3 characters, as before. At most 20 results are returned (the owner's maximum is 25).
+- **Bulk export:** the lookup has none. Any future bulk export needs its own permission.
+
+## Part E: R-07 per-run key storage (owner §7)
+
+Each observation run keeps its own random key, so pseudonyms stay per run and no identifier spans runs.
+- **Storage:** the key is now stored only as AES-256-GCM ciphertext. It is encrypted under a key-encryption key held in the server's secret store as `PARTNER_OBSERVATION_KEY_ENCRYPTION_KEY` (32 bytes, base64). That key is never written to the database, a log or an audit row.
+- **Fail closed:** approving or collecting a run without a valid key-encryption key is refused (`key_store_unavailable`, `key_store_mismatch`, `key_corrupt`). A key stored in clear by an older test run is refused too (`key_unwrapped_legacy`).
+- **Destruction:** deleting the row still destroys the run key. The key-encryption key cannot recreate it.
+- **What is not done:** the key-encryption key is not set anywhere outside the test suite. Setting it in any environment is an environment change for the owner.
+- **Script affected:** the observation rehearsal script (`scripts/perf/partner-observation-rehearsal.mjs`) needs it set to approve a run.
+- **Production observation stays prohibited.**
+
+## Part F: R-16 capture isolation, option B (owner §6, design to be confirmed)
+
+Built **dormant**: today's fail-closed behaviour is the default and is unchanged.
+- **The switch:** `PartnerUsageCaptureSwitch.failureMode` is either `fail_closed` (the default) or `isolate`. No API changes it; it changes only once the owner confirms this design.
+- **In `isolate` mode:**
+  - If writing the outbox row fails, a minimal failure row is written instead, to `PartnerUsageCaptureFailure` (adapter name, source row id and SQLSTATE; no content, no person), and the partner's operation succeeds.
+  - If the failure row cannot be written either, the operation fails. Nothing is ever lost silently.
+- **Recovery:**
+  - On each usage sweep, every failure row is queued on the existing outbox retry path. That path re-reads the authoritative source row by its id.
+  - A source that no longer exists becomes `source_missing` plus an exception. It is never recorded or billed.
+  - The adapter sweep also re-reads changed source rows by cursor, which is a second recovery path.
+- **Visibility:** `captureStatus` shows the mode and how many failures are waiting.
+- **Tested in isolation** (test-only fault trigger, CI database):
+  - fail-closed by default;
+  - isolate keeps the operation;
+  - no content in the failure row;
+  - concurrent recovery queues each failure once;
+  - a vanished source is not recorded;
+  - a fault in the failure row propagates.
+- **Production observation and usage billing stay off.**
