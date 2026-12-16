@@ -48,6 +48,12 @@ cd <fitflex-functions release-candidate checkout>
 
 ### 1. Start and check (one command)
 
+**Run from release-candidate only.** Formal business UAT runs from the merged release-candidate code, never from a feature branch or a local merge. Since 16 Dec 2026 the Mac runs:
+- backend: fitflex-functions release-candidate **9cb66e6** (checkout `.wt-fn-rc-uat-1216b`);
+- portal: fitflex-portal release-candidate **2f513a1** (checkout `.wt-portal-rc-uat-1216b`, built for UAT).
+
+At the start of each session, confirm both commits against the workbook's Sign-off sheet: `git -C <backend checkout> log --oneline -1`, and `out/.fitflex-uat-build.json` in the portal checkout. If release-candidate moves on and you want the newer code, record the new commits in the workbook before testing on them.
+
 ```bash
 node scripts/uat/uat.mjs start
 ```
