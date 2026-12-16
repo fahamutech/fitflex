@@ -85,7 +85,7 @@ The phone-size tests run in Chromium with emulated sizes. They are not device re
 **Depends on your approval** (doc 40 §8):
 
 1. Running UAT on your Mac, plus opening the Wi-Fi ports for phone sessions (Option B1).
-2. A small test-only script that creates PIN test accounts on `fitflex_uat_*` databases.
+2. A small test-only script that creates the test staff on `fitflex_uat_*` databases. *Update 16 Dec: approvals 1 and 2 were given. PIN cannot open staff accounts, so the script prints test sign-in links instead (functions#449, portal#355, on `release-candidate`). B1 is running on the owner's Mac; see doc 40.*
 3. For the location cases: a local certificate tool (B2) or a tunnel (B3).
 4. Naming the testers and their phones: at least one Android with Chrome and one iPhone with Safari.
 

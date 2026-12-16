@@ -31,6 +31,8 @@ Then create the test staff accounts on this database:
 - one with `directory_manage`;
 - one with `gyms` only.
 
+Use `scripts/uat-staff.mjs`, which creates them and prints a sign-in link for each. The steps are in doc 40 §4 step 4. Staff cannot sign in with a PIN (doc 40, correction note).
+
 ## 4. Portal
 
 ```bash
