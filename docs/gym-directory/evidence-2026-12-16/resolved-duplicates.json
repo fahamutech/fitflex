@@ -1,0 +1,96 @@
+{
+  "items": [
+    {
+      "id": "0bdd3837-a6b9-4552-99ed-218a86755b50",
+      "at": "2026-12-16T04:02:16.041Z",
+      "kind": "separated",
+      "by": "Neema (supervisor, test)",
+      "reason": "Different gyms 2 km apart; checked on site",
+      "gym": {
+        "id": "gym_51bdc1c40053418b98d6001a90122669",
+        "name": "Mfano Twin Gym Mbezi Beach"
+      },
+      "other": {
+        "id": "gym_ee99d31941b9442187a997f48aa3dcfd",
+        "name": "Mfano Twin Gym Mbezi"
+      }
+    },
+    {
+      "id": "00265a4a-88eb-488c-a7d6-f053eb67d06f",
+      "at": "2026-12-16T04:02:16.041Z",
+      "kind": "not_duplicate",
+      "by": "Neema (supervisor, test)",
+      "reason": null,
+      "gym": {
+        "id": "gym_51bdc1c40053418b98d6001a90122669",
+        "name": "Mfano Twin Gym Mbezi Beach"
+      },
+      "other": {
+        "id": "gym_ee99d31941b9442187a997f48aa3dcfd",
+        "name": "Mfano Twin Gym Mbezi"
+      }
+    },
+    {
+      "id": "7d8223e1-8a98-4c34-9909-4b57aba30ca2",
+      "at": "2026-12-16T04:02:16.030Z",
+      "kind": "merged",
+      "by": "Neema (supervisor, test)",
+      "reason": "Looked like one gym",
+      "gym": {
+        "id": "gym_51bdc1c40053418b98d6001a90122669",
+        "name": "Mfano Twin Gym Mbezi Beach"
+      },
+      "other": {
+        "id": "gym_ee99d31941b9442187a997f48aa3dcfd",
+        "name": "Mfano Twin Gym Mbezi"
+      }
+    },
+    {
+      "id": "962ae29a-a38b-4685-95c1-6c2803714815",
+      "at": "2026-12-16T04:02:16.018Z",
+      "kind": "merged",
+      "by": "Neema (supervisor, test)",
+      "reason": "Same building, second entrance",
+      "gym": {
+        "id": "gym_ca77326164eb4728b0851c28aeb393e1",
+        "name": "Mfano Unity Fitness"
+      },
+      "other": {
+        "id": "gym_40a98fa6e2064a279ac6ddaec39ca6cf",
+        "name": "Mfano Unity Gym"
+      }
+    },
+    {
+      "id": "db24d095-0b7f-4415-a64a-f9d7b79dde8e",
+      "at": "2026-12-16T04:02:16.002Z",
+      "kind": "merged",
+      "by": "Neema (supervisor, test)",
+      "reason": "Same gym, recorded on two visits",
+      "gym": {
+        "id": "gym_0c78cd69960b460d8b99aff9c994f2dc",
+        "name": "Mfano Powerhouse Gym"
+      },
+      "other": {
+        "id": "gym_b667cb3e10884a779c6a9e0457798422",
+        "name": "Mfano Power House"
+      }
+    },
+    {
+      "id": "beb6573c-80e4-4456-919c-cddd804b7d06",
+      "at": "2026-12-16T04:02:15.696Z",
+      "kind": "not_duplicate",
+      "by": "Baraka (field rep, test)",
+      "reason": null,
+      "gym": {
+        "id": "gym_0c78cd69960b460d8b99aff9c994f2dc",
+        "name": "Mfano Powerhouse Gym"
+      },
+      "other": {
+        "id": "gym_b667cb3e10884a779c6a9e0457798422",
+        "name": "Mfano Power House"
+      }
+    }
+  ],
+  "page": 1,
+  "more": false
+}

@@ -1,0 +1,778 @@
+{
+  "dar1": {
+    "id": "gym_0a1450e2d7b64c598b5cfff437a94e8b",
+    "name": "Mfano Fitness Mikocheni",
+    "completeness": {
+      "score": 100,
+      "class": "complete",
+      "missing": [],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "granted",
+      "own": "granted",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_bd09d54884124104972a",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.772Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "published",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "dar2": {
+    "id": "gym_8c2876dd67894ce995079ab37a8b1283",
+    "name": "Mfano Gym Kariakoo",
+    "completeness": {
+      "score": 95,
+      "class": "nearly",
+      "missing": [
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "declined",
+      "own": "declined",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_212e15f837ed45ee995a",
+          "decision": "declined",
+          "saidBy": "Manager (made up)",
+          "method": "phone",
+          "decidedOn": "2026-12-11",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.844Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "aru": {
+    "id": "gym_56617122850f453e8fa9fc72b15577bf",
+    "name": "Mfano Mountain Gym Arusha",
+    "completeness": {
+      "score": 80,
+      "class": "nearly",
+      "missing": [
+        "verified",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "granted",
+      "own": "granted",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_65f8608faa534c1eb87a",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.788Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "published",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "mwz": {
+    "id": "gym_6ec55ba5bdda42efbc916d5b6e36aaf8",
+    "name": "Mfano Lakeside Fitness",
+    "completeness": {
+      "score": 60,
+      "class": "partial",
+      "missing": [
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "dom": {
+    "id": "gym_1c390aa9089244ad9b92188793c37650",
+    "name": "Mfano Capital Gym Dodoma",
+    "completeness": {
+      "score": 15,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "area",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "znzA": {
+    "id": "gym_be3a394ab9f74a8381b1820e0c191055",
+    "name": "Mfano Fitness Mwanakwerekwe",
+    "completeness": {
+      "score": 95,
+      "class": "nearly",
+      "missing": [
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "granted",
+      "own": "granted",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_5a0cd7cce03544098b6c",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.801Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "published",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "znzCity": {
+    "id": "gym_8e19947810474f3e94088126e32fa192",
+    "name": "Mfano Stone Town Studio",
+    "completeness": {
+      "score": 45,
+      "class": "minimal",
+      "missing": [
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "pemba": {
+    "id": "gym_9c450e56360b40fc8d90808a03fd2824",
+    "name": "Mfano Chake Gym",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "kibiti": {
+    "id": "gym_35c4cec5ea4d4fa79739953c718ea48b",
+    "name": "Mfano Kibiti Fitness",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "bare": {
+    "id": "gym_0f4e099c8dda4975a34d4b69b4354e82",
+    "name": "Mfano Name Only Gym",
+    "completeness": {
+      "score": 5,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "area",
+        "place",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "dupKeep": {
+    "id": "gym_b667cb3e10884a779c6a9e0457798422",
+    "name": "Mfano Power House",
+    "completeness": {
+      "score": 95,
+      "class": "nearly",
+      "missing": [
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "granted",
+      "own": "granted",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_06a7e17e485a4a2e8d90",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.815Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "dupLose": {
+    "id": "gym_0c78cd69960b460d8b99aff9c994f2dc",
+    "name": "Mfano Powerhouse Gym",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "place",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "unlisted",
+    "mergedIntoGymId": "gym_b667cb3e10884a779c6a9e0457798422",
+    "archivedAt": null
+  },
+  "sepA": {
+    "id": "gym_ee99d31941b9442187a997f48aa3dcfd",
+    "name": "Mfano Twin Gym Mbezi",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "sepB": {
+    "id": "gym_51bdc1c40053418b98d6001a90122669",
+    "name": "Mfano Twin Gym Mbezi Beach",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "unlisted",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "archived": {
+    "id": "gym_257827932366420292f6ed838a0a818e",
+    "name": "Mfano Closed Box Gym",
+    "completeness": {
+      "score": 25,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "none",
+      "own": "none",
+      "conflict": null,
+      "history": []
+    },
+    "listingVisibility": "draft",
+    "mergedIntoGymId": null,
+    "archivedAt": "2026-12-16T04:02:16.051Z"
+  },
+  "conflictKeep": {
+    "id": "gym_40a98fa6e2064a279ac6ddaec39ca6cf",
+    "name": "Mfano Unity Gym",
+    "completeness": {
+      "score": 95,
+      "class": "nearly",
+      "missing": [
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "conflict",
+      "own": "granted",
+      "conflict": [
+        {
+          "gym": {
+            "id": "gym_40a98fa6e2064a279ac6ddaec39ca6cf",
+            "name": "Mfano Unity Gym"
+          },
+          "id": "gpp_ffdf7dbf015840b28de4",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.829Z",
+          "correctsId": null,
+          "from": null
+        },
+        {
+          "gym": {
+            "id": "gym_ca77326164eb4728b0851c28aeb393e1",
+            "name": "Mfano Unity Fitness"
+          },
+          "id": "gpp_bba143efbb594358aef9",
+          "decision": "withdrawn",
+          "saidBy": "Co-owner (made up)",
+          "method": "message",
+          "decidedOn": "2026-12-12",
+          "note": null,
+          "recordedBy": "Baraka (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.867Z",
+          "correctsId": null,
+          "from": null
+        }
+      ],
+      "history": [
+        {
+          "id": "gpp_bba143efbb594358aef9",
+          "decision": "withdrawn",
+          "saidBy": "Co-owner (made up)",
+          "method": "message",
+          "decidedOn": "2026-12-12",
+          "note": null,
+          "recordedBy": "Baraka (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.867Z",
+          "correctsId": null,
+          "from": {
+            "id": "gym_ca77326164eb4728b0851c28aeb393e1",
+            "name": "Mfano Unity Fitness"
+          }
+        },
+        {
+          "id": "gpp_514db556f4904e86a3c4",
+          "decision": "granted",
+          "saidBy": "Co-owner (made up)",
+          "method": "message",
+          "decidedOn": "2026-12-11",
+          "note": null,
+          "recordedBy": "Baraka (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.855Z",
+          "correctsId": null,
+          "from": {
+            "id": "gym_ca77326164eb4728b0851c28aeb393e1",
+            "name": "Mfano Unity Fitness"
+          }
+        },
+        {
+          "id": "gpp_ffdf7dbf015840b28de4",
+          "decision": "granted",
+          "saidBy": "Owner (made up)",
+          "method": "visit",
+          "decidedOn": "2026-12-10",
+          "note": null,
+          "recordedBy": "Asha (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.829Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "unlisted",
+    "mergedIntoGymId": null,
+    "archivedAt": null
+  },
+  "conflictDup": {
+    "id": "gym_ca77326164eb4728b0851c28aeb393e1",
+    "name": "Mfano Unity Fitness",
+    "completeness": {
+      "score": 15,
+      "class": "minimal",
+      "missing": [
+        "gps",
+        "verified",
+        "place",
+        "contact",
+        "hours",
+        "amenities",
+        "description",
+        "photos"
+      ],
+      "weights": {
+        "name": 5,
+        "area": 10,
+        "place": 10,
+        "gps": 20,
+        "contact": 10,
+        "hours": 10,
+        "amenities": 10,
+        "description": 5,
+        "photos": 5,
+        "verified": 15
+      }
+    },
+    "permission": {
+      "status": "withdrawn",
+      "own": "withdrawn",
+      "conflict": null,
+      "history": [
+        {
+          "id": "gpp_bba143efbb594358aef9",
+          "decision": "withdrawn",
+          "saidBy": "Co-owner (made up)",
+          "method": "message",
+          "decidedOn": "2026-12-12",
+          "note": null,
+          "recordedBy": "Baraka (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.867Z",
+          "correctsId": null,
+          "from": null
+        },
+        {
+          "id": "gpp_514db556f4904e86a3c4",
+          "decision": "granted",
+          "saidBy": "Co-owner (made up)",
+          "method": "message",
+          "decidedOn": "2026-12-11",
+          "note": null,
+          "recordedBy": "Baraka (field rep, test)",
+          "recordedAt": "2026-12-16T04:02:15.855Z",
+          "correctsId": null,
+          "from": null
+        }
+      ]
+    },
+    "listingVisibility": "unlisted",
+    "mergedIntoGymId": "gym_40a98fa6e2064a279ac6ddaec39ca6cf",
+    "archivedAt": null
+  }
+}
