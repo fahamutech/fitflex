@@ -87,5 +87,9 @@
 | D83 | Offline scanning for API clients | **Approved** | 2026-11-02 | No; portal desk only. |
 | D84 | Admin incident controls | **Approved** | 2026-11-02 | Reason required; typed confirmation for revoke-all and disable-all; no second person; Swahili reason optional. |
 | D85 | Admin pause of an event's registrations | **Approved** | 2026-11-02 | Added (`published <-> registration_closed`, reason, organizer notified, audited). |
+| D86 | Place handover: who and what | **Approved** | 2026-12-16 | The purchaser of a paid place bought for someone else that nobody has claimed may give it to another person (live test: beneficiary A can't come). The old claim link and the old ticket QR stop working at once; a new link is sent to the new contact. Not for the buyer's own place, not for organisation orders. Behind `EVENTS_PLACE_HANDOVER` (off). |
+| D87 | Place handover: how often | **Approved** | 2026-12-16 | At most 2 changes per place. |
+| D88 | Place handover: until when, which details | **Approved** | 2026-12-16 | Until registration closes, and never once the kit has been collected (even while registration is still open). All participant details are entered for the new person and checked as at checkout (category age rule, one place per person per category); the purchaser accepts the consent text again. |
+| D89 | Ticket QR from the claim link | **Approved** | 2026-12-16 | Whoever holds the claim link sees the place's ticket QR without signing in (runners who only want their kit). Claiming stays optional, for results, badges and leaderboards. Accepted risk: a mistyped number sends the QR to a stranger; the kit desk shows the runner's name and the purchaser can correct the number (which kills the old link and code). Kit handover stays once per place (database rule). |
 
 Defaults marked "Open (default)" are implemented as configuration or flags so they can change without a schema rewrite.
