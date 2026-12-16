@@ -28,7 +28,7 @@ K is the kept listing and D the duplicate merged into it. D's answer was given a
 
 Spec C-01 runs all 16 cells through the real routes. For each cell it checks the status shown, whether publishing is refused, and that a listing published before the merge comes down when the result is not granted.
 
-After a conflict, a new answer recorded on K **after** the merge decides it: a yes makes it publishable, a no keeps it down. A later no recorded on a merged record cannot be added, because a merged record accepts no new answer (409 `listing_merged`). A **no** given on D before the merge still counts for K (C-03).
+After a conflict, a new answer recorded on K **after** the merge decides it: a yes makes it publishable, a no keeps it down. A merged record refuses a new **yes** (409 `listing_merged`) but still accepts a **no** or a withdrawal, which counts for K at once and takes it down again (C-03; service line 564). A **no** given on D before the merge also counts for K. *(Corrected 16 December 2026: this paragraph said a merged record accepts no new answer.)*
 
 ## 3. What cannot get round it
 
@@ -66,7 +66,7 @@ The list has an **Answers conflict** view. The audit log keeps every merge, undo
 A photo's permission can be withdrawn without touching the gym's own consent (`POST /records/:id/photos/:photoId/withdraw`, with reason, who asked and how).
 
 - **What the database keeps.** The photo stays on record with the withdrawal, so the history is complete.
-- **Where it disappears.** From then on it is never served: the file route answers 404. It is also left out of the preview, the photo count, completeness and any cache. The portal never fetches it and shows a placeholder.
+- **Where it disappears.** From then on it is never served: the file route answers **410 `photo_withdrawn`** to everyone, and the file is sent with `Cache-Control: private, no-store` while it is still allowed. *(Corrected 16 December 2026: this said 404.)* It is also left out of the preview, the photo count and completeness. The portal never fetches it and shows a placeholder.
 - **Putting it back.** Only a supervisor can, with a new permission record (`/reinstate`). Nothing restores it automatically, including undoing a merge or restoring an archived listing (C-09, C-10).
 
 ## 7. Tests
