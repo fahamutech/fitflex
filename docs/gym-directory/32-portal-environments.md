@@ -1,6 +1,6 @@
 # Portal environments: no silent production backend (Scope C2)
 
-15 December 2026. Owner approval of 15 December 2026, Scope C2. Built in fitflex-portal `feat/portal-environment-safety-1215`, into `release-candidate`, **not merged**. This changes how the portal is built (`next.config.mjs`), so it is called out in the PR. **No workflow, repository variable or hosting setting was changed.**
+15 December 2026. Owner approval of 15 December 2026, Scope C2. Built in fitflex-portal#338, **merged into `release-candidate`** on 16 December 2026 (ce75a72); not on `main`. This changes how the portal is built (`next.config.mjs`), so it is called out in the PR. **No workflow, repository variable or hosting setting was changed.**
 
 ## 1. The problem (verified in the code)
 
@@ -25,6 +25,8 @@ The backend address is decided once, when the portal is built or the development
 A refusal stops the build with a `[portal] …` message saying what to set. There is no fallback address in the code any more.
 
 **The banner.** Every environment except production shows a fixed strip at the bottom of every page, for example "Development environment. Not the live FitFlex service. Backend: localhost:4310". It uses the design-system warning colours, cannot be clicked through by accident (it does not block the page), and is translated (Swahili placeholder pending review).
+
+**Remaining gap.** A build given the live address and no environment name is treated as production (rule 5), so it shows no banner. A UAT or staging build is safe only if it sets `NEXT_PUBLIC_FITFLEX_ENV`; workflow change 1 below makes production explicit.
 
 ## 3. Production behaviour: unchanged
 

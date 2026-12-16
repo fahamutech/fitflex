@@ -4,6 +4,7 @@
 
 The same table as a spreadsheet: `24-swahili-draft-review.csv` (open it in Excel or Google Sheets; it has the reviewer columns).
 
+- **Coverage gap (found 16 December 2026):** the app has 580 gym-directory strings; 224 of them, from the first Phase 2 build, have no draft in this file. The complete list, with those marked "no draft yet", is in doc 34's Swahili workbook.
 - 361 strings (213 before 15 December 2026 plus 148 added that day, listed in the last section):
 - Before: 213 strings: 204 from the Phase 2 corrections and 9 from national coverage (`gd.f.ward`, `gd.f.shehia`, …).
 - 44 are about the owner's permission or what FitFlex shows, marked **Legal / consent**. They must also be checked against the wording Tanzanian counsel approves (Q-01).

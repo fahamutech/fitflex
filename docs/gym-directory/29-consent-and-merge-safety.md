@@ -1,6 +1,6 @@
 # Gym directory: owner consent and merge safety (Scope B)
 
-15 December 2026. Owner approval of 15 December 2026, Scope B. Built in fitflex-functions#427 and fitflex-portal#334 (`feat/gym-directory-consent-safety-1215`), both into `release-candidate` and **not merged**. Behind `GYM_DIRECTORY`, which stays **off**. Migration `20270304090000-gym-directory-consent-safety.cjs`.
+15 December 2026. Owner approval of 15 December 2026, Scope B. Built in fitflex-functions#427 and fitflex-portal#334, both **merged into `release-candidate`** on 15 December 2026 (39d5661 and d3a3f9c); not on `main`. Behind `GYM_DIRECTORY`, which stays **off**. Migration `20270304090000-gym-directory-consent-safety.cjs`.
 
 ## 1. The rule
 
@@ -49,7 +49,7 @@ The database enforces the rule. Code paths that skip the service still cannot br
 
 `GymPublicationPermission` is append-only. A trigger refuses UPDATE and DELETE (C-05). A mistake is fixed by a **correction**: a new answer with `correctsId` set to the earlier one, plus a required note on what was wrong. The earlier answer stays visible in the history, marked as corrected (C-06).
 
-**Retention.** Nothing assumes answers are kept forever. The trigger has one deliberate escape: a transaction that sets `fitflex.consent_erasure = on` may delete. This is for a lawful erasure request or for counsel's retention period once those are decided (legal drafts pending Tanzanian counsel). Nothing uses it today.
+**Retention.** Nothing assumes answers are kept forever. The trigger has one deliberate escape: a transaction that sets `fitflex.consent_erasure = 'approved'` (with `SET LOCAL`) may delete. This is for a lawful erasure request or for counsel's retention period once those are decided (legal drafts pending Tanzanian counsel). Nothing uses it today.
 
 ## 5. History stays traceable
 

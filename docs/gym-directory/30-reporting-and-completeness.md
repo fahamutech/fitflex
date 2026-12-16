@@ -1,6 +1,6 @@
 # Gym directory: reporting, profile completeness and exports (Scope A)
 
-15 December 2026. Owner approval of 15 December 2026, Scope A. Built in fitflex-functions `feat/gym-directory-reporting-1215` and fitflex-portal `feat/gym-directory-reporting-1215`, both into `release-candidate`, both **stacked on Scope B** (consent safety, functions#427 and portal#334). Everything sits behind `GYM_DIRECTORY` / `NEXT_PUBLIC_GYM_DIRECTORY`, which stay **off**.
+15 December 2026. Owner approval of 15 December 2026, Scope A. Built in fitflex-functions#433 and fitflex-portal#337, both **merged into `release-candidate`** on 15 December 2026 (2464ebf and 03ebc5e), after Scope B; not on `main`. Everything sits behind `GYM_DIRECTORY` / `NEXT_PUBLIC_GYM_DIRECTORY`, which stay **off**.
 
 ## 1. Profile completeness
 
@@ -52,7 +52,7 @@ The list can be filtered by class (`completeness=`), by a missing part (`missing
 
 ### 1.4 Changing the weights
 
-`GYM_DIRECTORY_COMPLETENESS_WEIGHTS` on the backend, a JSON object of whole percentages for some or all of the keys, for example `{"gps":15,"description":10}`. After merging with the defaults, every value must be a whole number 0–100 and the total must be exactly 100. Otherwise the default weights are used and the server log says why once (`not_json`, `unknown_keys:…`, `not_whole_percentages`, `total_N_not_100`). The weights in use are returned with the dashboard and with each listing, so the portal always shows the real ones. **Not set anywhere**; setting it is an environment change that needs your go-ahead.
+`GYM_DIRECTORY_COMPLETENESS_WEIGHTS` on the backend, a JSON object of whole percentages for some or all of the keys, for example `{"gps":15,"description":10}`. After merging with the defaults, every value must be a whole number 0–100 and the total must be exactly 100. Otherwise the default weights are used and the server log says why once (`not_json`, `not_an_object`, `unknown_keys:…`, `not_whole_percentages`, `total_N_not_100`). The weights in use are returned with the dashboard and with each listing, so the portal always shows the real ones. **Not set anywhere**; setting it is an environment change that needs your go-ahead.
 
 ### 1.5 Information that is legitimately unavailable: missing dependency, not built
 

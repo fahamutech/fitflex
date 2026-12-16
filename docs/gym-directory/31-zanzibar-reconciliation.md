@@ -1,6 +1,6 @@
 # Gym directory: Zanzibar geography reconciliation (Scope C1)
 
-15 December 2026. Owner approval of 15 December 2026, Scope C1. Built in fitflex-functions#432 and fitflex-portal#335 (`feat/gym-directory-zanzibar-official-1215`), both into `release-candidate` and **not merged**. Migration `20270305090000-gym-directory-zanzibar-official-areas.cjs`. Directory flags stay **off**. Nothing was run against the live database.
+15 December 2026. Owner approval of 15 December 2026, Scope C1. Built in fitflex-functions#432 and fitflex-portal#335, both **merged into `release-candidate`** on 15 December 2026 (38f2ff9 and d7884b0); not on `main`. Migration `20270305090000-gym-directory-zanzibar-official-areas.cjs`. Directory flags stay **off**. Nothing was run against the live database.
 
 ## 1. Sources
 

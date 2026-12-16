@@ -11,18 +11,7 @@
 
 ## 2. Branches
 
-Until the PRs are merged into `release-candidate`, use one worktree per repo:
-
-| Repo | Branch | Contains |
-|---|---|---|
-| fitflex-functions | `feat/gym-directory-reporting-1215` | A, stacked on B (#427) |
-| fitflex-functions | `feat/gym-directory-zanzibar-official-1215` (#432) | C1, separately |
-| fitflex-portal | `feat/gym-directory-reporting-1215` | A, stacked on B (#334) |
-| fitflex-portal | `feat/gym-directory-zanzibar-official-1215` (#335) | C1 |
-| fitflex-portal | `feat/portal-environment-safety-1215` | C2 |
-| fitflex-portal | `feat/gym-directory-quick-add-recovery-1215` | Quick Add recovery |
-
-To see everything together, merge them into a local branch in your own worktree. The simplest way is to wait until they are merged into `release-candidate` after your review.
+Everything is in `release-candidate` (merged 15–16 December 2026): fitflex-functions#427, #432, #433, #439 and #444; fitflex-portal#334, #335, #336, #337 and #338. Use one worktree per repo on `origin/release-candidate`.
 
 ## 3. Backend (local, isolated database)
 
@@ -31,7 +20,7 @@ createdb fitflex_uat_gymdir
 cd <functions worktree> && npm ci
 export DATABASE_URL=postgresql://localhost:5432/fitflex_uat_gymdir
 npx knex migrate:latest --knexfile knexfile.cjs
-node scripts/import-admin-areas.mjs --file=db/data/zanzibar-shehia-nbs-2022.csv --expect-db=fitflex_uat_gymdir --apply   # C1 branch only
+node scripts/import-admin-areas.mjs --file=db/data/zanzibar-shehia-nbs-2022.csv --expect-db=fitflex_uat_gymdir --apply   # Zanzibar shehia; the migrations do not load them
 export GYM_DIRECTORY=true VERIFICATION_EMAIL_PROVIDER=fake IDENTITY_V2=true V2_PIN_LOGIN=true
 npx bfast fs serve --port 4310 --static
 ```
