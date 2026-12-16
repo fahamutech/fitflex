@@ -10,8 +10,8 @@ Testing on a real phone needs the portal and backend reachable from the phone **
 
 | Part | What it must be | Status |
 |---|---|---|
-| Backend | `release-candidate` of fitflex-functions on an **isolated test database**, never the live one. `GYM_DIRECTORY=true` on that test backend only. Migrations through `20270303090000` (national areas). | Not set up |
-| Portal | A build of `release-candidate` with `NEXT_PUBLIC_GYM_DIRECTORY=true` and **`NEXT_PUBLIC_API_BASE` set to the test backend**. If that variable is not set, the portal falls back to the live backend; that must never happen in a test build. | Not set up |
+| Backend | `release-candidate` of fitflex-functions on an **isolated test database**, never the live one. `GYM_DIRECTORY=true` on that test backend only. Migrations through `20270306090000` (Mainland councils to the 2022 census; Zanzibar official areas are `20270305090000`, consent safety `20270304090000`). Shehia loaded on the test database only: `node scripts/import-admin-areas.mjs --file=db/data/zanzibar-shehia-nbs-2022.csv --expect-db=<test database> --apply`. | Not set up |
+| Portal | A build of `release-candidate` with `NEXT_PUBLIC_GYM_DIRECTORY=true`, **`NEXT_PUBLIC_API_BASE` set to the test backend** and `NEXT_PUBLIC_FITFLEX_ENV=uat`. With Scope C2 (portal#338, in `release-candidate`), a build without the address, or a UAT build pointed at the live backend, refuses to build, and the test portal shows a UAT strip at the bottom of every page (doc 32). | Not set up |
 | HTTPS address | One of: (a) a Firebase Hosting preview channel for the portal plus an HTTPS address for the test backend; (b) a tunnel from the owner's Mac (needs a tunnel tool, i.e. a new dependency); (c) an existing staging host if one is set up. Each is a deployment or environment change, so it needs your go-ahead. | **Your decision** |
 | CORS | The test backend must accept requests from the test portal's address. | With the above |
 | Accounts | Three test staff accounts: one with `directory`, one with `directory_manage`, one with `gyms` only; plus a super-admin for setup. Made-up names and emails on a test domain. | Not created |
@@ -78,3 +78,7 @@ For each case: a screenshot (or short screen recording for location, camera and 
 | UAT-GD-34 | Preview | Both phones | Supervisor (directory_manage) | A listing with internal notes. | Preview. | Shows what the public would see; no internal notes, no owner's answer details. | | | | |
 | UAT-GD-35 | Swahili | Both phones | Field representative (directory) | Portal language set to Swahili. | Open Quick add and the editor. | Every directory text shows "[SW pending review]" and the English (expected until the Swahili drafts are approved). Nothing is blank or cut off. | | | | |
 | UAT-GD-36 | Small screen | Both phones | Field representative (directory) | Smallest phone available, portrait. | Go through Quick add, the list and a listing. | No sideways scrolling; buttons can be tapped; text readable. | | | | |
+
+## Added 15 December 2026
+
+UAT-GD-37 to UAT-GD-57 cover consent conflicts and corrections, merged records, photo permission withdrawal (Scope B); Zanzibar districts and shehia (C1); the environment strip (C2); completeness, the team report, exports and resolved duplicates (A); and Quick add draft recovery. They are in `26-real-device-uat-pack.csv`. **None has been run on a physical phone.** Exports need a way to open a CSV on the phone (a spreadsheet app) or to send it to a computer.
