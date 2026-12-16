@@ -1,5 +1,7 @@
 # Gym directory: UAT test pack (16 December 2026)
 
+> **16 Dec 2026.** The same 57 cases, organised into four rounds with separate Android and iPhone results, a defect register and the acceptance thresholds: [doc 48](48-uat-workbook-rounds.md). Use doc 48 for execution.
+
 The pack is **`41-uat-test-pack.xlsx`**. It replaces the table in doc 26 for running the tests. The doc 26 CSV stays as the record of 15 December.
 
 **Status: NOT RUN.** No physical-device test has been done.
