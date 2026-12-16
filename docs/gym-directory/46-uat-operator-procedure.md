@@ -102,16 +102,29 @@ node scripts/uat/uat.mjs links --session-starting --testers=t1,t2
 
 ### 4. End sessions
 
-- **A tester signs out in the portal.** That ends their session on the server too.
-- **The operator ends sessions** (for example, a lost phone):
+**What signing out actually does.** When a tester taps **Sign out**, the portal clears the session from that browser at once, then sends one request to the backend to end the session on the server. The portal does not wait for an answer, does not retry, and shows no error if the request fails.
 
-  ```bash
-  node scripts/uat/uat.mjs revoke --only=rep
-  node scripts/uat/uat.mjs revoke --testers=t1
-  node scripts/uat/uat.mjs list
-  ```
+| Situation | This device | Server session |
+|---|---|---|
+| Sign out with network | Signed out at once | Ends at once on this backend: the next request with it is refused (`session_ended`) |
+| Sign out with the network down or the Mac unreachable | Signed out at once (nothing kept on the device) | **Still valid** until the operator runs `revoke`, or until it expires 8 hours after sign-in |
+| Operator `revoke` | Next request refused | Unused links stop at once; sessions are refused within **30 seconds** (the backend re-reads account status every 30 s) |
+| Nothing done | — | Expires **8 hours** after sign-in |
 
-  `revoke` stops every unused link and ends every session of those people. The backend notices within 30 seconds. `list` shows each account, its unused links and its last cut-off.
+So the longest a session can outlive its sign-out is: **30 seconds** after an operator `revoke`, or **8 hours** if nobody revokes and the sign-out request was lost. A signed-out device holds no copy of the session, so a lost sign-out request matters only if the session was copied elsewhere first. If a tester signed out while offline, or a phone is lost, the operator revokes that person.
+
+**Commands.**
+
+```bash
+node scripts/uat/uat.mjs revoke --testers=t1        # one tester (lost phone, offline sign-out)
+node scripts/uat/uat.mjs revoke --only=rep          # one role
+node scripts/uat/uat.mjs revoke --all               # every UAT test account
+node scripts/uat/uat.mjs list                       # accounts, unused links, last cut-off
+```
+
+**When testing ends each day, always run `revoke --all`.** It stops every unused link and ends every session of every `uat_gd_*` account, testers included. Then wait 30 seconds before `stop`, or simply `stop` (a stopped backend serves no sessions, and the next `start` reads the cut-off fresh).
+
+Automated coverage (no phone needed): successful server sign-out, sign-out with no network, operator revocation, 8-hour expiry and reuse of a used link are covered by `specs/uat-sign-in-routes.specs.mjs`, `specs/uat-sign-in.specs.mjs` (backend) and `tests/e2e/gym-directory-uat-sign-in.spec.ts` (portal). On phones they are the five **session checks S-01 to S-05** (workbook sheet "Session checks"): run them in Round 1 on both phones. They are a Round 1 gate and required for sign-off, but are not part of the 57 business cases or the pass rate.
 
 ### 5. Reset the made-up data
 
@@ -140,6 +153,8 @@ node scripts/uat/uat.mjs start
 ```bash
 node scripts/uat/uat.mjs stop
 ```
+
+Before stopping each day: `node scripts/uat/uat.mjs revoke --all`.
 
 At the end of the UAT programme (not each day):
 1. remove the test certificate from every phone and from the Mac ([doc 47 §4](47-uat-device-connection.md#4-remove-the-certificate-after-uat));
@@ -179,7 +194,8 @@ node scripts/uat/uat.mjs ca
 
 Other setup options:
 - `--new-ca` replaces the CA; phones must then trust the new one.
-- `--no-name-constraints`: use only if a phone refuses the name-constrained CA.
+- The test CA is **always** name-constrained; there is no option to make an unrestricted one (owner, 16 Dec 2026). `health` checks it.
+- **If a phone refuses the certificate, stop that activity.** Do not work around it. Record it as a Blocked result with the phone model and OS version, and raise it with the owner. Safe alternatives to review then: (a) test that platform on another phone model or OS version; (b) use the other platform for the location cases and mark the refused platform Blocked; (c) option B3 (a hosted staging environment), which the owner has deferred. None of these is done automatically.
 - `build-portal` rebuilds the portal after portal code changes.
 
 ## Do not

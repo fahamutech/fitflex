@@ -26,6 +26,14 @@ Installing a certificate you choose is a normal phone feature. It does not switc
 Current fingerprint (owner's Mac, CA created 16 Dec 2026, valid until 14 Jun 2027):
 `D2:A5:8B:C2:37:F0:1A:95:3F:17:5D:79:13:97:CA:FC:DB:6E:B1:8B:4B:98:BB:F6:98:85:5B:A1:A1:63:AF:A2`
 
+**How to compare the fingerprint.** The download page shows it in groups of two characters. Read the first 4 and the last 4 groups aloud to the operator (`D2:A5:8B:C2 … A1:63:AF:A2`); the operator checks them against `node scripts/uat/uat.mjs ca` on the Mac. After installing you can check it again on the phone:
+- **iPhone:** Settings → General → VPN & Device Management → FitFlex UAT test CA → More Details → **SHA-256** fingerprint.
+- **Android:** Settings → … → Trusted credentials → User → FitFlex UAT test CA: the details show the **SHA-256** (some makers show only SHA-1: for the current CA that is `F5:27:D8:3E:AD:7D:9B:5E:48:D7:42:C6:DA:A6:4E:09:44:1A:52:87`; the operator can confirm it with `openssl x509 -in ~/.fitflex-uat/ca/ca.crt -noout -fingerprint -sha1`).
+
+If anything differs, remove the certificate and stop.
+
+**If the phone refuses the certificate.** The test CA is restricted ("name-constrained") so it can only vouch for addresses on this local network. If a phone will not trust it, or Safari still warns after the trust switch is on, **stop that activity**: do not tap through, do not try another certificate. Record UAT-GD-57 as Blocked on that phone with the model and OS version, and tell the operator. The owner then chooses among the safe alternatives in [doc 46 (First-time setup)](46-uat-operator-procedure.md#first-time-setup-already-done-on-the-owners-mac-16-dec-2026).
+
 ## 2. iPhone (Safari)
 
 ### Install and trust
