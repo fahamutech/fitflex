@@ -1,0 +1,1596 @@
+{
+  "batch": "pilot-2027-01..02",
+  "schema": "fitflex-social-v2",
+  "brand": {
+    "name": "FitFlex Africa",
+    "blogId": "7458423",
+    "timezone": "Africa/Dar_es_Salaam"
+  },
+  "networks": [
+    "instagram",
+    "facebook"
+  ],
+  "swahili_review": "All Swahili is a Claude draft written for Dar es Salaam speech. It needs a native-speaker pass before publishing; lines marked [SW?] are the ones I am least sure of.",
+  "posts": [
+    {
+      "id": "X01",
+      "date": "2027-01-03T17:00:00",
+      "format": "carousel",
+      "audience": "member",
+      "campaign": "ANZA NA FITFLEX",
+      "week": 1,
+      "pillar": "relatable",
+      "objective": "awareness",
+      "journey_stage": "discover",
+      "templates": [
+        "scatter",
+        "fragment",
+        "statement",
+        "phone",
+        "cta"
+      ],
+      "template": "B_versus",
+      "series": "FitFlex · Sehemu moja",
+      "hook": "Kufanya mazoezi kunahitaji apps ngapi?",
+      "preflight": {
+        "problem": "Training today means five apps and three chats",
+        "feel": "Recognition, a laugh at their own phone",
+        "value": "Names a hassle they live with",
+        "fitflex": "Brings gyms, trainers, gear and activity into one place",
+        "action": "Share with a friend",
+        "save_share": "share"
+      },
+      "cta": {
+        "type": "share"
+      },
+      "claims": [
+        "C36"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "Tuhesabu pamoja: Instagram kutafuta gym, WhatsApp kumpata trainer, PDF ya workout plan, DM kuagiza vifaa, na app nyingine ya kuhesabu hatua. 📱📱📱\n\nMazoezi yenyewe ni kazi tayari. Kuyapanga kusiwe kazi ya pili.\n\nFitFlex Africa inaleta gym washirika, trainers, vifaa vya mazoezi na mazoezi yako sehemu moja.\n\nMtumie rafiki anayehitaji apps 5 kufanya mazoezi 😄",
+        "en": "Let's count: Instagram to find a gym, WhatsApp to reach a trainer, a PDF workout plan, a DM to order gear, and another app for your steps. 📱📱📱\n\nTraining is work enough. Organising it shouldn't be a second job.\n\nFitFlex Africa brings partner gyms, trainers, fitness gear and your activity into one place.\n\nSend this to a friend who needs five apps to work out 😄"
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#MazoeziDar",
+        "#FitnessTanzania"
+      ],
+      "assets_required": [],
+      "production_state": "ready",
+      "original": {
+        "note": "New flagship post; the v1 batch had no ecosystem story"
+      },
+      "slides": [
+        {
+          "type": "scatter",
+          "theme": "ink",
+          "sw": "Kufanya mazoezi kunahitaji *apps ngapi?*",
+          "en": "How many apps does it take to work out?",
+          "items": [
+            {
+              "icon": "search",
+              "label": "Instagram"
+            },
+            {
+              "icon": "chat",
+              "label": "WhatsApp"
+            },
+            {
+              "icon": "doc",
+              "label": "PDF"
+            },
+            {
+              "icon": "cash",
+              "label": "M-Pesa"
+            },
+            {
+              "icon": "bag",
+              "label": "DM"
+            },
+            {
+              "icon": "run",
+              "label": "App ya steps"
+            },
+            {
+              "icon": "card",
+              "label": "Membership"
+            }
+          ]
+        },
+        {
+          "type": "fragment",
+          "theme": "ink",
+          "icon": "search",
+          "tag": "Instagram",
+          "sw": "Gym unaitafuta *Instagram.*",
+          "en": "You find the gym on Instagram."
+        },
+        {
+          "type": "fragment",
+          "theme": "ink",
+          "icon": "chat",
+          "tag": "WhatsApp",
+          "sw": "Trainer unampata *WhatsApp.*",
+          "en": "You reach the trainer on WhatsApp."
+        },
+        {
+          "type": "fragment",
+          "theme": "ink",
+          "icon": "doc",
+          "tag": "PDF · DM",
+          "sw": "Workout plan iko kwenye PDF.\nVifaa unaagiza kwa *DM.*",
+          "en": "The plan is a PDF. The gear is a DM order."
+        },
+        {
+          "type": "statement",
+          "theme": "fuel",
+          "sw": "Vipi kama yote yangekuwa *sehemu moja?*",
+          "en": "What if it all lived in one place?"
+        },
+        {
+          "type": "phone",
+          "theme": "ink",
+          "side": "left",
+          "screen": "../assets/screens/member-gyms.png",
+          "kicker": "FitFlex Africa",
+          "sw": "Gym. Trainers. Vifaa. *Sehemu moja.*",
+          "en": "Gyms, trainers, gear and your activity, in one app.",
+          "callouts": [
+            {
+              "icon": "pin",
+              "text": "Gym washirika"
+            },
+            {
+              "icon": "users",
+              "text": "Trainers"
+            },
+            {
+              "icon": "bag",
+              "text": "Vifaa vya mazoezi"
+            },
+            {
+              "icon": "run",
+              "text": "Mazoezi na malengo yako"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "cta": "share",
+          "theme": "volt",
+          "sw": "Mtumie rafiki anayehitaji *apps 5* kufanya mazoezi.",
+          "en": "Send this to a friend who needs five apps to work out."
+        }
+      ],
+      "qa": {
+        "scores": {
+          "hook": 9,
+          "relatability": 9,
+          "storytelling": 8,
+          "visual": 8,
+          "readability": 9,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 8,
+          "value": 7,
+          "shareability": 9,
+          "cta_clarity": 8,
+          "accuracy": 9,
+          "originality": 9
+        },
+        "notes": "Strongest pilot: the scatter cover earns the swipe and the turn slide lands. Swahili is a draft.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": [],
+      "audience_note": "all audiences (ecosystem / founder)"
+    },
+    {
+      "id": "P05",
+      "date": "2027-01-07T17:00:00",
+      "format": "carousel",
+      "audience": "gym",
+      "campaign": "ANZA NA FITFLEX",
+      "week": 2,
+      "pillar": "partner_growth",
+      "objective": "partner_leads",
+      "journey_stage": "consider",
+      "templates": [
+        "photo",
+        "chart",
+        "versus",
+        "phone",
+        "tips",
+        "cta"
+      ],
+      "template": "E_insight",
+      "series": "Gym bora · Run a better gym",
+      "hook": "Walijisajili Januari. Wanakuja gym?",
+      "preflight": {
+        "problem": "January sign-ups fade by week four and the notebook hides it until renewal day",
+        "feel": "The quiet worry of a half-empty floor",
+        "value": "Three things to do in week three, even without FitFlex",
+        "fitflex": "QR check-ins and a dashboard show who came and when",
+        "action": "Comment PARTNER",
+        "save_share": "save"
+      },
+      "cta": {
+        "type": "lead",
+        "keyword": "PARTNER"
+      },
+      "claims": [
+        "C07",
+        "C14",
+        "C34"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "Januari kila mtu anaanza. Februari, gym inajua ukweli. 😅\n\nWaliolipa wiki ya kwanza si lazima waje wiki ya nne. Na kwenye daftari huoni nani ameacha kuja mpaka siku ya renewal.\n\nKwenye FitFlex, kila mwanachama anaingia kwa QR, na dashboard yako inaonyesha nani ameingia, saa ngapi, na historia ya ziara zake.\n\nUna gym Dar es Salaam? Andika PARTNER tukutumie maelezo ya kujiunga kama gym mshirika.",
+        "en": "In January everyone starts. By February, the gym knows the truth. 😅\n\nThe people who paid in week one don't all come in week four, and a notebook won't show you who stopped until renewal day.\n\nOn FitFlex every member checks in with a QR code, and your dashboard shows who came in, when, and each member's visit history.\n\nOwn a gym in Dar es Salaam? Comment PARTNER and we'll send you how partner gyms join."
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#GymOwnerTZ",
+        "#BiasharaYaGym"
+      ],
+      "assets_required": [],
+      "production_state": "ready",
+      "blocked_by": [
+        "C34: someone must answer PARTNER comments by hand until comment-to-DM is built"
+      ],
+      "original": {
+        "v1_hook": "Maazimio au ziara?",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P05/contact.png"
+      },
+      "slides": [
+        {
+          "type": "photo",
+          "photo": "../../brand/photos/pexels-12250460.jpg",
+          "focus": "center 40%",
+          "kicker": "Februari · Saa 12 jioni",
+          "sw": "Walijisajili Januari.\n*Wanakuja* gym?",
+          "en": "They signed up in January. Are they coming?"
+        },
+        {
+          "type": "chart",
+          "theme": "ink",
+          "kicker": "Mfano · Example",
+          "sw": "Wiki ya kwanza wamejaa. Wiki ya nne, *nusu* yao.",
+          "en": "Week one is busy. By week four, about half of them.",
+          "bars": [
+            {
+              "label": "Wiki 1",
+              "value": 40
+            },
+            {
+              "label": "Wiki 2",
+              "value": 31
+            },
+            {
+              "label": "Wiki 3",
+              "value": 24
+            },
+            {
+              "label": "Wiki 4",
+              "value": 19,
+              "color": "fuel"
+            }
+          ]
+        },
+        {
+          "type": "versus",
+          "theme": "ink",
+          "title": "Unajuaje nani *ameacha* kuja?",
+          "left_label": "Daftari",
+          "left": [
+            "Majina kwa mkono",
+            "Hujui nani hajaja wiki hii",
+            "Unagundua siku ya renewal"
+          ],
+          "right_label": "QR + dashboard",
+          "right": [
+            "Kila ziara inahesabiwa",
+            "Unaona walioingia leo",
+            "Historia ya ziara ya kila mwanachama"
+          ]
+        },
+        {
+          "type": "phone",
+          "theme": "ink",
+          "screen": "../assets/screens/owner-checkins.png",
+          "sw": "Kila ziara, *jina na saa.*",
+          "en": "Every visit, with a name and a time.",
+          "callouts": [
+            {
+              "icon": "qr",
+              "text": "Mwanachama anascan QR mapokezi"
+            },
+            {
+              "icon": "clock",
+              "text": "Unaona saa aliyoingia"
+            },
+            {
+              "icon": "card",
+              "text": "Pass ya FitFlex au membership yako"
+            }
+          ]
+        },
+        {
+          "type": "tips",
+          "theme": "calm",
+          "title": "Wiki ya tatu, fanya haya *3*",
+          "title_en": "In week three, do these three things",
+          "items": [
+            {
+              "icon": "users",
+              "sw": "Angalia nani hajaja siku 7",
+              "en": "Check who hasn't come in for 7 days"
+            },
+            {
+              "icon": "chat",
+              "sw": "Mtumie ujumbe mfupi, si wa mauzo",
+              "en": "Send a short, friendly message, not a sales pitch"
+            },
+            {
+              "icon": "calendar",
+              "sw": "Mpe muda mwingine unaomfaa",
+              "en": "Offer a time slot that suits them"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "cta": "lead",
+          "theme": "volt",
+          "sw": "Una gym Dar es Salaam? Andika",
+          "keyword": "PARTNER",
+          "en": "We'll send you how partner gyms join FitFlex."
+        }
+      ],
+      "qa": {
+        "scores": {
+          "hook": 8,
+          "relatability": 9,
+          "storytelling": 8,
+          "visual": 9,
+          "readability": 8,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 9,
+          "value": 8,
+          "shareability": 7,
+          "cta_clarity": 7,
+          "accuracy": 9,
+          "originality": 7
+        },
+        "notes": "Revision 1 (QA 7.85 → 8.15): cover changed from type-only to a photo of empty treadmills at 6 pm, the moment owners recognise. Lead CTA still depends on someone answering PARTNER comments.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)",
+        "revisions": [
+          {
+            "from": 7.85,
+            "change": "photo cover with the empty-floor moment"
+          }
+        ]
+      },
+      "assets_optional": []
+    },
+    {
+      "id": "P04",
+      "date": "2027-01-05T17:00:00",
+      "format": "carousel",
+      "audience": "member",
+      "campaign": "ANZA NA FITFLEX",
+      "week": 1,
+      "pillar": "educational",
+      "objective": "saves",
+      "journey_stage": "consider",
+      "templates": [
+        "photo",
+        "tipcard",
+        "cta"
+      ],
+      "template": "D_educational",
+      "series": "Hifadhi hii · Save this",
+      "hook": "Kabla hujalipia gym, angalia vitu hivi 5.",
+      "preflight": {
+        "problem": "People pay for a membership on the strength of Instagram photos",
+        "feel": "Smart, in control of their money",
+        "value": "A five-point check that works for any gym",
+        "fitflex": "Reviews come only from members who trained there",
+        "action": "Save the post",
+        "save_share": "save"
+      },
+      "cta": {
+        "type": "save"
+      },
+      "claims": [
+        "C10"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "Membership ya gym ni pesa ya miezi kadhaa. Usiilipie kwa sababu ya picha nzuri za Instagram. 😉\n\nVitu 5 vya kuangalia kwanza: muda utakaokwenda, vifaa unavyotumia, usafi wa choo na chumba cha kubadilishia, masharti ya kusitisha, na maoni ya waliofanya mazoezi pale.\n\nKwenye FitFlex, reviews za kila gym zinatoka kwa wanachama waliofanya mazoezi pale tu.\n\n📌 Hifadhi post hii kabla hujalipia membership.",
+        "en": "A gym membership is several months of your money. Don't pay for it because of nice Instagram photos. 😉\n\nFive things to check first: the time you'll go, the equipment you use, the toilets and changing room, how cancelling works, and reviews from people who trained there.\n\nOn FitFlex, each gym's reviews come only from members who trained there.\n\n📌 Save this before you pay for a membership."
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#GymDar",
+        "#FitnessTanzania"
+      ],
+      "assets_required": [],
+      "production_state": "ready",
+      "original": {
+        "v1_hook": "Picha zinapendeza. Reviews zinasema ukweli.",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P04/contact.png"
+      },
+      "slides": [
+        {
+          "type": "photo",
+          "photo": "../../brand/photos/pexels-29526371.jpg",
+          "kicker": "Hifadhi hii · Save this",
+          "sw": "Kabla hujalipia gym, angalia *vitu 5.*",
+          "en": "Before you pay for a gym, check these five things."
+        },
+        {
+          "type": "tipcard",
+          "theme": "ink",
+          "step": "1 / 5",
+          "icon": "clock",
+          "sw": "Tembelea saa utakayokuwa unafanya *mazoezi.*",
+          "en": "Visit at the time you'll actually train.",
+          "why": "Gym ya saa 4 asubuhi si gym ya saa 12 jioni. Angalia msongamano."
+        },
+        {
+          "type": "tipcard",
+          "theme": "calm",
+          "step": "2 / 5",
+          "icon": "dumbbell",
+          "sw": "Jaribu vifaa unavyotumia *zaidi.*",
+          "en": "Try the equipment you use most.",
+          "why": "Treadmill moja inayofanya kazi haitoshi kama zote zina foleni."
+        },
+        {
+          "type": "tipcard",
+          "theme": "ink",
+          "step": "3 / 5",
+          "icon": "water",
+          "sw": "Angalia choo na chumba cha *kubadilishia.*",
+          "en": "Check the toilets and the changing room.",
+          "why": "Hapo ndipo usafi wa gym unaonekana kweli."
+        },
+        {
+          "type": "tipcard",
+          "theme": "calm",
+          "step": "4 / 5",
+          "icon": "doc",
+          "sw": "Uliza masharti ya *kusitisha.*",
+          "en": "Ask how cancelling works.",
+          "why": "Ukisafiri, unaweza kusimamisha? Unarudishiwa nini? [SW?]"
+        },
+        {
+          "type": "tipcard",
+          "theme": "ink",
+          "step": "5 / 5",
+          "icon": "star",
+          "sw": "Soma maoni ya waliofanya mazoezi *pale.*",
+          "en": "Read reviews from people who trained there.",
+          "why": "Kwenye FitFlex, reviews za gym zinatoka kwa wanachama waliofanya mazoezi pale tu."
+        },
+        {
+          "type": "cta",
+          "cta": "save",
+          "theme": "volt",
+          "sw": "Hifadhi hii kabla hujalipia *membership.*",
+          "en": "Save this before you pay for a membership."
+        }
+      ],
+      "qa": {
+        "scores": {
+          "hook": 8,
+          "relatability": 8,
+          "storytelling": 7,
+          "visual": 8,
+          "readability": 9,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 9,
+          "value": 9,
+          "shareability": 8,
+          "cta_clarity": 8,
+          "accuracy": 9,
+          "originality": 7
+        },
+        "notes": "Genuinely saveable. Five identical tip layouts are deliberate for a checklist; the theme alternates to break the rhythm.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": []
+    },
+    {
+      "id": "P23",
+      "date": "2027-02-12T17:00:00",
+      "format": "carousel",
+      "audience": "vendor",
+      "campaign": "ENDELEA NA FITFLEX",
+      "week": 2,
+      "pillar": "relatable",
+      "objective": "partner_leads",
+      "journey_stage": "consider",
+      "templates": [
+        "chat",
+        "statement",
+        "versus",
+        "phone",
+        "cta"
+      ],
+      "template": "F_chat",
+      "series": "Duka · Marketplace",
+      "hook": "“Bei gani?” “Last price?” “Nitakurudia.”",
+      "preflight": {
+        "problem": "Sellers answer the same DM questions all day and most chats end in 'nitakurudia'",
+        "feel": "A tired laugh of recognition",
+        "value": "Seeing the three questions every listing should answer up front",
+        "fitflex": "Listings show photo, price and stock; orders arrive with a notification",
+        "action": "Comment VENDOR",
+        "save_share": "share"
+      },
+      "cta": {
+        "type": "lead",
+        "keyword": "VENDOR"
+      },
+      "claims": [
+        "C24",
+        "C34"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "“Bei gani?” “Last price?” “Nitakurudia.” 😅\nKama unauza vifaa vya mazoezi au virutubisho, unaijua hii story.\n\nKwenye FitFlex kila bidhaa ina picha, bei na stoki, kwa hiyo mteja anaona kabla ya kuuliza. Oda ikiingia, unapata taarifa ndani ya app.\n\nAndika VENDOR tukutumie jinsi ya kuuza kwenye FitFlex.",
+        "en": "“How much?” “Last price?” “I'll get back to you.” 😅\nIf you sell gym gear or supplements, you know this story.\n\nOn FitFlex every product has a photo, a price and its stock, so buyers see it before they ask. When an order comes in, you're notified in the app.\n\nComment VENDOR and we'll send you how to sell on FitFlex."
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#BiasharaMtandaoni",
+        "#FitnessGearTZ"
+      ],
+      "assets_required": [],
+      "production_state": "ready",
+      "blocked_by": [
+        "C34: someone must answer VENDOR comments by hand"
+      ],
+      "original": {
+        "v1_hook": "Acha kujibu DM usiku kucha.",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P23/contact.png",
+        "note": "v1 was a slide reel; the chat story reads better as a swipe"
+      },
+      "slides": [
+        {
+          "type": "chat",
+          "theme": "ink",
+          "name": "Mteja · Instagram",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Bei gani?",
+              "time": "10:02"
+            },
+            {
+              "from": "them",
+              "text": "Last price?",
+              "time": "10:02"
+            },
+            {
+              "from": "me",
+              "text": "Boss, bei iko kwenye picha 🙏",
+              "time": "10:15"
+            },
+            {
+              "from": "them",
+              "text": "Iko size L?",
+              "time": "10:31"
+            },
+            {
+              "from": "me",
+              "text": "Ipo! Nikutumie picha?",
+              "time": "10:32"
+            },
+            {
+              "from": "them",
+              "text": "Nitakurudia 👍",
+              "time": "10:47"
+            }
+          ],
+          "caption": "“Nitakurudia.” 😅",
+          "caption_en": "Sound familiar?"
+        },
+        {
+          "type": "statement",
+          "theme": "ink",
+          "sw": "Siku nzima unajibu *maswali yale yale.*",
+          "en": "All day, the same three questions."
+        },
+        {
+          "type": "versus",
+          "theme": "ink",
+          "title": "Jibu liko *wapi?*",
+          "left_label": "Kwenye DM",
+          "left": [
+            "“Bei gani?”",
+            "“Iko stoki?”",
+            "“Nimeagiza, sasa?”"
+          ],
+          "right_label": "Kwenye FitFlex",
+          "right": [
+            "Bei iko kwenye bidhaa",
+            "Stoki inaonekana",
+            "Oda inakufikia na taarifa"
+          ]
+        },
+        {
+          "type": "phone",
+          "theme": "ink",
+          "screen": "../assets/screens/member-shop.png",
+          "sw": "Mteja anaona bei na stoki *kabla* ya kuuliza.",
+          "en": "Buyers see the price and stock before they ask.",
+          "callouts": [
+            {
+              "icon": "bag",
+              "text": "Picha, bei na stoki kwa kila bidhaa"
+            },
+            {
+              "icon": "bell",
+              "text": "Oda mpya inakufikia na taarifa"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "cta": "lead",
+          "theme": "volt",
+          "sw": "Unauza vifaa au virutubisho? Andika",
+          "keyword": "VENDOR",
+          "en": "We'll send you how to sell on FitFlex."
+        }
+      ],
+      "qa": {
+        "scores": {
+          "hook": 9,
+          "relatability": 9,
+          "storytelling": 8,
+          "visual": 8,
+          "readability": 9,
+          "brand": 9,
+          "swahili": 8,
+          "audience_fit": 9,
+          "value": 7,
+          "shareability": 8,
+          "cta_clarity": 7,
+          "accuracy": 9,
+          "originality": 8
+        },
+        "notes": "The chat cover is instantly recognisable to sellers. Lead CTA depends on someone answering VENDOR comments.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": []
+    },
+    {
+      "id": "P20",
+      "date": "2027-02-06T17:00:00",
+      "format": "carousel",
+      "audience": "corporate",
+      "campaign": "ENDELEA NA FITFLEX",
+      "week": 1,
+      "pillar": "partner_growth",
+      "objective": "partner_leads",
+      "journey_stage": "consider",
+      "templates": [
+        "photo",
+        "chart",
+        "statement",
+        "tips",
+        "cta"
+      ],
+      "template": "E_insight",
+      "series": "Team wellness",
+      "hook": "You paid for 100 gym memberships. How many were used?",
+      "preflight": {
+        "problem": "HR pays for wellness but cannot show usage, so renewal is a guess",
+        "feel": "Professional unease about an unanswerable budget question",
+        "value": "What good programme data should show",
+        "fitflex": "Monthly insights on participation, gyms and trainers used, billing, CSV",
+        "action": "Comment TEAM",
+        "save_share": "share"
+      },
+      "cta": {
+        "type": "lead",
+        "keyword": "TEAM"
+      },
+      "claims": [
+        "C25",
+        "C26",
+        "C34"
+      ],
+      "publish_language": "en",
+      "caption": {
+        "en": "Most companies can tell you what they spent on wellness. Far fewer can tell you what was used.\n\nWhen gym access isn't tracked, renewal becomes a guess, and the wellness budget is the first line questioned.\n\nWith a FitFlex company programme you choose who is eligible and how much is covered. Monthly insights show participation, the gyms and trainers your team used, and billing, with a CSV download for finance.\n\nRun a team in Dar es Salaam? Comment TEAM and we'll send you how company programmes work.",
+        "sw": "Kampuni nyingi zinajua zimetumia kiasi gani kwenye wellness. Chache zinajua kilichotumika kweli.\n\nBila takwimu za matumizi, renewal ni kubahatisha, na bajeti ya wellness ndiyo ya kwanza kuhojiwa.\n\nKwa programu ya kampuni ya FitFlex unachagua nani anastahili na kiasi kinacholipiwa. Ripoti ya kila mwezi inaonyesha ushiriki, gym na trainers waliotumika, na bili, pamoja na CSV kwa idara ya fedha.\n\nUna timu Dar es Salaam? Andika TEAM tukutumie jinsi programu ya kampuni inavyofanya kazi."
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#WorkplaceWellness",
+        "#HRTanzania"
+      ],
+      "assets_required": [],
+      "production_state": "ready",
+      "blocked_by": [
+        "C34: someone must answer TEAM comments by hand"
+      ],
+      "original": {
+        "v1_hook": "Wellness inahitaji ushahidi.",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P20/contact.png"
+      },
+      "slides": [
+        {
+          "type": "photo",
+          "photo": "../../brand/photos/pexels-10376250.jpg",
+          "focus": "60% 30%",
+          "kicker": "Team wellness",
+          "sw": "You paid for *100* gym memberships.",
+          "en": "How many were actually used?"
+        },
+        {
+          "type": "chart",
+          "theme": "ink",
+          "kicker": "Illustrative example",
+          "sw": "Paid is not the same as *used.*",
+          "en": "A common pattern when gym access isn't tracked.",
+          "bars": [
+            {
+              "label": "Paid",
+              "value": 100,
+              "color": "muted"
+            },
+            {
+              "label": "Month 1",
+              "value": 64
+            },
+            {
+              "label": "Month 2",
+              "value": 41
+            },
+            {
+              "label": "Month 3",
+              "value": 28,
+              "color": "fuel"
+            }
+          ],
+          "source": "Illustrative example, not FitFlex or client data"
+        },
+        {
+          "type": "statement",
+          "theme": "ink",
+          "sw": "Without usage data, renewal is a *guess.*",
+          "en": "And the wellness budget is the first line questioned."
+        },
+        {
+          "type": "tips",
+          "theme": "calm",
+          "title": "What good programme data *shows*",
+          "items": [
+            {
+              "icon": "users",
+              "sw": "Who is taking part, month by month"
+            },
+            {
+              "icon": "pin",
+              "sw": "Which gyms and trainers your team uses"
+            },
+            {
+              "icon": "card",
+              "sw": "What was billed, and for whom"
+            },
+            {
+              "icon": "doc",
+              "sw": "A CSV your finance team can use"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "cta": "lead",
+          "theme": "volt",
+          "sw": "Run a team in Dar es Salaam? Comment",
+          "keyword": "TEAM",
+          "en": "We'll send you how FitFlex company programmes work."
+        }
+      ],
+      "qa": {
+        "scores": {
+          "hook": 9,
+          "relatability": 7,
+          "storytelling": 8,
+          "visual": 8,
+          "readability": 9,
+          "brand": 9,
+          "swahili": 8,
+          "audience_fit": 9,
+          "value": 8,
+          "shareability": 6,
+          "cta_clarity": 7,
+          "accuracy": 9,
+          "originality": 7
+        },
+        "notes": "Clear for HR; the illustrative chart is labelled. Low shareability is expected for B2B.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": []
+    },
+    {
+      "id": "P02",
+      "date": "2027-01-01T17:00:00",
+      "format": "reel",
+      "reel_type": "day_in_life",
+      "audience": "member",
+      "campaign": "ANZA NA FITFLEX",
+      "week": 1,
+      "pillar": "relatable",
+      "objective": "awareness",
+      "journey_stage": "discover",
+      "template": "A_lifestyle",
+      "series": "Anza na FitFlex",
+      "hook": "Gym iko karibu na nyumbani. Wewe uko kazini.",
+      "preflight": {
+        "problem": "Membership is near home, but work and traffic mean you never make it before closing",
+        "feel": "The 6:45 pm frustration everyone in Dar knows",
+        "value": "The idea of keeping one gym near work and one near home",
+        "fitflex": "Save partner gyms in your tier; check in by QR at whichever you reach",
+        "action": "Answer: near home or near work?",
+        "save_share": "share"
+      },
+      "cta": {
+        "type": "conversation"
+      },
+      "claims": [
+        "C01",
+        "C07",
+        "C11"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "Saa 12:45 jioni. Bado uko ofisini, na foleni inakusubiri. 🚦\nMpaka ufike nyumbani, gym imeshafungwa.\n\nUkiwa na FitFlex pass, unahifadhi gym washirika mbili za daraja lako: moja karibu na kazini, moja karibu na nyumbani. Leo unafanya mazoezi pale ulipo.\n\nGym yako iko karibu na nyumbani au kazini? Tuambie 👇",
+        "en": "6:45 pm. Still at the office, and the traffic is waiting. 🚦\nBy the time you're home, the gym is closed.\n\nWith a FitFlex pass you save two partner gyms in your tier: one near work, one near home. Today you train wherever you are.\n\nIs your gym near home or near work? Tell us 👇"
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#MazoeziDar",
+        "#GymDar"
+      ],
+      "assets_required": [
+        "Live-action footage: generate with the AI video prompts or film (see storyboard)"
+      ],
+      "production_state": "animatic",
+      "original": {
+        "v1_hook": "Mwaka mpya, gym unayoweza kuifikia.",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P02/contact.png"
+      },
+      "reel": {
+        "cover": {
+          "type": "photo",
+          "photo": "../../brand/photos/pexels-5647574.jpg",
+          "focus": "40% 30%",
+          "kicker": "Anza na FitFlex",
+          "sw": "Gym iko nyumbani.\nWewe uko *kazini.*"
+        },
+        "sound": {
+          "bpm": 100,
+          "events": [
+            {
+              "type": "whoosh",
+              "at": 2.4
+            },
+            {
+              "type": "thud",
+              "at": 5.1
+            },
+            {
+              "type": "whoosh",
+              "at": 7.4
+            },
+            {
+              "type": "tap",
+              "at": 9.2
+            },
+            {
+              "type": "tap",
+              "at": 11.4
+            },
+            {
+              "type": "whoosh",
+              "at": 13.9
+            },
+            {
+              "type": "whoosh",
+              "at": 17.4
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "t0": 0,
+            "t1": 2.5,
+            "zoom": true,
+            "card": {
+              "type": "photo",
+              "photo": "../../brand/photos/pexels-5647574.jpg",
+              "focus": "40% 30%",
+              "sw": "Gym iko karibu na nyumbani.\nWewe uko *kazini.*",
+              "en": "The gym is near home. You're still at work."
+            }
+          },
+          {
+            "t0": 2.5,
+            "t1": 5,
+            "card": {
+              "type": "statement",
+              "theme": "ink",
+              "kicker": "Saa 12:45 jioni · 6:45 pm",
+              "sw": "Foleni ya *Morocco.* 🚦",
+              "en": "Stuck in traffic."
+            }
+          },
+          {
+            "t0": 5,
+            "t1": 7.5,
+            "card": {
+              "type": "statement",
+              "theme": "fuel",
+              "sw": "Ukifika nyumbani, gym *imefungwa.*",
+              "en": "By the time you're home, it's closed."
+            }
+          },
+          {
+            "t0": 7.5,
+            "t1": 14,
+            "clip": {
+              "src": "/Users/chollo/FitFlex/AppDemo/FitFlex_App_Demo_9x16_v3.mp4",
+              "from": 16.1,
+              "width": 520,
+              "y": 640
+            },
+            "backdrop": {
+              "type": "banner",
+              "theme": "ink",
+              "sw": "Hifadhi gym *mbili:* karibu na kazini, karibu na nyumbani.",
+              "en": "Save two gyms: one near work, one near home. (Sample data)"
+            }
+          },
+          {
+            "t0": 14,
+            "t1": 17.5,
+            "card": {
+              "type": "fragment",
+              "theme": "ink",
+              "icon": "qr",
+              "sw": "Pass moja.\nScan QR, *fanya mazoezi.*",
+              "en": "One pass. Scan the QR and train."
+            }
+          },
+          {
+            "t0": 17.5,
+            "t1": 21,
+            "card": {
+              "type": "cta",
+              "cta": "conversation",
+              "theme": "volt",
+              "sw": "Gym yako iko karibu na *nyumbani* au *kazini?*",
+              "en": "Near home or near work? Tell us 👇"
+            }
+          }
+        ],
+        "subtitles": [
+          {
+            "t0": 0.2,
+            "t1": 2.4,
+            "text": "Gym iko karibu na nyumbani. Mimi bado niko kazini."
+          },
+          {
+            "t0": 2.6,
+            "t1": 4.9,
+            "text": "Saa kumi na mbili na robo tatu. Foleni ya Morocco."
+          },
+          {
+            "t0": 5.1,
+            "t1": 7.4,
+            "text": "Nikifika nyumbani, gym imeshafungwa."
+          },
+          {
+            "t0": 7.6,
+            "t1": 13.8,
+            "text": "Sasa nimehifadhi gym mbili: moja karibu na kazini, moja karibu na nyumbani."
+          },
+          {
+            "t0": 14.1,
+            "t1": 17.3,
+            "text": "Pass moja. Nascan QR, nafanya mazoezi."
+          },
+          {
+            "t0": 17.6,
+            "t1": 20.8,
+            "text": "Na wewe, gym yako iko wapi?"
+          }
+        ]
+      },
+      "production": {
+        "versions": {
+          "animatic": "Rendered here: cards + real app recording + original sound bed. Timing reference, not the final lifestyle reel.",
+          "lifestyle": "Live action or AI video using the storyboard below."
+        },
+        "character": "NEEMA (fictional): Tanzanian woman about 28, natural hair in a low bun, mustard-yellow blazer over a plain white top, black trousers, small gold earrings, black tote bag with white sneakers sticking out. Same outfit in every shot.",
+        "locations": "Office in Posta (glass desk, city window at dusk); daladala or Bajaj in evening traffic on Ali Hassan Mwinyi Road; small gym reception with a QR stand; gym floor with treadmills.",
+        "storyboard": [
+          {
+            "t": "0.0–2.5",
+            "shot": "Close-up: Neema at her desk glances at her phone clock (18:45), exhales.",
+            "onscreen": "Gym iko karibu na nyumbani. Wewe uko kazini.",
+            "vo": "Gym iko karibu na nyumbani. Mimi bado niko kazini.",
+            "sfx": "office hum, notification ding"
+          },
+          {
+            "t": "2.5–5.0",
+            "shot": "Inside a Bajaj in evening traffic; brake lights; she checks the time again.",
+            "onscreen": "Saa 12:45 jioni · Foleni 🚦",
+            "vo": "Saa kumi na mbili na robo tatu. Foleni ya Morocco.",
+            "sfx": "horns, engine idle"
+          },
+          {
+            "t": "5.0–7.5",
+            "shot": "Night street: she reaches a gym door near home; the sign says FUNGWA / CLOSED. Shoulders drop.",
+            "onscreen": "Ukifika nyumbani, gym imefungwa.",
+            "vo": "Nikifika nyumbani, gym imeshafungwa.",
+            "sfx": "low thud"
+          },
+          {
+            "t": "7.5–14.0",
+            "shot": "Next day at her desk: screen recording of the FitFlex Gyms tab, Saved filter (use the real app recording; sample data label stays).",
+            "onscreen": "Hifadhi gym mbili: kazini na nyumbani",
+            "vo": "Sasa nimehifadhi gym mbili: moja karibu na kazini, moja karibu na nyumbani.",
+            "sfx": "two soft taps"
+          },
+          {
+            "t": "14.0–17.5",
+            "shot": "Gym reception near the office: she scans the desk QR with her phone; cut to her on a treadmill, smiling.",
+            "onscreen": "Pass moja. Scan QR, fanya mazoezi.",
+            "vo": "Pass moja. Nascan QR, nafanya mazoezi.",
+            "sfx": "scan beep, treadmill whirr"
+          },
+          {
+            "t": "17.5–21.0",
+            "shot": "End card (Volt): the question, FitFlex logo.",
+            "onscreen": "Gym yako iko karibu na nyumbani au kazini?",
+            "vo": "Na wewe, gym yako iko wapi?",
+            "sfx": "soft hit"
+          }
+        ],
+        "ai_video_prompts": [
+          "Vertical 9:16, photorealistic, Dar es Salaam office at dusk. Close-up of NEEMA, a Tanzanian woman about 28, natural hair in a low bun, mustard-yellow blazer over a plain white top, small gold earrings, sitting at a glass desk. She lifts her phone, sees the time 18:45, and exhales with mild frustration. Warm office light, city lights through the window, shallow depth of field, handheld feel. 3 seconds. No text, no logos.",
+          "Vertical 9:16, photorealistic. Evening traffic on a busy Dar es Salaam road seen from inside a Bajaj (auto-rickshaw). NEEMA (same woman, mustard blazer, low bun, black tote bag with white sneakers) sits in the back seat checking her phone, red brake lights ahead, gentle motion. 3 seconds. No readable brand names.",
+          "Vertical 9:16, photorealistic, night. NEEMA (same outfit) walks up to a small neighbourhood gym door with the lights off and a handwritten 'FUNGWA' sign. Her shoulders drop; she turns away. Streetlight glow, quiet street. 2.5 seconds.",
+          "Vertical 9:16, photorealistic, early evening. A small, clean gym reception in Dar es Salaam with a printed QR code on a desk stand. NEEMA (same outfit, blazer now over her arm) scans the QR with her phone, the receptionist smiles. Cut: she runs on a treadmill in a grey T-shirt and black leggings, relaxed smile. 3.5 seconds total. No logos on clothing or walls."
+        ],
+        "ai_video_notes": "Generate each shot separately and keep the character description word for word. Use only shots that match. Never present Neema as a real member. Meta asks for an AI label on photorealistic AI video: turn on 'AI info' when posting (owner to confirm; the earlier no-label rule covered photos).",
+        "voiceover": {
+          "language": "sw",
+          "voice": "Warm female voice, Dar es Salaam accent, relaxed pace, first person",
+          "lines": "see subtitles",
+          "tool": "ElevenLabs Multilingual v2 or the owner's own voice; one clip per line, mixed with AppDemo/voiceover/mix_voiceover.py"
+        },
+        "music": "Optional: pick a trending licensed track inside Instagram, ~18 dB under the voice. The rendered animatic carries an original synthesised sound bed only."
+      },
+      "qa": {
+        "scores": {
+          "hook": 8,
+          "relatability": 9,
+          "storytelling": 8,
+          "visual": 6,
+          "readability": 8,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 9,
+          "value": 6,
+          "shareability": 7,
+          "cta_clarity": 8,
+          "accuracy": 9,
+          "originality": 8
+        },
+        "notes": "Concept is strong; the rendered file is an animatic, not the lifestyle reel. Visual score reflects the animatic.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": [
+        "Licensed music from Instagram's library at posting (optional)"
+      ]
+    },
+    {
+      "id": "P31",
+      "date": "2027-02-28T17:00:00",
+      "format": "reel",
+      "reel_type": "comedy",
+      "audience": "trainer",
+      "campaign": "ENDELEA NA FITFLEX",
+      "week": 4,
+      "pillar": "relatable",
+      "objective": "engagement",
+      "journey_stage": "discover",
+      "template": "F_chat",
+      "series": "Kuza biashara · Coach life",
+      "hook": "“Coach, samahani leo sitaweza.”",
+      "preflight": {
+        "problem": "Last-minute cancellations after the coach is already at the gym",
+        "feel": "Laugh-out-loud recognition",
+        "value": "Shareable among coaches; a nudge to agree cancellation rules up front",
+        "fitflex": "Cancellation rules are shown at booking, so both sides know them",
+        "action": "Tag a coach",
+        "save_share": "share"
+      },
+      "cta": {
+        "type": "share"
+      },
+      "claims": [
+        "C37"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "Saa 11 alfajiri umeshaamka, uko gym tangu saa 11:30… halafu simu inalia: “Coach, samahani leo sitaweza.” 😂\n\nKila coach ana mteja kama huyu.\n\nKwenye FitFlex, sheria za kughairi zinaonekana wakati wa booking, kwa hiyo wewe na mteja mnazijua kabla ya session.\n\nMtag coach anayemjua mteja huyu 👇",
+        "en": "You were up at 5, at the gym since 5:30… then your phone buzzes: “Coach, sorry, I can't make it today.” 😂\n\nEvery coach has this client.\n\nOn FitFlex the cancellation rules are shown at booking, so you and your client both know them before the session.\n\nTag a coach who knows this client 👇"
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#PersonalTrainerTZ",
+        "#CoachDar"
+      ],
+      "assets_required": [],
+      "production_state": "motion_ready",
+      "original": {
+        "v1_hook": "Saa iliyoghairiwa haiuzwi tena.",
+        "v1_contact": "/Users/chollo/FitFlex/social-batches/2026-12-30_2027-02-28/P31/contact.png",
+        "note": "v1 was a 7-slide carousel; v2 is a chat-animation reel with sound"
+      },
+      "reel": {
+        "cover": {
+          "type": "chat",
+          "theme": "ink",
+          "name": "Asha (mteja)",
+          "status": "typing…",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Coach samahani 🙏",
+              "time": "05:52"
+            },
+            {
+              "from": "them",
+              "text": "Leo sitaweza 😔",
+              "time": "05:52"
+            }
+          ],
+          "caption": "“Coach, leo sitaweza.” 😂",
+          "caption_en": "Every coach has this client."
+        },
+        "sound": {
+          "bpm": 112,
+          "events": [
+            {
+              "type": "whoosh",
+              "at": 2.4
+            },
+            {
+              "type": "ping",
+              "at": 2.7
+            },
+            {
+              "type": "ping",
+              "at": 5.7
+            },
+            {
+              "type": "tap",
+              "at": 8.7
+            },
+            {
+              "type": "ping",
+              "at": 12.2
+            },
+            {
+              "type": "thud",
+              "at": 13.4
+            },
+            {
+              "type": "whoosh",
+              "at": 15.4
+            },
+            {
+              "type": "whoosh",
+              "at": 19.9
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "t0": 0,
+            "t1": 2.5,
+            "card": {
+              "type": "statement",
+              "theme": "ink",
+              "kicker": "POV",
+              "sw": "Umeamka saa *11 alfajiri* kwa session ya saa 12.",
+              "en": "You woke up at 5 am for a 6 am session."
+            }
+          },
+          {
+            "t0": 2.5,
+            "t1": 5.5,
+            "card": {
+              "type": "chat",
+              "theme": "ink",
+              "name": "Asha (mteja)",
+              "status": "online",
+              "messages": [
+                {
+                  "kind": "note",
+                  "text": "Coach yuko gym tangu 05:30"
+                },
+                {
+                  "from": "them",
+                  "text": "Coach samahani 🙏",
+                  "time": "05:52"
+                }
+              ]
+            }
+          },
+          {
+            "t0": 5.5,
+            "t1": 8.5,
+            "card": {
+              "type": "chat",
+              "theme": "ink",
+              "name": "Asha (mteja)",
+              "status": "online",
+              "messages": [
+                {
+                  "kind": "note",
+                  "text": "Coach yuko gym tangu 05:30"
+                },
+                {
+                  "from": "them",
+                  "text": "Coach samahani 🙏",
+                  "time": "05:52"
+                },
+                {
+                  "from": "them",
+                  "text": "Leo sitaweza 😔",
+                  "time": "05:52"
+                }
+              ]
+            }
+          },
+          {
+            "t0": 8.5,
+            "t1": 12,
+            "card": {
+              "type": "chat",
+              "theme": "ink",
+              "name": "Asha (mteja)",
+              "status": "online",
+              "messages": [
+                {
+                  "kind": "note",
+                  "text": "Coach yuko gym tangu 05:30"
+                },
+                {
+                  "from": "them",
+                  "text": "Coach samahani 🙏",
+                  "time": "05:52"
+                },
+                {
+                  "from": "them",
+                  "text": "Leo sitaweza 😔",
+                  "time": "05:52"
+                },
+                {
+                  "from": "me",
+                  "text": "Pole. Tupange siku nyingine?",
+                  "time": "05:53"
+                }
+              ]
+            }
+          },
+          {
+            "t0": 12,
+            "t1": 15.5,
+            "card": {
+              "type": "chat",
+              "theme": "ink",
+              "name": "Asha (mteja)",
+              "status": "online",
+              "messages": [
+                {
+                  "from": "them",
+                  "text": "Leo sitaweza 😔",
+                  "time": "05:52"
+                },
+                {
+                  "from": "me",
+                  "text": "Pole. Tupange siku nyingine?",
+                  "time": "05:53"
+                },
+                {
+                  "from": "them",
+                  "text": "Sawa coach. Ila ya leo tusiihesabu eeh? 😅",
+                  "time": "05:58"
+                }
+              ],
+              "caption": "Kila coach ana mteja kama huyu. 😂",
+              "caption_en": "Every coach has this client."
+            }
+          },
+          {
+            "t0": 15.5,
+            "t1": 20,
+            "card": {
+              "type": "statement",
+              "theme": "green",
+              "sw": "Kwenye FitFlex, sheria za kughairi zinaonekana *wakati wa booking.*",
+              "en": "On FitFlex the cancellation rules are shown at booking. You both know them before the session."
+            }
+          },
+          {
+            "t0": 20,
+            "t1": 24,
+            "card": {
+              "type": "cta",
+              "cta": "share",
+              "theme": "volt",
+              "sw": "Mtag coach anayemjua *mteja huyu* 😂",
+              "en": "Tag a coach who knows this client."
+            }
+          }
+        ],
+        "subtitles": [
+          {
+            "t0": 0.2,
+            "t1": 2.4,
+            "text": "POV: umeamka saa 11 alfajiri kwa session ya saa 12."
+          },
+          {
+            "t0": 2.6,
+            "t1": 5.4,
+            "text": "“Coach samahani…”"
+          },
+          {
+            "t0": 5.6,
+            "t1": 8.4,
+            "text": "“Leo sitaweza.”"
+          },
+          {
+            "t0": 8.6,
+            "t1": 11.9,
+            "text": "“Pole. Tupange siku nyingine?”"
+          },
+          {
+            "t0": 12.1,
+            "t1": 15.4,
+            "text": "“Sawa coach. Ila ya leo tusiihesabu eeh?” 😅"
+          },
+          {
+            "t0": 15.6,
+            "t1": 19.9,
+            "text": "Kwenye FitFlex, sheria za kughairi zinaonekana wakati wa booking."
+          },
+          {
+            "t0": 20.1,
+            "t1": 23.8,
+            "text": "Mtag coach anayemjua mteja huyu."
+          }
+        ]
+      },
+      "production": {
+        "versions": {
+          "motion_ready": "Rendered here: chat animation with original synthesised sound (pings, whooshes). Publishable as a motion-graphics reel.",
+          "skit": "Optional live-action skit using the storyboard below."
+        },
+        "character": "COACH BARAKA (fictional): Tanzanian man about 30, fit build, black FitFlex-free plain T-shirt, grey joggers, whistle on a lanyard, short fade haircut. ASHA is only a voice / chat name.",
+        "storyboard": [
+          {
+            "t": "0–2.5",
+            "shot": "5:45 am, empty gym, lights half on. Baraka sets up cones and a kettlebell, yawns, checks the wall clock.",
+            "onscreen": "POV: umeamka saa 11 alfajiri kwa session ya saa 12.",
+            "dialogue": "(none)",
+            "sfx": "birds, echoey gym"
+          },
+          {
+            "t": "2.5–8.5",
+            "shot": "Phone buzzes on the bench. Close-up of the message 'Coach samahani 🙏', then 'Leo sitaweza 😔'. Slow zoom on Baraka's face.",
+            "onscreen": "chat bubbles",
+            "dialogue": "Baraka (quietly): Eeh…",
+            "sfx": "two pings"
+          },
+          {
+            "t": "8.5–12",
+            "shot": "He types politely, forcing a smile.",
+            "onscreen": "“Pole. Tupange siku nyingine?”",
+            "dialogue": "Baraka: Pole sana…",
+            "sfx": "typing taps"
+          },
+          {
+            "t": "12–15.5",
+            "shot": "New message: 'Ila ya leo tusiihesabu eeh? 😅'. Baraka stares into the camera, deadpan, holding the kettlebell.",
+            "onscreen": "Kila coach ana mteja kama huyu.",
+            "dialogue": "(silence, then a slow blink)",
+            "sfx": "ping, comic thud"
+          },
+          {
+            "t": "15.5–20",
+            "shot": "Cut to phone: FitFlex booking screen with the cancellation rules visible (record from the real app).",
+            "onscreen": "Sheria za kughairi zinaonekana wakati wa booking.",
+            "dialogue": "VO: Kwenye FitFlex, sheria za kughairi zinaonekana wakati wa booking.",
+            "sfx": "soft whoosh"
+          },
+          {
+            "t": "20–24",
+            "shot": "End card.",
+            "onscreen": "Mtag coach anayemjua mteja huyu 😂",
+            "dialogue": "",
+            "sfx": "hit"
+          }
+        ],
+        "ai_video_prompts": [
+          "Vertical 9:16, photorealistic, 5:45 am in a small Dar es Salaam gym with half the lights on. COACH BARAKA, a fit Tanzanian man about 30 with a short fade haircut, plain black T-shirt, grey joggers and a whistle on a lanyard, sets out orange cones and a kettlebell, then yawns and glances at a wall clock. Calm, slightly comic tone, handheld. 3 seconds. No logos.",
+          "Vertical 9:16, photorealistic close-up. The same COACH BARAKA sits on a gym bench reading his phone; his expression goes from hopeful to disappointed to a deadpan stare straight into the camera while holding a kettlebell. Comic timing, soft morning light. 4 seconds."
+        ],
+        "ai_video_notes": "The booking screen must be a real recording of the app, not generated. Turn on Meta's AI label if AI video is used.",
+        "voiceover": {
+          "language": "sw",
+          "lines": "Only the 15.5 s line is voiced; the rest is on-screen text and sound.",
+          "voice": "Male, friendly, Dar es Salaam accent"
+        },
+        "music": "Optional trending licensed track in Instagram at low volume; the render carries original sound effects."
+      },
+      "qa": {
+        "scores": {
+          "hook": 9,
+          "relatability": 9,
+          "storytelling": 8,
+          "visual": 7,
+          "readability": 8,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 9,
+          "value": 6,
+          "shareability": 9,
+          "cta_clarity": 9,
+          "accuracy": 9,
+          "originality": 8
+        },
+        "notes": "Most shareable pilot. Motion version is publishable; a filmed skit would lift visual quality.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": [
+        "Optional live-action skit version (see storyboard)",
+        "Licensed music from Instagram's library at posting (optional)"
+      ]
+    },
+    {
+      "id": "F01",
+      "date": "2027-01-27T17:00:00",
+      "format": "story_post",
+      "reel_type": "founder",
+      "audience": "member",
+      "campaign": "ANZA NA FITFLEX",
+      "week": 4,
+      "pillar": "community",
+      "objective": "trust",
+      "journey_stage": "discover",
+      "template": "G_story",
+      "series": "Kwa nini FitFlex",
+      "hook": "Kwa nini tunajenga FitFlex?",
+      "preflight": {
+        "problem": "People don't yet know who is behind FitFlex or why it exists",
+        "feel": "Trust, a face behind the brand",
+        "value": "An honest founder story about the fragmented way Tanzanians train",
+        "fitflex": "The founder explains the ecosystem idea in their own words",
+        "action": "Follow",
+        "save_share": "follow"
+      },
+      "cta": {
+        "type": "follow"
+      },
+      "claims": [
+        "C36"
+      ],
+      "publish_language": "sw",
+      "caption": {
+        "sw": "[MWANZILISHI AJAZE: sentensi moja ya kweli kuhusu tukio lililomfanya aanze FitFlex.]\n\nTunajenga FitFlex ili kupata gym, trainer, vifaa na kufuatilia mazoezi yako iwe sehemu moja, si apps tano.\n\nFollow FitFlex Africa tukuonyeshe tunavyojenga, hatua kwa hatua.",
+        "en": "[FOUNDER TO FILL: one true sentence about the moment that started FitFlex.]\n\nWe're building FitFlex so finding a gym, a trainer, gear and tracking your training happen in one place, not five apps.\n\nFollow FitFlex Africa to see how we build it, step by step."
+      },
+      "hashtags": [
+        "#FitFlexAfrica",
+        "#StartupTanzania",
+        "#MazoeziDar"
+      ],
+      "assets_required": [
+        "Founder films a 30–45 s selfie video or sits for a photo",
+        "Founder fills the two story blocks in the script with real events"
+      ],
+      "production_state": "storyboard",
+      "original": {
+        "note": "New post: no founder content existed"
+      },
+      "slides": [
+        {
+          "type": "statement",
+          "theme": "ink",
+          "kicker": "Kutoka kwa mwanzilishi · From the founder",
+          "sw": "Kwa nini tunajenga *FitFlex?*",
+          "en": "Why we're building FitFlex."
+        }
+      ],
+      "production": {
+        "format": "Selfie or tripod video, 1080x1920, natural light, quiet room or a real gym the founder uses (with the gym's permission). 30–45 s. Swahili with natural English.",
+        "script": [
+          {
+            "t": "0–3",
+            "beat": "Hook",
+            "line": "Nilijiuliza swali moja: kwa nini kufanya mazoezi Dar kunahitaji apps tano?",
+            "en": "I asked myself one question: why does training in Dar need five apps?"
+          },
+          {
+            "t": "3–15",
+            "beat": "Real moment",
+            "line": "[MWANZILISHI AJAZE: tukio la kweli. Mfano wa muundo tu: 'Nilikuwa na membership… nikahamia kazi… nikaanza kulipa mara mbili…' Usitumie mfano huu kama ukweli.]",
+            "en": "[FOUNDER TO FILL: a true moment. Structure example only, not a fact to use.]"
+          },
+          {
+            "t": "15–28",
+            "beat": "The bigger problem",
+            "line": "Gym unaitafuta Instagram, trainer WhatsApp, workout plan kwenye PDF, vifaa kwa DM. Kila kitu kiko sehemu tofauti.",
+            "en": "You find the gym on Instagram, the trainer on WhatsApp, the plan in a PDF, the gear by DM. Everything is somewhere else."
+          },
+          {
+            "t": "28–38",
+            "beat": "What we're building",
+            "line": "FitFlex inaleta gym washirika, trainers, vifaa na mazoezi yako sehemu moja. Bado tunajenga, na tunajifunza kutoka kwenu.",
+            "en": "FitFlex brings partner gyms, trainers, gear and your training into one place. We're still building, and we're learning from you."
+          },
+          {
+            "t": "38–45",
+            "beat": "Ask",
+            "line": "Follow FitFlex Africa, tukuonyeshe tunavyojenga.",
+            "en": "Follow FitFlex Africa and watch us build."
+          }
+        ],
+        "shot_list": [
+          "A: founder to camera, eye level, phone on a tripod",
+          "B: two cutaways of the founder's real phone with the app (sample data visible)",
+          "C: one wide of a real gym, only with the gym's permission and no member faces without consent"
+        ],
+        "rules": "Nothing in the script may be invented: no member counts, no partner names, no quotes from anyone else. The founder's real story replaces the bracketed block.",
+        "format_note": "Video: 30–45 s, founder to camera"
+      },
+      "qa": {
+        "scores": {
+          "hook": 7,
+          "relatability": 7,
+          "storytelling": 8,
+          "brand": 9,
+          "swahili": 7,
+          "audience_fit": 8,
+          "value": 7,
+          "shareability": 7,
+          "cta_clarity": 8,
+          "accuracy": 10,
+          "originality": 8
+        },
+        "notes": "Script only; visual and readability are scored after filming. Needs the founder's real story.",
+        "scored_by": "claude (editorial judgement, not an engagement prediction)"
+      },
+      "assets_optional": [],
+      "audience_note": "all audiences (ecosystem / founder)"
+    }
+  ]
+}
