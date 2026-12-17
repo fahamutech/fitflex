@@ -191,6 +191,8 @@ All others pending.
 
 ## 16. Recommended next slice
 
+Detailed plan for approval: [18-fbs-1-0b-hardening-plan.md](18-fbs-1-0b-hardening-plan.md).
+
 Before FBS-1.2, as one small authorised hardening slice (FBS-1.0b):
 1. `sessionsValidAfter` bump on staff removal and ACL reduction.
 2. Fixes for FBS11-D1, FBS10-D1 and FBS10-D2.
