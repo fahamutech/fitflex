@@ -1,6 +1,6 @@
 # FBS-1.0b — authorisation hardening slice: plan for approval
 
-Status: **Approved 2026-12-17 with items A, B1, C and D; implemented behind dormant flags in fahamutech/fitflex-functions#462** (stacked on #460). D-FBS-23 = B1; D-FBS-24 = now. D-FBS-25 and D-FBS-26 are still open; no flag is set anywhere.
+Status: **Approved 2026-12-17 (A, B1, C, D). MERGED into functions `release-candidate` 2026-12-20**: #459 (41b94af), #460 (dbe55c3, includes an FBS-1.0 inventory-spec fix for the loyalty M2 routes) and #462 (74cfae7). RC CI is green at 74cfae7. Not on `main`. D-FBS-23 = B1; D-FBS-24 = now. D-FBS-25 and D-FBS-26 are still open. Flags `STAFF_SESSION_REVOCATION` and `STRICT_GYM_SCOPE` are not set in any environment.
 
 - Prerequisites: functions #459 (FBS-1.0) and #460 (FBS-1.1) merged into `release-candidate`. This slice builds on their specs.
 - Repository: `fitflex-functions` only.
