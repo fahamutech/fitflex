@@ -147,7 +147,12 @@ Untouched: pricing constants, payout engine, payments and check-in logic. The st
 ## 14. Tests and CI
 - M6a spec: **26 tests** (Part F list).
 - Loyalty + ACL/route-guard specs on an isolated DB: **275 / 275**.
-- Full backend suite on the M6a branch and remote CI: see §20 (filled in when both finish).
+- Full backend suite, first run on head `b2df8ca`: **4986 / 4988**.
+  - The 2 failures were `fbs-1-0-authz-coverage` (routes still on JWT-only authorisation). That sweep turns flagged routes on before probing them, but its list did not include `LOYALTY_REDEEM`, so the three new partner routes answered 404 before auth.
+  - Remote CI on `b2df8ca` failed on the same 2 tests.
+  - Fix (`a4c7c0d`, spec only): add `LOYALTY_REDEEM` to the sweep's switch list. The routes already use `requireGymAccess(loyalty_redeem)`.
+- Full backend suite on head `a4c7c0d`, fresh isolated DB `fitflex_ci_m6a_full2_1221`: **4988 / 4988 pass**, 0 fail.
+- Remote CI "Run Backend Unit Tests" on `a4c7c0d` (run 50687592356): **success**.
 
 ## 15. Screenshot ZIP
 `docs/plans/rewards-m5-screenshot-pack-2026-12-20.zip` (in this PR):
@@ -191,7 +196,7 @@ Observation **O-1** (not fixed): once a Pass has ended, the card shows no "membe
 - Vendor and trainer settlement still paid by hand. All Rewards switches remain off.
 
 ## 18. M6a PR
-https://github.com/fahamutech/fitflex-functions/pull/470: branch `feat/loyalty-m6a-issuance-redemption-1221`, commit `b2df8ca`.
+https://github.com/fahamutech/fitflex-functions/pull/470: branch `feat/loyalty-m6a-issuance-redemption-1221`. Commits: `b2df8ca` (M6a) and `a4c7c0d` (authz-sweep switch list). Base: RC `2132095`.
 
 ## 19. M6b plan
 See `rewards-m6-blueprint-v2-2026-12-21.md` §5. It lists four owner decisions needed first:
@@ -201,4 +206,7 @@ See `rewards-m6-blueprint-v2-2026-12-21.md` §5. It lists four owner decisions n
 - re-filing rejected requests
 
 ## 20. Final verification
-_Filled in below when the M6a full suite and remote CI finish._
+
+M6a head `a4c7c0d`: local full suite 4988/4988 and remote CI green.
+
+Not merged. Nothing on `main`, nothing deployed, every switch off, no schedule, no production secret.
