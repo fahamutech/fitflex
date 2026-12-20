@@ -35,8 +35,8 @@
       "area": "Passes",
       "claim": "Pass prices: Basic TZS 60,000/16 visits, Pro 150,000/18, Premium 250,000/20, Executive 400,000/24",
       "status": "REQUIRES_CONFIRMATION",
-      "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04",
-      "caveat": "Owner must confirm the prices are active in production before any price post. Keep prices out of Feb posts."
+      "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04. Live /subscription-tiers on 2026-12-20: all four prices match, but visits are 16/18/24/28 (Premium 24 and Executive 28, not 20 and 24)",
+      "caveat": "Prices are live; do not state Premium or Executive visit counts until the owner says which are right. Keep prices out of Feb posts."
     },
     {
       "id": "C03",
