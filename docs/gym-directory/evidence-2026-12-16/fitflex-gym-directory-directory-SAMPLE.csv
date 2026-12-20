@@ -1,0 +1,21 @@
+﻿FitFlex gym directory export,directory
+Exported at (Tanzania time),2026-12-16 07:02
+Exported by,"Neema (supervisor, test)"
+Filters,none
+Records,14
+
+gym_id,name,region,district,ward_or_shehia,local_area,address,latitude,longitude,public_phone,public_email,public_website,listing_status,operating_status,ownership,owner_answer,last_checked_eat,check_status,next_check_due_eat,completeness_percent,completeness_class,missing_for_completeness,photos_shown,added_by,added_on_eat
+gym_1c390aa9089244ad9b92188793c37650,Mfano Capital Gym Dodoma,Dodoma,,,Area D,,,,,,,draft,open,unclaimed,none,,never,,15,minimal,gps verified area contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_9c450e56360b40fc8d90808a03fd2824,Mfano Chake Gym,Pemba South,Chake Chake,,Madungu,,,,,,,draft,open,unclaimed,none,,never,,25,minimal,gps verified contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_0a1450e2d7b64c598b5cfff437a94e8b,Mfano Fitness Mikocheni,Dar es Salaam,Kinondoni,,Mtaa wa Mfano 1,"Plot 1, Barabara ya Mfano",-6.7635,39.2453,'+255712000101,,,published,open,unclaimed,granted,2026-12-16,ok,2027-06-16,100,complete,,1,"Asha (field rep, test)",2026-12-16
+gym_be3a394ab9f74a8381b1820e0c191055,Mfano Fitness Mwanakwerekwe,Mjini Magharibi,Magharibi A,,Mtaa wa Mfano 4,"Plot 4, Barabara ya Mfano",-6.2079,39.2246,'+255712000104,,,published,open,unclaimed,granted,2026-12-16,ok,2027-06-16,95,nearly,photos,0,"Asha (field rep, test)",2026-12-13
+gym_8c2876dd67894ce995079ab37a8b1283,Mfano Gym Kariakoo,Dar es Salaam,Ilala,,Mtaa wa Mfano 2,"Plot 2, Barabara ya Mfano",-6.8183,39.2742,'+255712000102,,,draft,open,unclaimed,declined,2026-12-16,ok,2027-06-16,95,nearly,photos,0,"Asha (field rep, test)",2026-12-16
+gym_35c4cec5ea4d4fa79739953c718ea48b,Mfano Kibiti Fitness,Pwani,Kibiti,,Kibiti mjini,,,,,,,draft,open,unclaimed,none,,never,,25,minimal,gps verified contact hours amenities description photos,0,"Asha (field rep, test)",2026-12-16
+gym_6ec55ba5bdda42efbc916d5b6e36aaf8,Mfano Lakeside Fitness,Mwanza,Mwanza City,,Ilemela,,-2.5164,32.9175,,,,draft,open,unclaimed,none,2026-12-16,ok,2027-06-16,60,partial,contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_56617122850f453e8fa9fc72b15577bf,Mfano Mountain Gym Arusha,Arusha,Arusha City,,Mtaa wa Mfano 3,"Plot 3, Barabara ya Mfano",-3.3869,36.683,'+255712000103,,,published,open,unclaimed,granted,2026-04-16,overdue,2026-10-16,80,nearly,verified photos,0,"Asha (field rep, test)",2026-12-16
+gym_0f4e099c8dda4975a34d4b69b4354e82,Mfano Name Only Gym,,,,,,,,,,,draft,open,unclaimed,none,,never,,5,minimal,gps verified area place contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_b667cb3e10884a779c6a9e0457798422,Mfano Power House,Dar es Salaam,Kinondoni,,Mtaa wa Mfano 5,"Plot 5, Barabara ya Mfano",-6.7701,39.2401,'+255712000105,,,draft,open,unclaimed,granted,2026-12-16,ok,2027-06-16,95,nearly,photos,0,"Asha (field rep, test)",2026-12-16
+gym_8e19947810474f3e94088126e32fa192,Mfano Stone Town Studio,Mjini Magharibi,Zanzibar City,,Mlandege,,-6.1622,39.1921,,,,draft,open,unclaimed,none,,never,,45,minimal,verified contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_ee99d31941b9442187a997f48aa3dcfd,Mfano Twin Gym Mbezi,Dar es Salaam,Ubungo,,Mbezi,,,,,,,draft,open,unclaimed,none,,never,,25,minimal,gps verified contact hours amenities description photos,0,"Asha (field rep, test)",2026-12-16
+gym_51bdc1c40053418b98d6001a90122669,Mfano Twin Gym Mbezi Beach,Dar es Salaam,Kinondoni,,Mbezi Beach,,,,,,,unlisted,open,unclaimed,none,,never,,25,minimal,gps verified contact hours amenities description photos,0,"Baraka (field rep, test)",2026-12-16
+gym_40a98fa6e2064a279ac6ddaec39ca6cf,Mfano Unity Gym,Arusha,Arusha City,,Mtaa wa Mfano 6,"Plot 6, Barabara ya Mfano",-3.37,36.69,'+255712000106,,,unlisted,open,unclaimed,conflict,2026-12-16,ok,2027-06-16,95,nearly,photos,0,"Asha (field rep, test)",2026-12-16

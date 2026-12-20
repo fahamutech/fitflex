@@ -1,0 +1,2 @@
+HTTP 403
+{"error":"acl_forbidden","requiredScope":"directory_manage"}
