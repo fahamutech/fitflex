@@ -69,7 +69,7 @@ if (phase >= 3) {
   const seenKey = new Set();
   for (const p of Object.values(latest)) {
     if (!['pending', 'scheduled', 'published', 'failed', 'deleted'].includes(p.status)) fail(`${p.id}: unknown publish status ${p.status}`);
-    if (!['instagram', 'facebook'].includes(p.platform)) fail(`${p.id}: platform ${p.platform} not enabled`);
+    if (!['instagram', 'facebook', 'tiktok', 'youtube'].includes(p.platform)) fail(`${p.id}: platform ${p.platform} not enabled`);
     // an owner line with to_state 'approved' authorises a first publish; one with to_state 'scheduled' authorises a swap of an already scheduled post to a new content version
     const ok = approvals.find(a => a.idea_id === p.idea_id && a.actor === 'owner' && ['approved', 'scheduled'].includes(a.to_state) && a.decision === 'pass' && a.content_hash === p.content_hash && Array.isArray(a.platforms) && a.platforms.includes(p.platform));
     const manualLine = p.manual === true && approvals.some(a => a.idea_id === p.idea_id && a.actor === 'owner' && a.manual === true && a.to_state === 'published' && Array.isArray(a.platforms) && a.platforms.includes(p.platform));
