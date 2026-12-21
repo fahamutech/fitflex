@@ -1,0 +1,117 @@
+{
+  "_about": "FitFlex Social v2 creative strategy, read by lint-v2, render-v2, reel-v2 and review-v2. Edit here, not in the tools. Percentages are guidelines; lint-v2 warns outside the tolerance, it never blocks on them.",
+  "version": "2.0.0",
+  "decided": "2026-12-15 (owner brief: creative and strategic upgrade)",
+  "story_arc": ["human experience", "problem", "emotion", "discovery", "solution", "action"],
+  "pre_flight_questions": [
+    "Who is this for?",
+    "What specific problem are they living with?",
+    "Why would they stop scrolling?",
+    "What should they feel?",
+    "What do they get even if they never download FitFlex?",
+    "How does FitFlex naturally become relevant?",
+    "What single action should they take?",
+    "Is it worth saving or sharing?"
+  ],
+  "pillars": {
+    "relatable": {"label": "Relatable problems, humour, entertainment", "target": 0.30},
+    "demo": {"label": "Product demonstrations and use cases", "target": 0.20},
+    "educational": {"label": "Educational, genuinely useful", "target": 0.20},
+    "partner_growth": {"label": "Partner acquisition and business growth", "target": 0.15},
+    "community": {"label": "Community, founder, behind the scenes", "target": 0.10},
+    "promo": {"label": "Direct promotion and conversion", "target": 0.05}
+  },
+  "pillar_tolerance": 0.10,
+  "formats": {
+    "carousel": {"target_per_60_days": 12, "slides": [4, 7], "size": [1080, 1350]},
+    "reel": {"target_per_60_days": 12, "size": [1080, 1920]},
+    "single": {"target_per_60_days": 4, "size": [1080, 1350]},
+    "story_post": {"target_per_60_days": 2, "note": "Founder or community storytelling; video or photo"}
+  },
+  "reel_types": {
+    "comedy": {"seconds": [20, 35]},
+    "demo": {"seconds": [15, 25]},
+    "founder": {"seconds": [30, 45]},
+    "interview": {"seconds": [20, 40]},
+    "pov": {"seconds": [10, 20]},
+    "educational": {"seconds": [20, 35]},
+    "motion": {"seconds": [10, 18]},
+    "partner_spotlight": {"seconds": [20, 40]},
+    "day_in_life": {"seconds": [20, 40]},
+    "problem_solution": {"seconds": [15, 30]}
+  },
+  "reel_requirements": ["hook in the first 2 seconds", "time-coded scenes", "dialogue or voiceover", "on-screen text", "subtitle file", "sound plan", "clear ending", "one CTA", "dedicated cover"],
+  "production_states": {
+    "ready": "Publication-ready file exists and passed QA",
+    "motion_ready": "Motion-graphics reel rendered with an original sound bed; music to be added from Instagram's licensed library when posting",
+    "animatic": "Timing preview only; needs filming or AI generation",
+    "storyboard": "Script, storyboard, prompts and voiceover ready; needs external production",
+    "needs_photo": "Copy and layout ready; needs an approved photo"
+  },
+  "templates": {
+    "A_lifestyle": {"label": "Lifestyle storytelling", "needs": "photo"},
+    "B_versus": {"label": "Problem versus solution", "needs": ""},
+    "C_demo": {"label": "Product demonstration (real app screens)", "needs": "screenshot"},
+    "D_educational": {"label": "Educational, saveable", "needs": ""},
+    "E_insight": {"label": "Business insight (illustrative data labelled)", "needs": ""},
+    "F_chat": {"label": "Conversational and humorous", "needs": ""},
+    "G_story": {"label": "Human stories (founder, real partners only)", "needs": "real person and consent"},
+    "H_statement": {"label": "Bold minimalist statement", "needs": ""},
+    "I_poster": {"label": "Single-image poster", "needs": ""}
+  },
+  "template_no_repeat_window": 3,
+  "cta_types": {
+    "conversation": {"target": 0.30},
+    "share": {"target": 0.20},
+    "save": {"target": 0.15},
+    "lead": {"target": 0.25},
+    "follow": {"target": 0.10}
+  },
+  "lead_keywords": {
+    "member": {"keyword": "PASS", "gets_sw": "link ya kupakua app", "gets_en": "the app download link"},
+    "gym": {"keyword": "PARTNER", "gets_sw": "maelezo ya kujiunga na FitFlex kama gym mshirika", "gets_en": "how to join FitFlex as a partner gym"},
+    "trainer": {"keyword": "TRAINER", "gets_sw": "hatua za kujiunga kama trainer", "gets_en": "the steps to join as a trainer"},
+    "vendor": {"keyword": "VENDOR", "gets_sw": "jinsi ya kuuza kwenye FitFlex", "gets_en": "how to sell on FitFlex"},
+    "corporate": {"keyword": "TEAM", "gets_sw": "maelezo ya programu ya kampuni", "gets_en": "how company programmes work"}
+  },
+  "lead_cta_requires_claim": "C34",
+  "audiences": {
+    "member": {"persona": "Dar es Salaam professional or student, 20-40, wants to train but life, traffic and cost get in the way", "language": "sw", "voice": "Conversational Swahili with natural English (gym, workout, membership, session)"},
+    "gym": {"persona": "Owner of an independent gym in Dar es Salaam, runs the desk and the books, worried about renewals and empty off-peak hours", "language": "sw", "voice": "Swahili with familiar business terms (membership, renewal, dashboard)"},
+    "trainer": {"persona": "Independent personal trainer who runs bookings, payments and plans on WhatsApp", "language": "sw", "voice": "Swahili with fitness English (coach, session, client, workout plan)"},
+    "vendor": {"persona": "Small seller of supplements, gear or apparel who sells through Instagram DMs", "language": "sw", "voice": "Conversational Swahili"},
+    "corporate": {"persona": "HR or operations lead at a Dar es Salaam company with a wellness budget", "language": "en", "voice": "Professional English"},
+    "insurer": {"persona": "Health insurer exploring wellness programmes", "language": "en", "voice": "Professional English", "note": "Claim C28 is PLANNED: invitation to talk only"}
+  },
+  "campaigns": {
+    "2027-01": {"name_sw": "ANZA NA FITFLEX", "name_en": "Start with FitFlex", "core": "Make fitness easier to start and to fit into everyday life", "weeks": ["New beginnings and gym discovery", "Convenience and flexibility", "Consistency and accountability", "Trainers and communities", "Progress and fitness business growth"]},
+    "2027-02": {"name_sw": "ENDELEA NA FITFLEX", "name_en": "Keep going with FitFlex", "core": "Build consistency, strengthen connections, make wellness sustainable", "weeks": ["Keeping January's momentum", "Fitness with friends and partners", "Community and flexible routines", "Progress and long-term commitment"]}
+  },
+  "calendar_notes": [
+    "Ramadan 1448 is expected to begin around 8 February 2027 and end around 9 March 2027, subject to moon sighting. Valentine's Day (14 February) falls inside it. Keep Valentine content light and inclusive, avoid food-and-dinner framing, and offer Ramadan-friendly training content (after iftar, lighter sessions, hydration) without medical claims.",
+    "No body shaming, no transformation promises, no 'summer body' framing."
+  ],
+  "hashtags": {
+    "base": ["#FitFlexAfrica"],
+    "member": ["#MazoeziDar", "#FitnessTanzania", "#GymDar"],
+    "gym": ["#GymOwnerTZ", "#BiasharaYaGym", "#FitnessBusiness"],
+    "trainer": ["#PersonalTrainerTZ", "#CoachDar", "#FitnessCoach"],
+    "vendor": ["#BiasharaMtandaoni", "#FitnessGearTZ"],
+    "corporate": ["#WorkplaceWellness", "#HRTanzania", "#EmployeeWellbeing"],
+    "max": 5
+  },
+  "diversity_rules": {
+    "hook_similarity_max": 0.6,
+    "same_cta_type_consecutive_max": 2,
+    "same_claim_per_14_days_max": 2,
+    "promo_share_max": 0.10,
+    "same_photo_reuse_days": 60,
+    "same_opening_words": 3
+  },
+  "qa": {
+    "criteria": ["hook", "relatability", "storytelling", "visual", "readability", "brand", "swahili", "audience_fit", "value", "shareability", "cta_clarity", "accuracy", "originality"],
+    "target_overall": 8.0,
+    "blocking": ["claim not LIVE_AND_VERIFIED without early-access wording", "missing required asset", "text overflow", "wrong dimensions", "reel without audio marked ready"],
+    "note": "Scores are editorial judgements, not engagement predictions."
+  }
+}
