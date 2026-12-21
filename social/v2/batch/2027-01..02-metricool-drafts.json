@@ -1,0 +1,449 @@
+{
+  "created_at": "2026-12-16T00:25:00+03:00",
+  "brand": "7458423",
+  "state": "scheduled 2026-12-16 on owner instruction (\"schedule all 18 drafts in Metricool\"); autoPublish on",
+  "networks": [
+    "instagram",
+    "facebook"
+  ],
+  "media_branch": "media/social-2027-01-02 (Metricool has copied the files; branch can be deleted)",
+  "drafts": [
+    {
+      "id": "P01",
+      "metricool_post_id": "470213816",
+      "uuid": "4116328594858264404",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4116328594858264404"
+    },
+    {
+      "id": "X01",
+      "metricool_post_id": "470214483",
+      "uuid": "847695105026376727",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=847695105026376727"
+    },
+    {
+      "id": "P04",
+      "metricool_post_id": "470214503",
+      "uuid": "-6833820605685676792",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-6833820605685676792"
+    },
+    {
+      "id": "P05",
+      "metricool_post_id": "470214527",
+      "uuid": "7658990057150300356",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=7658990057150300356"
+    },
+    {
+      "id": "P06",
+      "metricool_post_id": "470214542",
+      "uuid": "3298695753800435085",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=3298695753800435085"
+    },
+    {
+      "id": "P07",
+      "metricool_post_id": "470214560",
+      "uuid": "2985946798993391667",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=2985946798993391667"
+    },
+    {
+      "id": "P08",
+      "metricool_post_id": "470215210",
+      "uuid": "-2413764929416968446",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-2413764929416968446"
+    },
+    {
+      "id": "P09",
+      "metricool_post_id": "470215234",
+      "uuid": "-1661565403817425826",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-1661565403817425826"
+    },
+    {
+      "id": "P10",
+      "metricool_post_id": "470215257",
+      "uuid": "4613844501543603138",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4613844501543603138"
+    },
+    {
+      "id": "P12",
+      "metricool_post_id": "470215278",
+      "uuid": "-5928959068589569415",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-5928959068589569415"
+    },
+    {
+      "id": "P16",
+      "metricool_post_id": "470215298",
+      "uuid": "4492339786776792479",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4492339786776792479"
+    },
+    {
+      "id": "P17",
+      "metricool_post_id": "470215315",
+      "uuid": "4392973240768545262",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=4392973240768545262"
+    },
+    {
+      "id": "P19",
+      "metricool_post_id": "470216143",
+      "uuid": "-7392956788441398730",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-7392956788441398730"
+    },
+    {
+      "id": "P20",
+      "metricool_post_id": "470216174",
+      "uuid": "-7481471455492223245",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-7481471455492223245"
+    },
+    {
+      "id": "P21",
+      "metricool_post_id": "470216198",
+      "uuid": "1061609283667906080",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=1061609283667906080"
+    },
+    {
+      "id": "P23",
+      "metricool_post_id": "470216238",
+      "uuid": "5167179229089645086",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=5167179229089645086"
+    },
+    {
+      "id": "P29",
+      "metricool_post_id": "470216268",
+      "uuid": "-6325744947756709065",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=-6325744947756709065"
+    },
+    {
+      "id": "P31",
+      "metricool_post_id": "470216294",
+      "uuid": "5999708236831146498",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7458423&openWithPostUuid=5999708236831146498"
+    }
+  ],
+  "not_created": [
+    "P02",
+    "P11",
+    "F01",
+    "P25",
+    "F02"
+  ],
+  "revision_2": [
+    {
+      "id": "P13",
+      "metricool_post_id": "470255764",
+      "uuid": "-3411468829427088614",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P14",
+      "metricool_post_id": "470255796",
+      "uuid": "-4415327303764916289",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P18",
+      "metricool_post_id": "470255830",
+      "uuid": "-7763357557745563652",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P22",
+      "metricool_post_id": "470255884",
+      "uuid": "-7486308113697847408",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P24",
+      "metricool_post_id": "470255915",
+      "uuid": "742764225399636068",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P26",
+      "metricool_post_id": "470255942",
+      "uuid": "-4248283995668068004",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P28",
+      "metricool_post_id": "470255977",
+      "uuid": "34246127042841233",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    },
+    {
+      "id": "P30",
+      "metricool_post_id": "470256011",
+      "uuid": "-7759696556718144469",
+      "state": "scheduled 2026-12-16 on owner instruction \"Schedule all 8\""
+    }
+  ],
+  "tiktok_youtube": [
+    {
+      "id": "P01",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118035",
+      "uuid": "4610187195031765162",
+      "title": "Mwenye gym, bado unapiga simu kuwakumbusha wanachama kulipa?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "X01",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477117921",
+      "uuid": "-170150374993540949",
+      "title": "Kufanya mazoezi kunahitaji apps ngapi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P04",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120549",
+      "uuid": "4427195591232408467",
+      "title": "Kabla hujalipia gym, angalia vitu hivi 5.",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P05",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120574",
+      "uuid": "-1123092674101293167",
+      "title": "Walijisajili Januari. Wanakuja gym?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P06",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118804",
+      "uuid": "4836578486120957321",
+      "title": "What if your next team challenge started outside the office?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P07",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120607",
+      "uuid": "3047557381563894282",
+      "title": "Mtaje yule rafiki aliyesema mtaanza gym Januari.",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P08",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118825",
+      "uuid": "7333674147800696633",
+      "title": "Coach, bado unatuma workout plan kwa picha?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P09",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120631",
+      "uuid": "-5972655077560726229",
+      "title": "Mteja akikupata Instagram, atajuaje anaweza kukuamini?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P10",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120656",
+      "uuid": "-6261211752126263719",
+      "title": "Unadhani kujiunga na FitFlex ni makaratasi mengi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P12",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118844",
+      "uuid": "-2142464790455432515",
+      "title": "Coach, simu yako inapumzika saa ngapi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P13",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120683",
+      "uuid": "7410584890800751610",
+      "title": "Gym yako inaonekana kwa watu wanaoitafuta?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P14",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120716",
+      "uuid": "-6344199906273901689",
+      "title": "Umesahau gloves tena? Begi la gym, vitu 5.",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P16",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118859",
+      "uuid": "4719276792857444538",
+      "title": "Group la mazoezi lina watu 50. Wanaokuja ni wangapi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P17",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120748",
+      "uuid": "-1604766283394626260",
+      "title": "Coach, mwezi huu umefundisha sessions ngapi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P18",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118881",
+      "uuid": "3269587400129987611",
+      "title": "Umeacha gym wiki mbili? Hivi ndivyo unavyorudi.",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P19",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120767",
+      "uuid": "-4831870836335883561",
+      "title": "Gym ilijaa Januari. Februari je?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P20",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120793",
+      "uuid": "-4972214056112734129",
+      "title": "You paid for 100 gym memberships. How many were used?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P21",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120818",
+      "uuid": "8653866995696946471",
+      "title": "Mazoezi wakati wa Ramadhani: lini na vipi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P22",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118901",
+      "uuid": "7214113891788475033",
+      "title": "“Coach, bei gani? Unapatikana saa ngapi?”",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P23",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120850",
+      "uuid": "-7153100048712382456",
+      "title": "“Bei gani?” “Last price?” “Nitakurudia.”",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P24",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120875",
+      "uuid": "-2966855453144890639",
+      "title": "Valentine's hii: gym date au movie date?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P26",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118918",
+      "uuid": "-2412378613748970903",
+      "title": "Coach, wateja wako wanasemaje kuhusu wewe?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P28",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118931",
+      "uuid": "-5702409054193498236",
+      "title": "Kutembea, kukimbia au gym. Wewe unapenda lipi?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P29",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120902",
+      "uuid": "-222023326426578010",
+      "title": "Gym yako imepewa review. Umeisoma?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P30",
+      "networks": [
+        "tiktok"
+      ],
+      "metricool_post_id": "477120931",
+      "uuid": "-4617678233948042129",
+      "title": "Ulilipia gym ambayo hukuitumia?",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    },
+    {
+      "id": "P31",
+      "networks": [
+        "tiktok",
+        "youtube"
+      ],
+      "metricool_post_id": "477118947",
+      "uuid": "103312742706465806",
+      "title": "“Coach, samahani leo sitaweza.”",
+      "state": "scheduled 2026-12-20 on owner instruction"
+    }
+  ]
+}
