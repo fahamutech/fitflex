@@ -410,7 +410,7 @@ Counter-flow timing (redeem screen ready → success) per run: 6.3 s, 6.3 s, 6.7
 | functions#474 | 9c1e02e | Backend unit tests: success |
 | functions#475 | 208ee5a | Backend unit tests: success |
 | mobile#360 | 5c63f42 | Android APK build: success (mobile CI does not run `flutter test`) |
-| mobile#361 | 9c4a9aa | Android APK build: pending when this report was written (see PR) |
+| mobile#361 | 9c4a9aa | Android APK build: success |
 
 ## 17. Needs a real device (not verified)
 
