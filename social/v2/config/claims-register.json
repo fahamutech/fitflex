@@ -33,10 +33,10 @@
     {
       "id": "C02",
       "area": "Passes",
-      "claim": "Pass prices: Basic TZS 60,000/16 visits, Pro 150,000/18, Premium 250,000/20, Executive 400,000/24",
-      "status": "REQUIRES_CONFIRMATION",
-      "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04. Live /subscription-tiers on 2026-12-20: all four prices match, but visits are 16/18/24/28 (Premium 24 and Executive 28, not 20 and 24)",
-      "caveat": "Prices are live; do not state Premium or Executive visit counts until the owner says which are right. Keep prices out of Feb posts."
+      "claim": "Pass prices: Basic TZS 60,000/16 visits, Pro 150,000/18, Premium 250,000/24, Executive 400,000/28",
+      "status": "LIVE_AND_VERIFIED",
+      "evidence": "Canon glossary lists them as canonical; backend seeds them as status 'draft' to be activated with a date; owner confirmed valid for Jan 2027 on 2026-11-04. Live /subscription-tiers on 2026-12-20: all four prices match, but visits are 16/18/24/28 (Premium 24 and Executive 28, not 20 and 24). Owner decided 2026-12-21: use 24 and 28 (the live app values).",
+      "caveat": "Prices and visit counts are live and owner-confirmed (2026-12-21). Settlement seed still says 20/24; that affects gym payouts, not what members see."
     },
     {
       "id": "C03",
