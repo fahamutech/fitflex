@@ -36,6 +36,16 @@ Status values: `needed` (string defined, no Swahili) · `draft` (Swahili propose
 | Handover (M7-1D) | `rewards.handover.ready` | Ready for owner | D-R99 state chip | — | Chip ≤ 18 chars | | | needed |
 | Handover | `rewards.handover.returned` | Returned to manager | D-R99 state chip | — | Chip ≤ 22 chars | | | needed |
 | Handover | `rewards.handover.stale` | Changed since it was sent — send again | Material change invalidated readiness | — | ≤ 2 lines | | | needed |
+| Handover | `rewards.handover.withdrawn` | Draft discarded — nothing to review | D-R99 closed by discard/cancel | — | ≤ 2 lines | | | needed |
+| Handover | `rewards.handover.return.reason` | Why are you sending it back? | Owner return dialog (3–500 chars) | — | Field label | | | needed |
+| Notices (M7-1D) | `rewards.notice.handover_ready` | {name} sent a campaign for you to review | D-R100 owner action | `name` (staff display name) | List row, 2 lines | | | needed |
+| Notices | `rewards.notice.handover_returned` | The owner sent the campaign back: {reason} | D-R100 personal action | `reason` | List row, 3 lines | | | needed |
+| Notices | `rewards.notice.manager_pause` | {name} paused a campaign ({category}) | D-R94 owner action | `name`, `category` (pause category label) | List row, 2 lines | | | needed |
+| Notices | `rewards.notice.resolution.*` | Submitted / Changed / Returned / Withdrawn / Resumed / Acknowledged / Rewards added | D-R100 resolution labels (`submitted`, `invalidated`, `returned`, `withdrawn`, `resumed`, `acknowledged`, `rearmed`) | — | Chip ≤ 18 chars | | | needed |
+| Notices | `rewards.notice.acknowledge` | Mark as dealt with | D-R100 resolve button | — | Button ≤ 20 chars | | | needed |
+| Notices | `rewards.notice.empty` | Nothing needs your attention | Empty state | — | One line | | | needed |
+| Errors (M7-1D) | `rewards.error.validation_blocked` | Fix the highlighted fields before sending to the owner. | 409 on handover | `fields` | Toast | | | needed |
+| Errors | `rewards.error.handover_stale` | Someone sent a newer version. Refresh. | 409 | — | Toast | | | needed |
 | Stamps (all) | existing `rewards.*` glossary | stamps / redemption | Already in the Rewards glossary | — | — | mihuri / matumizi ya zawadi (draft) | | reuse (glossary still draft) |
 
 Rows for the M7-1C overview, commitments preview, settings and member preview are added when those screens are designed in M7-2 / M7-5; the backend returns their figures and codes only.
