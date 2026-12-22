@@ -400,7 +400,7 @@ follow the code in `memberEligibility`, `stampDecision` and the M5B docs.
 | E2 | 2 qualifying visits made with a Pass that has since expired, inside the window | Can join: the visits still count, eligibility looks at visits, not at the Pass now. Once joined, new visits stamp only if made with an active Pass or a direct membership the campaign takes. The card says "Your FitFlex Pass has ended…" (`pass_ended`). |
 | E3 | Direct subscriber at this gym | Can join (direct route). Visits with that membership stamp. |
 | E4 | Both a direct member and a Pass visitor | One enrolment, one card, one reservation. Each visit stamps once, whichever route it used (D-R40). |
-| E5 | Pass visitor whose 2 visits were 45 days ago (outside 30) | Cannot join: "visits required". Once a visit lands in the window they can. Not shown as eligible. |
+| E5 | Pass visitor whose 2 visits were 45 days ago (outside 30) | Cannot join: "visits required". **Corrected (D-R102):** the old visits no longer count, so one new visit is **not** enough — they need **two** qualifying visits inside the 30-day window (this example's N = 2 = `passVisitsRequired`; the code default is 1, in which case one new visit would be enough). Not shown as eligible until then. |
 | E6 | First-time enrolment, 3 visits since the campaign started | Joins with 2 welcome credits (capped at the campaign's 2, below the target of 8). The card shows 2/8 with "2 welcome stamps". |
 | E7 | Leaves and rejoins the same campaign | Keeps history; **no welcome credits again** (first enrolment only, D-R44). |
 | E8 | Pass visitor who becomes a direct member mid-card | Progress kept; later visits stamp through the direct route; nothing is re-credited. |
