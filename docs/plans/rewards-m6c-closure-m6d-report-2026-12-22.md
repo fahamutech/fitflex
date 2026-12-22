@@ -65,7 +65,7 @@ These are post-merge results. They are reported separately from the earlier PR-h
   - a single in-flight request
   - backoff
   - expiry while in the background
-- **Status:** analyze clean; CI (Android APK build) green. Not merged.
+- **Status:** analyze clean; CI green (the "Build Android APK" job runs Analyze Dart code and Run Flutter tests before the build). Not merged.
 
 ## 3. M5 regression on the integrated build
 
@@ -409,8 +409,8 @@ Counter-flow timing (redeem screen ready → success) per run: 6.3 s, 6.3 s, 6.7
 |---|---|---|
 | functions#474 | 9c1e02e | Backend unit tests: success |
 | functions#475 | 208ee5a | Backend unit tests: success |
-| mobile#360 | 5c63f42 | Android APK build: success (mobile CI does not run `flutter test`) |
-| mobile#361 | 9c4a9aa | Android APK build: success |
+| mobile#360 | 5c63f42 | "Build Android APK" job: Analyze Dart code, Run Flutter tests and debug APK all success. *(Corrected 22 Dec 2026: an earlier version said mobile CI does not run `flutter test`. That was wrong; the job runs both analyze and the full test suite.)* |
+| mobile#361 | 9c4a9aa | "Build Android APK" job: Analyze Dart code, Run Flutter tests and debug APK all success |
 
 ## 17. Needs a real device (not verified)
 
