@@ -85,9 +85,11 @@ Headline findings (VERIFIED in code):
 ## 18. PRs, commits and CI
 | Repo | PR | Head | State | Local evidence |
 |---|---|---|---|---|
-| fitflex-functions | #480 isolation proof | 562fb5f | open, not merged | full suite 5063/5063; new specs 14/14 on real DB; operator spec 11/11 |
-| fitflex-mobile | #357 (revised) | see PR | open, not merged | see PR (analyze, tests, APK builds) |
-| fitflex (parent) | #216 | see PR | open, not merged | docs only |
+| fitflex-functions | #480 isolation proof | 562fb5f | open, not merged; CI **Backend Unit Tests pass** (18m05s) | full suite 5063/5063 local; new specs 14/14 on real DB; operator spec 11/11 |
+| fitflex-mobile | #357 (revised) | 7147492 | open, not merged; CI **Build Android APK pass** (18m42s) | `flutter analyze` clean; `flutter test` 5144 pass, 1 skipped; local APKs: production unchanged, UAT identity correct, UAT release refused |
+| fitflex (parent) | #216 | this commit | open, not merged; no CI checks on this repo | docs only |
+
+`uat/rewards-apk` does not exist on the remote; the dedicated UAT workflow has **not** been run.
 
 ## Remaining founder decisions
 F-M7-7 (staff withdraw), F-M7-8 (staff discard draft), F-M7-9 (emergency pause reason), F-M7-10 (warning threshold),
