@@ -196,19 +196,15 @@ The 15 required regression tests map as follows. Each is also covered on mobile 
 | 14 | EAT date boundaries | Backend; portal (14) |
 | 15 | Search against an unauthorised gym | Backend 403; portal (15) |
 
-## 12. Remote CI
-
-The results below were read at the time of writing.
+## 12. Remote CI (final heads, 22 Dec)
 
 | PR | Head | Result |
 |---|---|---|
-| portal#365 | b49bdbd | Type-check/build ✓, e2e 2/3 ✓, 3/3 ✓, commercial + loyalty (real backend, same-named functions branch) ✓; 1/3 and build-flags still running |
-| functions#476 | bad402c | Running |
-| functions#477 | d1f8ba6 | Running |
-| mobile#362 | 5c9a99f | Running |
-| mobile#357 | 727d239 | Running |
-
-The final CI results are given in the chat summary that accompanies this report.
+| portal#365 | b49bdbd | **All green**: type-check/build, e2e 1/3–3/3, build flags, and the real-backend job against `fitflex-functions@feat/loyalty-m6e-partner-portal-redemption-1222 (bad402c)`. Partner redemption: flag on 19 passed / 1 skipped, flag off 1 passed / 19 skipped. Also commercial 47, gym directory 65, reward cases 5 passed. |
+| functions#476 | bad402c | Backend unit tests ✓ |
+| functions#477 | d1f8ba6 | Backend unit tests ✓ |
+| mobile#362 | 5c9a99f | Build Android APK ✓ |
+| mobile#357 | 727d239 | First run **failed**: a Gradle network error downloading `dev.flutter.flutter-plugin-loader` on the GitHub runner, so not a code fault. The rerun of the failed job (run 50989379508) ✓ |
 
 ## 13. Failures and skips (honest record)
 
