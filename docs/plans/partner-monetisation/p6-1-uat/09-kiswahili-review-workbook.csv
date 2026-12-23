@@ -1,0 +1,868 @@
+key,platform,English,Proposed Kiswahili,Screen / context,Constraints,Reviewer comments,Approval status
+pcc.nav,mobile,Plans & billing,[PROPOSAL NEEDED — native reviewer],Navigation,aim for at most 21 characters (layout),,Not reviewed
+pcc.title,mobile,Plans & billing,[PROPOSAL NEEDED — native reviewer],Page header,aim for at most 21 characters (layout),,Not reviewed
+pcc.subtitle,mobile,"Your plan, what it includes, add-ons, invoices, payments and usage. TEST data only: nothing here charges anyone.",[PROPOSAL NEEDED — native reviewer],Page header,keep the word TEST in capitals; aim for at most 156 characters (layout),,Not reviewed
+pcc.subtitle.staff,mobile,"What your workplace's FitFlex plan includes. Only the account owner sees prices, invoices and payments.",[PROPOSAL NEEDED — native reviewer],Page header,aim for at most 144 characters (layout),,Not reviewed
+pcc.off.title,mobile,Plans & billing is not available yet,[PROPOSAL NEEDED — native reviewer],Partner centre (off),aim for at most 50 characters (layout),,Not reviewed
+pcc.off.body,mobile,This area is switched off for now. Nothing about your access has changed.,[PROPOSAL NEEDED — native reviewer],Partner centre (off),aim for at most 102 characters (layout),,Not reviewed
+pcc.testBanner,mobile,"TEST data. Nothing here is a real charge, invoice or fiscal receipt, and FitFlex does not limit any feature based on it.",[PROPOSAL NEEDED — native reviewer],Partner centre (testBanner),keep the word TEST in capitals; aim for at most 168 characters (layout),,Not reviewed
+pcc.err.load,mobile,We could not load this. Check your connection and try again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 84 characters (layout),,Not reviewed
+pcc.retry,mobile,Try again,[PROPOSAL NEEDED — native reviewer],Partner centre (retry),aim for at most 12 characters (layout),,Not reviewed
+pcc.refresh,mobile,Refresh,[PROPOSAL NEEDED — native reviewer],Partner centre (refresh),aim for at most 12 characters (layout),,Not reviewed
+pcc.close,mobile,Close,[PROPOSAL NEEDED — native reviewer],Partner centre (close),aim for at most 12 characters (layout),,Not reviewed
+pcc.cancel,mobile,Cancel,[PROPOSAL NEEDED — native reviewer],Partner centre (cancel),aim for at most 12 characters (layout),,Not reviewed
+pcc.back,mobile,Back,[PROPOSAL NEEDED — native reviewer],Partner centre (back),aim for at most 12 characters (layout),,Not reviewed
+pcc.confirm,mobile,Confirm,[PROPOSAL NEEDED — native reviewer],Partner centre (confirm),aim for at most 12 characters (layout),,Not reviewed
+pcc.none,mobile,Nothing here yet.,[PROPOSAL NEEDED — native reviewer],Partner centre (none),aim for at most 23 characters (layout),,Not reviewed
+pcc.err.generic,mobile,That did not work. Try again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 40 characters (layout),,Not reviewed
+pcc.err.code,mobile,Refused: {code},[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {code}; aim for at most 21 characters (layout),,Not reviewed
+pcc.err.forbidden,mobile,Only the account owner can do this.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 49 characters (layout),,Not reviewed
+pcc.err.self_service_disabled,mobile,This change is not open to partners yet. Contact FitFlex to make it.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 95 characters (layout),,Not reviewed
+pcc.err.payment_already_pending,mobile,You already have a plan request waiting for payment.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 72 characters (layout),,Not reviewed
+pcc.err.trial_already_used,mobile,Your account has already used its free trial.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 62 characters (layout),,Not reviewed
+pcc.err.not_a_downgrade,mobile,That plan is not lower than your current one.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 62 characters (layout),,Not reviewed
+pcc.err.already_scheduled,mobile,This is already booked.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 32 characters (layout),,Not reviewed
+pcc.err.nothing_to_resume,mobile,There is nothing to resume.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 37 characters (layout),,Not reviewed
+pcc.err.invoice_already_issued,mobile,"FitFlex has already issued the invoice, so the request cannot be withdrawn here. Send an enquiry instead.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,must still say credit is not cash; aim for at most 147 characters (layout),,Not reviewed
+pcc.err.reason_required,mobile,Please give a short reason (at least 5 characters).,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 71 characters (layout),,Not reviewed
+pcc.err.too_many_open_enquiries,mobile,You have {max} open questions. Wait for an answer before opening another. Payment and invoice problems can still be reported.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {max}; aim for at most 175 characters (layout),,Not reviewed
+pcc.err.enquiry_closed,mobile,This enquiry is closed. Open a new one if you need more help.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 85 characters (layout),,Not reviewed
+pcc.err.attempt_in_progress,mobile,A payment for this invoice is already in progress. Wait for it to finish.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 102 characters (layout),,Not reviewed
+pcc.err.previous_payment_unresolved,mobile,We do not know yet whether your last payment went through. Do not pay again: FitFlex will confirm it.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 141 characters (layout),,Not reviewed
+pcc.err.provider_payment_under_review,mobile,A payment for this invoice is being checked by FitFlex. Do not pay again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 102 characters (layout),,Not reviewed
+pcc.err.manual_payment_pending,mobile,"Your \""I have paid\"" notice is being checked. Do not pay again.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 88 characters (layout),,Not reviewed
+pcc.err.rate_limited,mobile,Too many payment tries. Try again in {seconds} seconds.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {seconds}; aim for at most 77 characters (layout),,Not reviewed
+pcc.err.nothing_to_pay,mobile,Nothing is owed on this invoice.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 44 characters (layout),,Not reviewed
+pcc.err.amount_above_provider_limit,mobile,"This amount is above the mobile-money limit. Use \""I have paid\"" instead.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 102 characters (layout),,Not reviewed
+pcc.err.invalid_phone,mobile,Check the mobile number.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 33 characters (layout),,Not reviewed
+pcc.tab.overview,mobile,Overview,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.plan,mobile,Plan,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.addons,mobile,Add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.billing,mobile,Billing,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.usage,mobile,Usage,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.help,mobile,Help & terms,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 16 characters (layout),,Not reviewed
+pcc.tabs,mobile,Plans & billing sections,[PROPOSAL NEEDED — native reviewer],Partner centre (tabs),aim for at most 33 characters (layout),,Not reviewed
+pcc.ov.plan,mobile,Current plan,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.ov.default,mobile,FitFlex Free (operational plan),[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 43 characters (layout),,Not reviewed
+pcc.ov.defaultNote,mobile,Every feature that exists today stays open on the Free plan.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 84 characters (layout),,Not reviewed
+pcc.ov.payable,mobile,To pay now,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 14 characters (layout),,Not reviewed
+pcc.ov.payableSub,mobile,{count} open invoices,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 29 characters (layout),,Not reviewed
+pcc.ov.overdue,mobile,{count} overdue,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 21 characters (layout),,Not reviewed
+pcc.ov.nextDue,mobile,Next due {date},[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {date}; aim for at most 21 characters (layout),,Not reviewed
+pcc.ov.credit,mobile,Account credit,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.ov.creditSub,mobile,Not cash: it pays future FitFlex invoices only and cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Overview tab,must still say credit is not cash; aim for at most 99 characters (layout),,Not reviewed
+pcc.ov.review,mobile,Being checked,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.ov.reviewSub,mobile,{count} payments being checked by FitFlex,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 57 characters (layout),,Not reviewed
+pcc.ov.unknown,mobile,{count} payments with no answer yet. Do not pay again: FitFlex will confirm what happened.,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 125 characters (layout),,Not reviewed
+pcc.ov.unapplied,mobile,"Paid, not yet applied",[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.ov.unappliedSub,mobile,FitFlex received the money and will apply it.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 62 characters (layout),,Not reviewed
+pcc.ov.renewal,mobile,Next renewal,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.ov.noRenewal,mobile,No renewal booked,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.ov.included,mobile,{count} included,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 22 characters (layout),,Not reviewed
+pcc.ov.limited,mobile,{count} with limits,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 26 characters (layout),,Not reviewed
+pcc.ov.unlimited,mobile,{count} unlimited,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 23 characters (layout),,Not reviewed
+pcc.ov.planned,mobile,{count} coming later,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 28 characters (layout),,Not reviewed
+pcc.ov.protected,mobile,Some of your benefits are protected by an agreement with FitFlex.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 91 characters (layout),,Not reviewed
+pcc.ov.notices,mobile,Latest updates,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.ov.seePlan,mobile,See what your plan includes,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 37 characters (layout),,Not reviewed
+pcc.ov.pending,mobile,Plan request: waiting for payment,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 46 characters (layout),,Not reviewed
+pcc.ov.awaitingIssue,mobile,FitFlex is preparing your invoice. You can still withdraw the request.,[PROPOSAL NEEDED — native reviewer],Overview tab,must still say credit is not cash; aim for at most 98 characters (layout),,Not reviewed
+pcc.ov.issued,mobile,Your invoice is ready to pay. The new plan starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.ov.staffOnly,mobile,"You see what the plan includes. Prices, invoices and payments are for the account owner.",[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 123 characters (layout),,Not reviewed
+pcc.sub.status.trialing,mobile,Free trial,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 14 characters (layout),,Not reviewed
+pcc.sub.status.payment_pending,mobile,Waiting for payment,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 26 characters (layout),,Not reviewed
+pcc.sub.status.active,mobile,Active,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.status.past_due,mobile,Payment overdue,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 21 characters (layout),,Not reviewed
+pcc.sub.status.grace,mobile,Grace period,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 16 characters (layout),,Not reviewed
+pcc.sub.status.cancelled,mobile,Cancelled,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.status.expired,mobile,Ended,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.period,mobile,{start} to {end},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {end} {start}; aim for at most 22 characters (layout),,Not reviewed
+pcc.sub.trialEnds,mobile,Trial ends {date},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 23 characters (layout),,Not reviewed
+pcc.sub.graceEnds,mobile,Grace ends {date},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 23 characters (layout),,Not reviewed
+pcc.sub.cancelBooked,mobile,Ends on {date}; you then return to the Free plan.,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 68 characters (layout),,Not reviewed
+pcc.sub.changeBooked,mobile,Changes to {plan} on {date}.,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date} {plan}; aim for at most 39 characters (layout),,Not reviewed
+pcc.period.monthly,mobile,Monthly,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 12 characters (layout),,Not reviewed
+pcc.period.quarterly,mobile,Every 3 months,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 19 characters (layout),,Not reviewed
+pcc.period.annual,mobile,Yearly,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 12 characters (layout),,Not reviewed
+pcc.period.semiannual,mobile,Every 6 months,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.title,mobile,What your plan includes,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 32 characters (layout),,Not reviewed
+pcc.ent.feature,mobile,Feature,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status,mobile,Status,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.from,mobile,From,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.included,mobile,Included,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.limited,mobile,Limit: {value},[PROPOSAL NEEDED — native reviewer],What your plan includes,keep placeholders exactly: {value}; aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.status.unlimited,mobile,Unlimited,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.not_included,mobile,Not included,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 16 characters (layout),,Not reviewed
+pcc.ent.status.planned,mobile,Coming later (not for sale),[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 37 characters (layout),,Not reviewed
+pcc.ent.origin.plan,mobile,Plan,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.add_on,mobile,Add-on,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.arrangement,mobile,Agreement with FitFlex,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 30 characters (layout),,Not reviewed
+pcc.ent.origin.adjusted,mobile,Set by FitFlex,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.origin.default,mobile,Standard,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.none,mobile,—,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.protectedUntil,mobile,Protected until {date},[PROPOSAL NEEDED — native reviewer],What your plan includes,keep placeholders exactly: {date}; aim for at most 30 characters (layout),,Not reviewed
+pcc.ent.protected,mobile,Protected,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.note,mobile,FitFlex does not block any feature based on this list while billing is in test.,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 110 characters (layout),,Not reviewed
+pcc.cat.title,mobile,Plans,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.current,mobile,Your plan,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.perPeriod,mobile,{price} {period},[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {period} {price}; aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.withTax,mobile,incl. TEST tax {tax}: {total},[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {tax} {total}; keep the word TEST in capitals; aim for at most 40 characters (layout),,Not reviewed
+pcc.cat.trial,mobile,{days}-day free trial available,[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {days}; aim for at most 43 characters (layout),,Not reviewed
+pcc.cat.notPriced,mobile,No price set yet,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.notOffered,mobile,Not offered,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 15 characters (layout),,Not reviewed
+pcc.cat.requestPending,mobile,You have a plan request in progress,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 49 characters (layout),,Not reviewed
+pcc.cat.action.subscribe,mobile,Choose this plan,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.action.schedule_downgrade,mobile,Move to this plan at renewal,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 39 characters (layout),,Not reviewed
+pcc.cat.action.cancel_to_default,mobile,Return to Free at renewal,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 35 characters (layout),,Not reviewed
+pcc.cat.action.trial,mobile,Start free trial,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.rules,mobile,No part-period charges or refunds. A higher plan starts once its payment is confirmed. A lower plan or a cancellation starts at the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 218 characters (layout),,Not reviewed
+pcc.cat.staffNote,mobile,Plans are chosen by the account owner.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 53 characters (layout),,Not reviewed
+pcc.cat.selfServiceOff,mobile,Changing plans here is not switched on yet. FitFlex can make the change for you: send an enquiry.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 135 characters (layout),,Not reviewed
+pcc.cat.features,mobile,Includes,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.period,mobile,Billing period,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 19 characters (layout),,Not reviewed
+pcc.pv.title,mobile,Check before you confirm,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 33 characters (layout),,Not reviewed
+pcc.pv.from,mobile,From,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.to,mobile,To,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.changes,mobile,What changes,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 16 characters (layout),,Not reviewed
+pcc.pv.noChanges,mobile,Nothing you use today changes.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 42 characters (layout),,Not reviewed
+pcc.pv.kept,mobile,kept by your {origin},[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {origin}; aim for at most 29 characters (layout),,Not reviewed
+pcc.pv.overlap,mobile,These add-ons would no longer be needed. You keep them until {date}; they do not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date}; aim for at most 121 characters (layout),,Not reviewed
+pcc.pv.price,mobile,Price,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.discount,mobile,Discount,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.tax,mobile,TEST tax,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep the word TEST in capitals; aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.total,mobile,Total,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.credit,mobile,Account credit FitFlex may apply,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 44 characters (layout),,Not reviewed
+pcc.pv.estimate,mobile,Estimated to pay,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 22 characters (layout),,Not reviewed
+pcc.pv.estimateNote,mobile,"An estimate. Nothing has been charged, invoiced or reserved.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 84 characters (layout),,Not reviewed
+pcc.pv.effective.now,mobile,Takes effect now.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 23 characters (layout),,Not reviewed
+pcc.pv.effective.period_end,mobile,"Takes effect on {date}, the end of your paid period.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date}; aim for at most 72 characters (layout),,Not reviewed
+pcc.pv.effective.after_verified_payment,mobile,Starts once FitFlex confirms your payment. FitFlex issues the invoice first.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 106 characters (layout),,Not reviewed
+pcc.pv.effective.not_possible,mobile,This cannot be booked right now.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 44 characters (layout),,Not reviewed
+pcc.pv.nextRenewal,mobile,From then on: {price} {period}.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {period} {price}; aim for at most 43 characters (layout),,Not reviewed
+pcc.pv.trial,mobile,"{days} days free, ending {date}. Nothing is charged.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date} {days}; aim for at most 72 characters (layout),,Not reviewed
+pcc.pv.trialUsed,mobile,Your account has already used its trial.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 56 characters (layout),,Not reviewed
+pcc.pv.cancel,mobile,"You keep everything you paid for until the end of the period, then return to the Free plan. Nothing is refunded.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 156 characters (layout),,Not reviewed
+pcc.pv.reason,mobile,Reason,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.reasonHint,mobile,A few words for FitFlex (at least 5 characters).,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 67 characters (layout),,Not reviewed
+pcc.pv.withdraw,mobile,Withdraw your plan request. Nothing has been charged.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),must still say credit is not cash; aim for at most 74 characters (layout),,Not reviewed
+pcc.pv.withdrawNotAllowed,mobile,FitFlex has already issued the invoice. Send an enquiry to change it.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 96 characters (layout),,Not reviewed
+pcc.pv.reviewNeeded,mobile,You already have a request in progress.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 54 characters (layout),,Not reviewed
+pcc.done.subscribe,mobile,Request sent. FitFlex will issue your invoice; the plan starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 130 characters (layout),,Not reviewed
+pcc.done.trial,mobile,Your free trial has started.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 39 characters (layout),,Not reviewed
+pcc.done.schedule_change,mobile,Booked for the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 54 characters (layout),,Not reviewed
+pcc.done.clear_scheduled_change,mobile,The booked change was removed.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 42 characters (layout),,Not reviewed
+pcc.done.cancel,mobile,Cancellation booked for the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 72 characters (layout),,Not reviewed
+pcc.done.resume,mobile,Your plan will continue.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 33 characters (layout),,Not reviewed
+pcc.done.withdraw,mobile,Your request was withdrawn.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),must still say credit is not cash; aim for at most 37 characters (layout),,Not reviewed
+pcc.act.cancel,mobile,Cancel plan,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 15 characters (layout),,Not reviewed
+pcc.act.resume,mobile,Keep my plan,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 16 characters (layout),,Not reviewed
+pcc.act.clear,mobile,Remove booked change,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 28 characters (layout),,Not reviewed
+pcc.act.withdraw,mobile,Withdraw request,[PROPOSAL NEEDED — native reviewer],Plan actions,must still say credit is not cash; aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.mine,mobile,Your add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.available,mobile,Available add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 23 characters (layout),,Not reviewed
+pcc.ao.qty,mobile,Quantity {qty},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {qty}; aim for at most 19 characters (layout),,Not reviewed
+pcc.ao.until,mobile,Until {date},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {date}; aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.active,mobile,Active,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.status.payment_pending,mobile,Waiting for payment,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 26 characters (layout),,Not reviewed
+pcc.ao.status.scheduled,mobile,Starts later,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.grace,mobile,Grace period,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.cancelled,mobile,Cancelled,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.status.expired,mobile,Ended,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.endsAtPeriodEnd,mobile,Ends at the end of the period,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 40 characters (layout),,Not reviewed
+pcc.ao.redundant,mobile,Your plan now includes this; it will not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 65 characters (layout),,Not reviewed
+pcc.ao.fulfil.pending,mobile,Service: to be delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 33 characters (layout),,Not reviewed
+pcc.ao.fulfil.in_progress,mobile,Service: being delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 33 characters (layout),,Not reviewed
+pcc.ao.fulfil.delivered,mobile,Service: delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 25 characters (layout),,Not reviewed
+pcc.ao.cancel,mobile,Stop at period end,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 25 characters (layout),,Not reviewed
+pcc.ao.resume,mobile,Keep it,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.notForSale,mobile,Not for sale yet,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.notEligible,mobile,Not available for your account,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 42 characters (layout),,Not reviewed
+pcc.ao.orderOff,mobile,Buying add-ons here is not switched on yet. Contact FitFlex through an enquiry.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 110 characters (layout),,Not reviewed
+pcc.ao.price,mobile,{price} {period},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {period} {price}; aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.oneTime,mobile,one-time,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.invoices,mobile,Invoices,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.payments,mobile,Payments,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.number,mobile,Invoice,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.issued,mobile,Issued,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.due,mobile,Due,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.total,mobile,Total,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.balance,mobile,Balance,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.status,mobile,Status,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.open,mobile,Open,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.pdf,mobile,Download PDF (TEST),[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.inv.issued,mobile,To pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.partially_paid,mobile,Partly paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 15 characters (layout),,Not reviewed
+pcc.bill.inv.paid,mobile,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.void,mobile,Cancelled,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.credited,mobile,Credited,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.uncollectible,mobile,Closed,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.overdue,mobile,Overdue,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.lines,mobile,Lines,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.subtotal,mobile,Subtotal,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.tax,mobile,TEST tax,[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.paid,mobile,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.credited,mobile,Credited,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.notFiscal,mobile,TEST document. Not a fiscal receipt.,[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 50 characters (layout),,Not reviewed
+pcc.bill.pay,mobile,Pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.payTitle,mobile,Pay invoice {number},[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {number}; aim for at most 28 characters (layout),,Not reviewed
+pcc.bill.payAmount,mobile,Amount to pay: {amount} (the whole balance),[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {amount}; aim for at most 60 characters (layout),,Not reviewed
+pcc.bill.method.push,mobile,Mobile money (prompt on your phone),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 49 characters (layout),,Not reviewed
+pcc.bill.method.manual,mobile,I have already paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.phone,mobile,Mobile number,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.phoneHint,mobile,The number that will get the payment prompt. We keep only the last three digits.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.bill.operator,mobile,Network,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.send,mobile,Send payment prompt,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.pushOff,mobile,"Mobile-money prompts are not available right now. Use \""I have already paid\"".",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 109 characters (layout),,Not reviewed
+pcc.bill.sandbox,mobile,AzamPay SANDBOX: no real money moves.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 51 characters (layout),,Not reviewed
+pcc.bill.manual.amount,mobile,Amount you paid (TSh),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.bill.manual.method,mobile,How you paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.reference,mobile,Payment reference,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.bill.manual.paidOn,mobile,Date paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.manual.send,mobile,Send to FitFlex,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 21 characters (layout),,Not reviewed
+pcc.bill.manual.note,mobile,"FitFlex checks it, then a second person approves it. Nothing changes until then.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.bill.manual.sent,mobile,Sent. FitFlex will check your payment.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 53 characters (layout),,Not reviewed
+pcc.bill.manual.m.mobile_money,mobile,Mobile money,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.m.bank_transfer,mobile,Bank transfer,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.manual.m.cash_deposit,mobile,Cash deposit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.m.cheque,mobile,Cheque,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.manual.m.other,mobile,Other,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.held,mobile,"Until AzamPay confirms the amount in writing, every payment is checked by two FitFlex people before it counts. Your invoice shows as paid only after that.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 215 characters (layout),,Not reviewed
+pcc.bill.dontPayAgain,mobile,Do not pay again while this is open.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 50 characters (layout),,Not reviewed
+pcc.bill.receipt,mobile,Confirmation,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.receipt.applied,mobile,Applied to invoice,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 25 characters (layout),,Not reviewed
+pcc.bill.receipt.credit,mobile,Extra kept as account credit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 39 characters (layout),,Not reviewed
+pcc.bill.date,mobile,Date,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.amount,mobile,Amount,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.method,mobile,Method,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.refresh,mobile,Check status,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.nextCheck,mobile,Checking again in {seconds}s,[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {seconds}; aim for at most 39 characters (layout),,Not reviewed
+pcc.bill.stopped,mobile,"Automatic checks stopped to save data. Tap \""Check status\"" to look again.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 103 characters (layout),,Not reviewed
+pcc.bill.creditTitle,mobile,Account credit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.bill.creditBody,mobile,{amount}. Not cash: FitFlex applies it to future FitFlex invoices. It cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {amount}; must still say credit is not cash; aim for at most 125 characters (layout),,Not reviewed
+pcc.pay.initiating,mobile,Starting payment,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 22 characters (layout),,Not reviewed
+pcc.pay.initiating.d,mobile,Sending the payment prompt.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 37 characters (layout),,Not reviewed
+pcc.pay.waiting_authorisation,mobile,Waiting for you to approve,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 36 characters (layout),,Not reviewed
+pcc.pay.waiting_authorisation.d,mobile,Approve the prompt on your phone with your PIN.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 65 characters (layout),,Not reviewed
+pcc.pay.pending_confirmation,mobile,Waiting for confirmation,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 33 characters (layout),,Not reviewed
+pcc.pay.pending_confirmation.d,mobile,Waiting for AzamPay to confirm. This can take a few minutes.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 84 characters (layout),,Not reviewed
+pcc.pay.verification_pending,mobile,"Payment reported, checking",[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 36 characters (layout),,Not reviewed
+pcc.pay.verification_pending.d,mobile,AzamPay reported a payment. FitFlex is checking it.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 71 characters (layout),,Not reviewed
+pcc.pay.under_review,mobile,Being checked by FitFlex,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 33 characters (layout),,Not reviewed
+pcc.pay.under_review.d,mobile,Two FitFlex people check this payment before it counts. Do not pay again.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 102 characters (layout),,Not reviewed
+pcc.pay.outcome_unknown,mobile,No answer yet,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 18 characters (layout),,Not reviewed
+pcc.pay.outcome_unknown.d,mobile,We do not know yet whether money moved. Do not pay again: FitFlex will confirm what happened.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 130 characters (layout),,Not reviewed
+pcc.pay.failed,mobile,Did not go through,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 25 characters (layout),,Not reviewed
+pcc.pay.failed.d,mobile,No money was taken. You can try again.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 53 characters (layout),,Not reviewed
+pcc.pay.confirmed,mobile,Payment confirmed,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 23 characters (layout),,Not reviewed
+pcc.pay.confirmed.d,mobile,FitFlex confirmed your payment and is applying it.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 70 characters (layout),,Not reviewed
+pcc.pay.partially_settled,mobile,Partly paid,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 15 characters (layout),,Not reviewed
+pcc.pay.partially_settled.d,mobile,Part of the invoice is paid; the rest is still due.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 71 characters (layout),,Not reviewed
+pcc.pay.paid_not_applied,mobile,"Paid, not yet applied",[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 29 characters (layout),,Not reviewed
+pcc.pay.paid_not_applied.d,mobile,FitFlex has your money and will apply it to your account.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 79 characters (layout),,Not reviewed
+pcc.pay.fulfilled,mobile,Paid and applied,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 22 characters (layout),,Not reviewed
+pcc.pay.fulfilled.d,mobile,Applied to your invoice. Your plan or add-on is active once the invoice is paid.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 112 characters (layout),,Not reviewed
+pcc.pay.reversed,mobile,Reversed,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 12 characters (layout),,Not reviewed
+pcc.pay.reversed.d,mobile,This payment was reversed. FitFlex will contact you if anything is owed.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 100 characters (layout),,Not reviewed
+pcc.pay.credited,mobile,Extra kept as credit,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 28 characters (layout),,Not reviewed
+pcc.pay.credited.d,mobile,You paid more than the balance. The extra is account credit (not cash).,[PROPOSAL NEEDED — native reviewer],Payments,must still say credit is not cash; aim for at most 99 characters (layout),,Not reviewed
+pcc.use.title,mobile,Usage this period,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 23 characters (layout),,Not reviewed
+pcc.use.meter,mobile,What,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.included,mobile,Included,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.used,mobile,Used,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.left,mobile,Left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.unlimited,mobile,Unlimited,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.unlimitedFree,mobile,Unlimited on the Free plan,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 36 characters (layout),,Not reviewed
+pcc.use.operational,mobile,Operational (never charged),[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 37 characters (layout),,Not reviewed
+pcc.use.billable,mobile,Chargeable,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 14 characters (layout),,Not reviewed
+pcc.use.packs,mobile,Prepaid packs,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.packLeft,mobile,{left} left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {left}; aim for at most 15 characters (layout),,Not reviewed
+pcc.use.expires,mobile,Expires {date},[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {date}; aim for at most 19 characters (layout),,Not reviewed
+pcc.use.budget,mobile,Authorised extra budget,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 32 characters (layout),,Not reviewed
+pcc.use.budgetLeft,mobile,{left} of {cap} left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {cap} {left}; aim for at most 28 characters (layout),,Not reviewed
+pcc.use.rate,mobile,Extra usage: {price} each,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {price}; aim for at most 35 characters (layout),,Not reviewed
+pcc.use.periods,mobile,Periods,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.disputes,mobile,Disputed usage,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 19 characters (layout),,Not reviewed
+pcc.use.alerts,mobile,Alerts,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.essential,mobile,Security and essential account messages are never counted as chargeable usage.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 109 characters (layout),,Not reviewed
+pcc.use.none,mobile,No metered features on your plan.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 46 characters (layout),,Not reviewed
+pcc.use.dispute,mobile,Dispute,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.disputeSent,mobile,Dispute sent. FitFlex will review it.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 51 characters (layout),,Not reviewed
+pcc.use.period.open,mobile,Open,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.period.review,mobile,Being checked,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.period.closed,mobile,Closed,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.open,mobile,Open,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.under_review,mobile,Being checked,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.dispute.accepted,mobile,Accepted,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.rejected,mobile,Not accepted,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 16 characters (layout),,Not reviewed
+pcc.help.enquiries,mobile,Your enquiries,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.help.new,mobile,Ask FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 15 characters (layout),,Not reviewed
+pcc.help.category,mobile,Topic,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.message,mobile,Message,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.messageHint,mobile,Tell us what happened (10 to 2000 characters). Do not include PINs or passwords.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.help.about,mobile,About,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.send,mobile,Send,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.sent,mobile,Sent. Your reference is {ref}.,[PROPOSAL NEEDED — native reviewer],Help tab,keep placeholders exactly: {ref}; aim for at most 42 characters (layout),,Not reviewed
+pcc.help.reply,mobile,Reply,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.you,mobile,You,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.fitflex,mobile,FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.noEnquiries,mobile,No enquiries yet.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.help.noEffect,mobile,An enquiry does not change any invoice or payment. FitFlex will answer here.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 106 characters (layout),,Not reviewed
+pcc.help.cat.unrecognised_payment,mobile,A payment I do not recognise,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 39 characters (layout),,Not reviewed
+pcc.help.cat.payment_not_confirmed,mobile,My payment is not confirmed,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 37 characters (layout),,Not reviewed
+pcc.help.cat.invoice_discrepancy,mobile,Something on an invoice looks wrong,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 49 characters (layout),,Not reviewed
+pcc.help.cat.usage_dispute,mobile,Usage I disagree with,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.help.cat.missing_benefit,mobile,Something I paid for is missing,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 43 characters (layout),,Not reviewed
+pcc.help.cat.account_credit,mobile,My account credit,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.help.cat.subscription_change,mobile,Changing my plan,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 22 characters (layout),,Not reviewed
+pcc.help.cat.cancellation,mobile,Cancelling,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 14 characters (layout),,Not reviewed
+pcc.help.status.open,mobile,Waiting for FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.help.status.answered,mobile,Answered,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.status.closed,mobile,Closed,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.invoice,mobile,Invoice,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.payment_attempt,mobile,Payment,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.payment_notice,mobile,Payment notice,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.help.related.addon,mobile,Add-on,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.subscription,mobile,Plan,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.usage_event,mobile,Usage,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.notice.title,mobile,Updates,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 12 characters (layout),,Not reviewed
+pcc.notice.deliveryOff,mobile,"Shown here only. Nothing is sent by SMS, e-mail or push yet.",[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 84 characters (layout),,Not reviewed
+pcc.notice.invoice_issued,mobile,A new invoice is ready.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 32 characters (layout),,Not reviewed
+pcc.notice.payment_due,mobile,An invoice is due soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 32 characters (layout),,Not reviewed
+pcc.notice.payment_notice_received,mobile,"We received your \""I have paid\"" notice.",[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 56 characters (layout),,Not reviewed
+pcc.notice.payment_verified,mobile,Your payment was confirmed.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 37 characters (layout),,Not reviewed
+pcc.notice.payment_rejected,mobile,We could not confirm a payment notice.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 53 characters (layout),,Not reviewed
+pcc.notice.renewal_approaching,mobile,Your plan renews soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 30 characters (layout),,Not reviewed
+pcc.notice.trial_ending,mobile,Your free trial ends soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 36 characters (layout),,Not reviewed
+pcc.notice.grace_ending,mobile,Your grace period ends soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 39 characters (layout),,Not reviewed
+pcc.notice.subscription_changed,mobile,Your plan changed.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 25 characters (layout),,Not reviewed
+pcc.notice.subscription_expired,mobile,Your plan ended; you are on the Free plan.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 58 characters (layout),,Not reviewed
+pcc.notice.provider_payment_received,mobile,We received your mobile-money payment.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 53 characters (layout),,Not reviewed
+pcc.notice.provider_payment_held,mobile,We are checking a payment.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 36 characters (layout),,Not reviewed
+pcc.notice.provider_payment_failed,mobile,A payment did not go through. Nothing was taken.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 67 characters (layout),,Not reviewed
+pcc.notice.provider_payment_credit,mobile,Extra money was kept as account credit.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 54 characters (layout),,Not reviewed
+pcc.notice.usage_budget_warning,mobile,You are close to your usage budget.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 49 characters (layout),,Not reviewed
+pcc.notice.usage_pack_warning,mobile,A usage pack is running low or expiring.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 56 characters (layout),,Not reviewed
+pcc.terms.title,mobile,How billing works,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.terms.draft,mobile,These explanations are drafts pending review by Tanzanian counsel. You are not asked to accept anything here.,[PROPOSAL NEEDED — native reviewer],Terms tab,legal wording: draft pending Tanzanian counsel; aim for at most 152 characters (layout),,Not reviewed
+pcc.terms.trial,mobile,"Free trial: {days} days, once per account.",[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 58 characters (layout),,Not reviewed
+pcc.terms.due,mobile,Invoices are due {days} days after they are issued.,[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 71 characters (layout),,Not reviewed
+pcc.terms.grace,mobile,If a payment is late you keep access for {days} more days.,[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 81 characters (layout),,Not reviewed
+pcc.terms.noProration,mobile,No part-period charges or refunds.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 47 characters (layout),,Not reviewed
+pcc.terms.downgrade,mobile,A lower plan or a cancellation starts at the end of the paid period.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 95 characters (layout),,Not reviewed
+pcc.terms.upgrade,mobile,A higher plan starts once its payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 71 characters (layout),,Not reviewed
+pcc.terms.credit,mobile,Account credit is not cash. FitFlex applies it to future FitFlex invoices; it cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Terms tab,must still say credit is not cash; aim for at most 137 characters (layout),,Not reviewed
+pcc.terms.verify,mobile,Payments are checked by FitFlex finance and approved by a second person.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 100 characters (layout),,Not reviewed
+pcc.terms.disputes,mobile,Disagree with usage? Dispute it from the Usage tab. Anything else: send an enquiry. Only FitFlex changes financial records.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 172 characters (layout),,Not reviewed
+pcc.terms.documents,mobile,"Invoices here are TEST documents, not fiscal receipts.",[PROPOSAL NEEDED — native reviewer],Terms tab,keep the word TEST in capitals; aim for at most 75 characters (layout),,Not reviewed
+pcc.pv.accountSetup,mobile,FitFlex needs to finish setting up your billing account before a paid plan can start. Nothing has been charged.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 155 characters (layout),,Not reviewed
+pcc.err.tax_configuration_missing,mobile,FitFlex needs to finish setting up your billing account before a paid plan can start. Open an enquiry if you need help.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 166 characters (layout),,Not reviewed
+pcc.ao.choose,mobile,Add to my account,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 23 characters (layout),,Not reviewed
+pcc.ao.previewTitle,mobile,Check before you order,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 30 characters (layout),,Not reviewed
+pcc.ao.qtyLabel,mobile,Quantity,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.order,mobile,Order,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.ordered,mobile,Ordered. FitFlex will issue the invoice; the add-on starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 124 characters (layout),,Not reviewed
+pcc.ao.orderNote,mobile,Nothing starts and nothing is charged until FitFlex issues the invoice and confirms your payment.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 135 characters (layout),,Not reviewed
+pcc.ao.redundantWarn,mobile,An add-on you already hold would no longer be needed. You keep it until its period ends; it does not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 149 characters (layout),,Not reviewed
+pcc.err.addon_already_included,mobile,Your plan already includes this.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 44 characters (layout),,Not reviewed
+pcc.err.addon_already_unlimited,mobile,You already have this without a limit.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 53 characters (layout),,Not reviewed
+pcc.err.addon_not_eligible,mobile,This add-on is not available for your account.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 64 characters (layout),,Not reviewed
+pcc.err.addon_dependency_missing,mobile,This add-on needs another add-on first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 54 characters (layout),,Not reviewed
+pcc.err.addon_incompatible,mobile,This add-on cannot be held together with one you already have.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 86 characters (layout),,Not reviewed
+pcc.err.addon_overlaps_pending,mobile,You already have an order for this waiting for payment.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 77 characters (layout),,Not reviewed
+pcc.err.addon_quantity_exceeded,mobile,That quantity is more than allowed.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 49 characters (layout),,Not reviewed
+pcc.err.addon_not_for_sale,mobile,This add-on is not on sale.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 37 characters (layout),,Not reviewed
+pcc.err.subscription_required,mobile,This add-on needs a paid plan first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 50 characters (layout),,Not reviewed
+pcc.err.price_not_set,mobile,This has no price yet.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 30 characters (layout),,Not reviewed
+pcc.ao.qtyAdd,mobile,Add one,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.qtyRemove,mobile,Remove one,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 14 characters (layout),,Not reviewed
+pcc.cat.billedElsewhere,mobile,"Your gym is billed to another owner, so plans are chosen on that owner's account. You can still see your own invoices and ask FitFlex.",[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 187 characters (layout),,Not reviewed
+pcc.err.billed_to_another_owner,mobile,"Your gym is billed to another owner, so plans are chosen on that owner's account.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 113 characters (layout),,Not reviewed
+pcc.err.self_service_rate_limited,mobile,Too many plan requests today. Try again in {seconds} seconds.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {seconds}; aim for at most 85 characters (layout),,Not reviewed
+pcc.err.awaiting_fitflex_reply,mobile,FitFlex has not answered yet. You can add more once FitFlex replies.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 95 characters (layout),,Not reviewed
+pcc.err.enquiry_message_limit,mobile,This conversation is full. Please start a new question.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 77 characters (layout),,Not reviewed
+pcc.err.billing_not_available,mobile,Billing questions open once FitFlex sets up billing for your account.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 96 characters (layout),,Not reviewed
+pcc.err.too_many_open_financial_enquiries,mobile,You have {max} open payment questions. FitFlex finance will answer those first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {max}; aim for at most 110 characters (layout),,Not reviewed
+pcc.err.duplicate_enquiry,mobile,You already asked this in {reference}. Add to that conversation instead.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {reference}; aim for at most 100 characters (layout),,Not reviewed
+pcc.err.billing_owner_not_designated,mobile,"FitFlex has not yet recorded who pays for this gym, so plans and add-ons cannot be bought here. Your gym keeps everything it has now. Ask FitFlex to set the billing owner.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 239 characters (layout),,Not reviewed
+pcc.err.setup_under_review,mobile,Your billing details are being reviewed. You can change them if FitFlex asks for a correction.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 131 characters (layout),,Not reviewed
+pcc.auth.notDesignated,mobile,"FitFlex has not yet recorded who pays for this gym. Until it does, plans and add-ons cannot be bought here. Your gym keeps all its current access, plans and benefits.",[PROPOSAL NEEDED — native reviewer],Billing authority notice,aim for at most 232 characters (layout),,Not reviewed
+pcc.cat.notDesignated,mobile,Plans cannot be chosen until FitFlex records this gym's billing owner. You can still see your own invoices and ask FitFlex.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 172 characters (layout),,Not reviewed
+pcc.setup.title,mobile,Billing details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 21 characters (layout),,Not reviewed
+pcc.setup.intro,mobile,FitFlex finance needs your business details before it can bill you. This never changes what your account can do today.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 165 characters (layout),,Not reviewed
+pcc.setup.state.not_started,mobile,Not sent,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.state.pending_review,mobile,Being reviewed,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 19 characters (layout),,Not reviewed
+pcc.setup.state.correction_required,mobile,Correction needed,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 23 characters (layout),,Not reviewed
+pcc.setup.state.approved,mobile,Approved,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.legalName,mobile,Legal name,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 14 characters (layout),,Not reviewed
+pcc.setup.tradingName,mobile,Trading name (optional),[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 32 characters (layout),,Not reviewed
+pcc.setup.tin,mobile,"TIN (9 digits, if registered)",[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 40 characters (layout),,Not reviewed
+pcc.setup.vrn,mobile,VRN (if VAT registered),[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 32 characters (layout),,Not reviewed
+pcc.setup.address,mobile,Address,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.region,mobile,Region,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.jurisdiction,mobile,Tax configuration,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 23 characters (layout),,Not reviewed
+pcc.setup.notSure,mobile,Not sure: let FitFlex decide,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 39 characters (layout),,Not reviewed
+pcc.setup.jurisdictionHelp,mobile,Only configurations FitFlex has approved are listed. FitFlex never decides this from your location.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 138 characters (layout),,Not reviewed
+pcc.setup.send,mobile,Send for review,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 21 characters (layout),,Not reviewed
+pcc.setup.resend,mobile,Send corrected details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 30 characters (layout),,Not reviewed
+pcc.setup.sent,mobile,Sent. FitFlex finance will review it.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 51 characters (layout),,Not reviewed
+pcc.setup.correction,mobile,FitFlex asked for a correction,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 42 characters (layout),,Not reviewed
+pcc.setup.reference,mobile,Reference,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.taxConfigured,mobile,A tax configuration applies to your account.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 61 characters (layout),,Not reviewed
+pcc.setup.taxNotConfigured,mobile,"No tax configuration applies yet. FitFlex finance sets it after review, with a second person approving.",[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 144 characters (layout),,Not reviewed
+pcc.setup.edit,mobile,Change details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 19 characters (layout),,Not reviewed
+pcc.bill.filter,mobile,Show invoices,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.filter.all,mobile,All,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.open,mobile,To pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.paid,mobile,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.void,mobile,Cancelled,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.entryHint,mobile,"Your plan, invoices, payments and usage (TEST)",[PROPOSAL NEEDED — native reviewer],Partner centre (entryHint),keep the word TEST in capitals; aim for at most 64 characters (layout),,Not reviewed
+pcc.entryHintStaff,mobile,What your workplace's plan includes,[PROPOSAL NEEDED — native reviewer],Partner centre (entryHintStaff),aim for at most 49 characters (layout),,Not reviewed
+pcc.mock.label,mobile,MOCKED for testing: not a real AzamPay answer,[PROPOSAL NEEDED — native reviewer],Partner centre (mock),aim for at most 62 characters (layout),,Not reviewed
+pcc.nav,portal,Plans & billing,[PROPOSAL NEEDED — native reviewer],Navigation,aim for at most 21 characters (layout),,Not reviewed
+pcc.title,portal,Plans & billing,[PROPOSAL NEEDED — native reviewer],Page header,aim for at most 21 characters (layout),,Not reviewed
+pcc.subtitle,portal,"Your plan, what it includes, add-ons, invoices, payments and usage. TEST data only: nothing here charges anyone.",[PROPOSAL NEEDED — native reviewer],Page header,keep the word TEST in capitals; aim for at most 156 characters (layout),,Not reviewed
+pcc.subtitle.staff,portal,"What your workplace\'s FitFlex plan includes. Only the account owner sees prices, invoices and payments.",[PROPOSAL NEEDED — native reviewer],Page header,aim for at most 145 characters (layout),,Not reviewed
+pcc.off.title,portal,Plans & billing is not available yet,[PROPOSAL NEEDED — native reviewer],Partner centre (off),aim for at most 50 characters (layout),,Not reviewed
+pcc.off.body,portal,This area is switched off for now. Nothing about your access has changed.,[PROPOSAL NEEDED — native reviewer],Partner centre (off),aim for at most 102 characters (layout),,Not reviewed
+pcc.testBanner,portal,"TEST data. Nothing here is a real charge, invoice or fiscal receipt, and FitFlex does not limit any feature based on it.",[PROPOSAL NEEDED — native reviewer],Partner centre (testBanner),keep the word TEST in capitals; aim for at most 168 characters (layout),,Not reviewed
+pcc.err.load,portal,We could not load this. Check your connection and try again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 84 characters (layout),,Not reviewed
+pcc.retry,portal,Try again,[PROPOSAL NEEDED — native reviewer],Partner centre (retry),aim for at most 12 characters (layout),,Not reviewed
+pcc.refresh,portal,Refresh,[PROPOSAL NEEDED — native reviewer],Partner centre (refresh),aim for at most 12 characters (layout),,Not reviewed
+pcc.close,portal,Close,[PROPOSAL NEEDED — native reviewer],Partner centre (close),aim for at most 12 characters (layout),,Not reviewed
+pcc.cancel,portal,Cancel,[PROPOSAL NEEDED — native reviewer],Partner centre (cancel),aim for at most 12 characters (layout),,Not reviewed
+pcc.back,portal,Back,[PROPOSAL NEEDED — native reviewer],Partner centre (back),aim for at most 12 characters (layout),,Not reviewed
+pcc.confirm,portal,Confirm,[PROPOSAL NEEDED — native reviewer],Partner centre (confirm),aim for at most 12 characters (layout),,Not reviewed
+pcc.none,portal,Nothing here yet.,[PROPOSAL NEEDED — native reviewer],Partner centre (none),aim for at most 23 characters (layout),,Not reviewed
+pcc.err.generic,portal,That did not work. Try again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 40 characters (layout),,Not reviewed
+pcc.err.code,portal,Refused: {code},[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {code}; aim for at most 21 characters (layout),,Not reviewed
+pcc.err.forbidden,portal,Only the account owner can do this.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 49 characters (layout),,Not reviewed
+pcc.err.self_service_disabled,portal,This change is not open to partners yet. Contact FitFlex to make it.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 95 characters (layout),,Not reviewed
+pcc.err.payment_already_pending,portal,You already have a plan request waiting for payment.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 72 characters (layout),,Not reviewed
+pcc.err.trial_already_used,portal,Your account has already used its free trial.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 62 characters (layout),,Not reviewed
+pcc.err.not_a_downgrade,portal,That plan is not lower than your current one.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 62 characters (layout),,Not reviewed
+pcc.err.already_scheduled,portal,This is already booked.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 32 characters (layout),,Not reviewed
+pcc.err.nothing_to_resume,portal,There is nothing to resume.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 37 characters (layout),,Not reviewed
+pcc.err.invoice_already_issued,portal,"FitFlex has already issued the invoice, so the request cannot be withdrawn here. Send an enquiry instead.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,must still say credit is not cash; aim for at most 147 characters (layout),,Not reviewed
+pcc.err.reason_required,portal,Please give a short reason (at least 5 characters).,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 71 characters (layout),,Not reviewed
+pcc.err.too_many_open_enquiries,portal,You have {max} open questions. Wait for an answer before opening another. Payment and invoice problems can still be reported.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {max}; aim for at most 175 characters (layout),,Not reviewed
+pcc.err.too_many_open_financial_enquiries,portal,You have {max} open payment questions. FitFlex finance will answer those first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {max}; aim for at most 110 characters (layout),,Not reviewed
+pcc.err.duplicate_enquiry,portal,You already asked this in {reference}. Add to that conversation instead.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {reference}; aim for at most 100 characters (layout),,Not reviewed
+pcc.err.billing_owner_not_designated,portal,"FitFlex has not yet recorded who pays for this gym, so plans and add-ons cannot be bought here. Your gym keeps everything it has now. Ask FitFlex to set the billing owner.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 239 characters (layout),,Not reviewed
+pcc.err.setup_under_review,portal,Your billing details are being reviewed. You can change them if FitFlex asks for a correction.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 131 characters (layout),,Not reviewed
+pcc.err.enquiry_closed,portal,This enquiry is closed. Open a new one if you need more help.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 85 characters (layout),,Not reviewed
+pcc.err.attempt_in_progress,portal,A payment for this invoice is already in progress. Wait for it to finish.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 102 characters (layout),,Not reviewed
+pcc.err.previous_payment_unresolved,portal,We do not know yet whether your last payment went through. Do not pay again: FitFlex will confirm it.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 141 characters (layout),,Not reviewed
+pcc.err.provider_payment_under_review,portal,A payment for this invoice is being checked by FitFlex. Do not pay again.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 102 characters (layout),,Not reviewed
+pcc.err.manual_payment_pending,portal,"Your ""I have paid"" notice is being checked. Do not pay again.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 85 characters (layout),,Not reviewed
+pcc.err.rate_limited,portal,Too many payment tries. Try again in {seconds} seconds.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {seconds}; aim for at most 77 characters (layout),,Not reviewed
+pcc.err.nothing_to_pay,portal,Nothing is owed on this invoice.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 44 characters (layout),,Not reviewed
+pcc.err.amount_above_provider_limit,portal,"This amount is above the mobile-money limit. Use ""I have paid"" instead.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 99 characters (layout),,Not reviewed
+pcc.err.tax_configuration_missing,portal,FitFlex needs to finish setting up your billing account before a paid plan can start. Open an enquiry if you need help.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 166 characters (layout),,Not reviewed
+pcc.err.invalid_phone,portal,Check the mobile number.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 33 characters (layout),,Not reviewed
+pcc.tab.overview,portal,Overview,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.plan,portal,Plan,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.addons,portal,Add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.billing,portal,Billing,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.usage,portal,Usage,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 12 characters (layout),,Not reviewed
+pcc.tab.help,portal,Help & terms,[PROPOSAL NEEDED — native reviewer],Partner centre (tab),aim for at most 16 characters (layout),,Not reviewed
+pcc.tabs,portal,Plans & billing sections,[PROPOSAL NEEDED — native reviewer],Partner centre (tabs),aim for at most 33 characters (layout),,Not reviewed
+pcc.ov.plan,portal,Current plan,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.ov.default,portal,FitFlex Free (operational plan),[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 43 characters (layout),,Not reviewed
+pcc.ov.defaultNote,portal,Every feature that exists today stays open on the Free plan.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 84 characters (layout),,Not reviewed
+pcc.ov.payable,portal,To pay now,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 14 characters (layout),,Not reviewed
+pcc.ov.payableSub,portal,{count} open invoices,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 29 characters (layout),,Not reviewed
+pcc.ov.overdue,portal,{count} overdue,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 21 characters (layout),,Not reviewed
+pcc.ov.nextDue,portal,Next due {date},[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {date}; aim for at most 21 characters (layout),,Not reviewed
+pcc.ov.credit,portal,Account credit,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.ov.creditSub,portal,Not cash: it pays future FitFlex invoices only and cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Overview tab,must still say credit is not cash; aim for at most 99 characters (layout),,Not reviewed
+pcc.ov.review,portal,Being checked,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.ov.reviewSub,portal,{count} payments being checked by FitFlex,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 57 characters (layout),,Not reviewed
+pcc.ov.unknown,portal,{count} payments with no answer yet. Do not pay again: FitFlex will confirm what happened.,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 125 characters (layout),,Not reviewed
+pcc.ov.unapplied,portal,"Paid, not yet applied",[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.ov.unappliedSub,portal,FitFlex received the money and will apply it.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 62 characters (layout),,Not reviewed
+pcc.ov.renewal,portal,Next renewal,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.ov.noRenewal,portal,No renewal booked,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.ov.included,portal,{count} included,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 22 characters (layout),,Not reviewed
+pcc.ov.limited,portal,{count} with limits,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 26 characters (layout),,Not reviewed
+pcc.ov.unlimited,portal,{count} unlimited,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 23 characters (layout),,Not reviewed
+pcc.ov.planned,portal,{count} coming later,[PROPOSAL NEEDED — native reviewer],Overview tab,keep placeholders exactly: {count}; aim for at most 28 characters (layout),,Not reviewed
+pcc.ov.protected,portal,Some of your benefits are protected by an agreement with FitFlex.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 91 characters (layout),,Not reviewed
+pcc.ov.notices,portal,Latest updates,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.ov.seePlan,portal,See what your plan includes,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 37 characters (layout),,Not reviewed
+pcc.ov.pending,portal,Plan request: waiting for payment,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 46 characters (layout),,Not reviewed
+pcc.ov.awaitingIssue,portal,FitFlex is preparing your invoice. You can still withdraw the request.,[PROPOSAL NEEDED — native reviewer],Overview tab,must still say credit is not cash; aim for at most 98 characters (layout),,Not reviewed
+pcc.ov.issued,portal,Your invoice is ready to pay. The new plan starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.ov.staffOnly,portal,"You see what the plan includes. Prices, invoices and payments are for the account owner.",[PROPOSAL NEEDED — native reviewer],Overview tab,aim for at most 123 characters (layout),,Not reviewed
+pcc.sub.status.trialing,portal,Free trial,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 14 characters (layout),,Not reviewed
+pcc.sub.status.payment_pending,portal,Waiting for payment,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 26 characters (layout),,Not reviewed
+pcc.sub.status.active,portal,Active,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.status.past_due,portal,Payment overdue,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 21 characters (layout),,Not reviewed
+pcc.sub.status.grace,portal,Grace period,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 16 characters (layout),,Not reviewed
+pcc.sub.status.cancelled,portal,Cancelled,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.status.expired,portal,Ended,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),aim for at most 12 characters (layout),,Not reviewed
+pcc.sub.period,portal,{start} to {end},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {end} {start}; aim for at most 22 characters (layout),,Not reviewed
+pcc.sub.trialEnds,portal,Trial ends {date},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 23 characters (layout),,Not reviewed
+pcc.sub.graceEnds,portal,Grace ends {date},[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 23 characters (layout),,Not reviewed
+pcc.sub.cancelBooked,portal,Ends on {date}; you then return to the Free plan.,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date}; aim for at most 68 characters (layout),,Not reviewed
+pcc.sub.changeBooked,portal,Changes to {plan} on {date}.,[PROPOSAL NEEDED — native reviewer],Partner centre (sub),keep placeholders exactly: {date} {plan}; aim for at most 39 characters (layout),,Not reviewed
+pcc.period.monthly,portal,Monthly,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 12 characters (layout),,Not reviewed
+pcc.period.quarterly,portal,Every 3 months,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 19 characters (layout),,Not reviewed
+pcc.period.annual,portal,Yearly,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 12 characters (layout),,Not reviewed
+pcc.period.semiannual,portal,Every 6 months,[PROPOSAL NEEDED — native reviewer],Partner centre (period),aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.title,portal,What your plan includes,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 32 characters (layout),,Not reviewed
+pcc.ent.feature,portal,Feature,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status,portal,Status,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.from,portal,From,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.included,portal,Included,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.limited,portal,Limit: {value},[PROPOSAL NEEDED — native reviewer],What your plan includes,keep placeholders exactly: {value}; aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.status.unlimited,portal,Unlimited,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.status.not_included,portal,Not included,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 16 characters (layout),,Not reviewed
+pcc.ent.status.planned,portal,Coming later (not for sale),[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 37 characters (layout),,Not reviewed
+pcc.ent.origin.plan,portal,Plan,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.add_on,portal,Add-on,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.arrangement,portal,Agreement with FitFlex,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 30 characters (layout),,Not reviewed
+pcc.ent.origin.adjusted,portal,Set by FitFlex,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 19 characters (layout),,Not reviewed
+pcc.ent.origin.default,portal,Standard,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.origin.none,portal,—,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.protectedUntil,portal,Protected until {date},[PROPOSAL NEEDED — native reviewer],What your plan includes,keep placeholders exactly: {date}; aim for at most 30 characters (layout),,Not reviewed
+pcc.ent.protected,portal,Protected,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 12 characters (layout),,Not reviewed
+pcc.ent.note,portal,FitFlex does not block any feature based on this list while billing is in test.,[PROPOSAL NEEDED — native reviewer],What your plan includes,aim for at most 110 characters (layout),,Not reviewed
+pcc.cat.title,portal,Plans,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.current,portal,Your plan,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.perPeriod,portal,{price} {period},[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {period} {price}; aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.withTax,portal,incl. TEST tax {tax}: {total},[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {tax} {total}; keep the word TEST in capitals; aim for at most 40 characters (layout),,Not reviewed
+pcc.cat.trial,portal,{days}-day free trial available,[PROPOSAL NEEDED — native reviewer],Plan catalogue,keep placeholders exactly: {days}; aim for at most 43 characters (layout),,Not reviewed
+pcc.cat.notPriced,portal,No price set yet,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.notOffered,portal,Not offered,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 15 characters (layout),,Not reviewed
+pcc.cat.requestPending,portal,You have a plan request in progress,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 49 characters (layout),,Not reviewed
+pcc.cat.action.subscribe,portal,Choose this plan,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.action.schedule_downgrade,portal,Move to this plan at renewal,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 39 characters (layout),,Not reviewed
+pcc.cat.action.cancel_to_default,portal,Return to Free at renewal,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 35 characters (layout),,Not reviewed
+pcc.cat.action.trial,portal,Start free trial,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 22 characters (layout),,Not reviewed
+pcc.cat.rules,portal,No part-period charges or refunds. A higher plan starts once its payment is confirmed. A lower plan or a cancellation starts at the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 218 characters (layout),,Not reviewed
+pcc.cat.staffNote,portal,Plans are chosen by the account owner.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 53 characters (layout),,Not reviewed
+pcc.cat.selfServiceOff,portal,Changing plans here is not switched on yet. FitFlex can make the change for you: send an enquiry.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 135 characters (layout),,Not reviewed
+pcc.cat.features,portal,Includes,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 12 characters (layout),,Not reviewed
+pcc.cat.period,portal,Billing period,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 19 characters (layout),,Not reviewed
+pcc.pv.title,portal,Check before you confirm,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 33 characters (layout),,Not reviewed
+pcc.pv.from,portal,From,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.to,portal,To,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.changes,portal,What changes,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 16 characters (layout),,Not reviewed
+pcc.pv.noChanges,portal,Nothing you use today changes.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 42 characters (layout),,Not reviewed
+pcc.pv.kept,portal,kept by your {origin},[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {origin}; aim for at most 29 characters (layout),,Not reviewed
+pcc.pv.overlap,portal,These add-ons would no longer be needed. You keep them until {date}; they do not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date}; aim for at most 121 characters (layout),,Not reviewed
+pcc.pv.price,portal,Price,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.discount,portal,Discount,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.tax,portal,TEST tax,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep the word TEST in capitals; aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.total,portal,Total,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.credit,portal,Account credit FitFlex may apply,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 44 characters (layout),,Not reviewed
+pcc.pv.estimate,portal,Estimated to pay,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 22 characters (layout),,Not reviewed
+pcc.pv.estimateNote,portal,"An estimate. Nothing has been charged, invoiced or reserved.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 84 characters (layout),,Not reviewed
+pcc.pv.effective.now,portal,Takes effect now.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 23 characters (layout),,Not reviewed
+pcc.pv.effective.period_end,portal,"Takes effect on {date}, the end of your paid period.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date}; aim for at most 72 characters (layout),,Not reviewed
+pcc.pv.effective.after_verified_payment,portal,Starts once FitFlex confirms your payment. FitFlex issues the invoice first.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 106 characters (layout),,Not reviewed
+pcc.pv.effective.not_possible,portal,This cannot be booked right now.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 44 characters (layout),,Not reviewed
+pcc.pv.nextRenewal,portal,From then on: {price} {period}.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {period} {price}; aim for at most 43 characters (layout),,Not reviewed
+pcc.pv.trial,portal,"{days} days free, ending {date}. Nothing is charged.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),keep placeholders exactly: {date} {days}; aim for at most 72 characters (layout),,Not reviewed
+pcc.pv.trialUsed,portal,Your account has already used its trial.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 56 characters (layout),,Not reviewed
+pcc.pv.cancel,portal,"You keep everything you paid for until the end of the period, then return to the Free plan. Nothing is refunded.",[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 156 characters (layout),,Not reviewed
+pcc.pv.reason,portal,Reason,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.reasonHint,portal,A few words for FitFlex (at least 5 characters).,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 67 characters (layout),,Not reviewed
+pcc.pv.accountSetup,portal,FitFlex needs to finish setting up your billing account before a paid plan can start. Nothing has been charged.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 155 characters (layout),,Not reviewed
+pcc.ao.choose,portal,Add to my account,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 23 characters (layout),,Not reviewed
+pcc.ao.previewTitle,portal,Check before you order,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 30 characters (layout),,Not reviewed
+pcc.ao.qtyLabel,portal,Quantity,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.order,portal,Order,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.ordered,portal,Ordered. FitFlex will issue the invoice; the add-on starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 124 characters (layout),,Not reviewed
+pcc.ao.orderNote,portal,Nothing starts and nothing is charged until FitFlex issues the invoice and confirms your payment.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 135 characters (layout),,Not reviewed
+pcc.ao.redundantWarn,portal,An add-on you already hold would no longer be needed. You keep it until its period ends; it does not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 149 characters (layout),,Not reviewed
+pcc.err.addon_already_included,portal,Your plan already includes this.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 44 characters (layout),,Not reviewed
+pcc.err.addon_already_unlimited,portal,You already have this without a limit.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 53 characters (layout),,Not reviewed
+pcc.err.addon_not_eligible,portal,This add-on is not available for your account.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 64 characters (layout),,Not reviewed
+pcc.err.addon_dependency_missing,portal,This add-on needs another add-on first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 54 characters (layout),,Not reviewed
+pcc.err.addon_incompatible,portal,This add-on cannot be held together with one you already have.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 86 characters (layout),,Not reviewed
+pcc.err.addon_overlaps_pending,portal,You already have an order for this waiting for payment.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 77 characters (layout),,Not reviewed
+pcc.err.addon_quantity_exceeded,portal,That quantity is more than allowed.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 49 characters (layout),,Not reviewed
+pcc.err.addon_not_for_sale,portal,This add-on is not on sale.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 37 characters (layout),,Not reviewed
+pcc.err.subscription_required,portal,This add-on needs a paid plan first.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 50 characters (layout),,Not reviewed
+pcc.err.price_not_set,portal,This has no price yet.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 30 characters (layout),,Not reviewed
+pcc.cat.billedElsewhere,portal,"Your gym is billed to another owner, so plans are chosen on that owner\'s account. You can still see your own invoices and ask FitFlex.",[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 189 characters (layout),,Not reviewed
+pcc.err.billed_to_another_owner,portal,"Your gym is billed to another owner, so plans are chosen on that owner\'s account.",[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 114 characters (layout),,Not reviewed
+pcc.err.self_service_rate_limited,portal,Too many plan requests today. Try again in {seconds} seconds.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,keep placeholders exactly: {seconds}; aim for at most 85 characters (layout),,Not reviewed
+pcc.err.awaiting_fitflex_reply,portal,FitFlex has not answered yet. You can add more once FitFlex replies.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 95 characters (layout),,Not reviewed
+pcc.err.enquiry_message_limit,portal,This conversation is full. Please start a new question.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 77 characters (layout),,Not reviewed
+pcc.err.billing_not_available,portal,Billing questions open once FitFlex sets up billing for your account.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 96 characters (layout),,Not reviewed
+pcc.bill.filter,portal,Show invoices,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.filter.all,portal,All,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.open,portal,To pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.paid,portal,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.filter.void,portal,Cancelled,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.pv.withdraw,portal,Withdraw your plan request. Nothing has been charged.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),must still say credit is not cash; aim for at most 74 characters (layout),,Not reviewed
+pcc.pv.withdrawNotAllowed,portal,FitFlex has already issued the invoice. Send an enquiry to change it.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 96 characters (layout),,Not reviewed
+pcc.pv.reviewNeeded,portal,You already have a request in progress.,[PROPOSAL NEEDED — native reviewer],Partner centre (pv),aim for at most 54 characters (layout),,Not reviewed
+pcc.done.subscribe,portal,Request sent. FitFlex will issue your invoice; the plan starts once the payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 130 characters (layout),,Not reviewed
+pcc.done.trial,portal,Your free trial has started.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 39 characters (layout),,Not reviewed
+pcc.done.schedule_change,portal,Booked for the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 54 characters (layout),,Not reviewed
+pcc.done.clear_scheduled_change,portal,The booked change was removed.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 42 characters (layout),,Not reviewed
+pcc.done.cancel,portal,Cancellation booked for the end of your paid period.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 72 characters (layout),,Not reviewed
+pcc.done.resume,portal,Your plan will continue.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),aim for at most 33 characters (layout),,Not reviewed
+pcc.done.withdraw,portal,Your request was withdrawn.,[PROPOSAL NEEDED — native reviewer],Partner centre (done),must still say credit is not cash; aim for at most 37 characters (layout),,Not reviewed
+pcc.act.cancel,portal,Cancel plan,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 15 characters (layout),,Not reviewed
+pcc.act.resume,portal,Keep my plan,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 16 characters (layout),,Not reviewed
+pcc.act.clear,portal,Remove booked change,[PROPOSAL NEEDED — native reviewer],Plan actions,aim for at most 28 characters (layout),,Not reviewed
+pcc.act.withdraw,portal,Withdraw request,[PROPOSAL NEEDED — native reviewer],Plan actions,must still say credit is not cash; aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.mine,portal,Your add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.available,portal,Available add-ons,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 23 characters (layout),,Not reviewed
+pcc.ao.qty,portal,Quantity {qty},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {qty}; aim for at most 19 characters (layout),,Not reviewed
+pcc.ao.until,portal,Until {date},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {date}; aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.active,portal,Active,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.status.payment_pending,portal,Waiting for payment,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 26 characters (layout),,Not reviewed
+pcc.ao.status.scheduled,portal,Starts later,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.grace,portal,Grace period,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 16 characters (layout),,Not reviewed
+pcc.ao.status.cancelled,portal,Cancelled,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.status.expired,portal,Ended,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.endsAtPeriodEnd,portal,Ends at the end of the period,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 40 characters (layout),,Not reviewed
+pcc.ao.redundant,portal,Your plan now includes this; it will not renew.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 65 characters (layout),,Not reviewed
+pcc.ao.fulfil.pending,portal,Service: to be delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 33 characters (layout),,Not reviewed
+pcc.ao.fulfil.in_progress,portal,Service: being delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 33 characters (layout),,Not reviewed
+pcc.ao.fulfil.delivered,portal,Service: delivered,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 25 characters (layout),,Not reviewed
+pcc.ao.cancel,portal,Stop at period end,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 25 characters (layout),,Not reviewed
+pcc.ao.resume,portal,Keep it,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.ao.notForSale,portal,Not for sale yet,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.notEligible,portal,Not available for your account,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 42 characters (layout),,Not reviewed
+pcc.ao.orderOff,portal,Buying add-ons here is not switched on yet. Contact FitFlex through an enquiry.,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 110 characters (layout),,Not reviewed
+pcc.ao.price,portal,{price} {period},[PROPOSAL NEEDED — native reviewer],Partner centre (ao),keep placeholders exactly: {period} {price}; aim for at most 22 characters (layout),,Not reviewed
+pcc.ao.oneTime,portal,one-time,[PROPOSAL NEEDED — native reviewer],Partner centre (ao),aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.invoices,portal,Invoices,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.payments,portal,Payments,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.number,portal,Invoice,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.issued,portal,Issued,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.due,portal,Due,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.total,portal,Total,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.balance,portal,Balance,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.status,portal,Status,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.open,portal,Open,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.pdf,portal,Download PDF (TEST),[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.inv.issued,portal,To pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.partially_paid,portal,Partly paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 15 characters (layout),,Not reviewed
+pcc.bill.inv.paid,portal,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.void,portal,Cancelled,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.credited,portal,Credited,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.inv.uncollectible,portal,Closed,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.overdue,portal,Overdue,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.lines,portal,Lines,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.subtotal,portal,Subtotal,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.tax,portal,TEST tax,[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.paid,portal,Paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.credited,portal,Credited,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.notFiscal,portal,TEST document. Not a fiscal receipt.,[PROPOSAL NEEDED — native reviewer],Billing tab,keep the word TEST in capitals; aim for at most 50 characters (layout),,Not reviewed
+pcc.bill.pay,portal,Pay,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.payTitle,portal,Pay invoice {number},[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {number}; aim for at most 28 characters (layout),,Not reviewed
+pcc.bill.payAmount,portal,Amount to pay: {amount} (the whole balance),[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {amount}; aim for at most 60 characters (layout),,Not reviewed
+pcc.bill.method.push,portal,Mobile money (prompt on your phone),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 49 characters (layout),,Not reviewed
+pcc.bill.method.manual,portal,I have already paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.phone,portal,Mobile number,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.phoneHint,portal,The number that will get the payment prompt. We keep only the last three digits.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.bill.operator,portal,Network,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.send,portal,Send payment prompt,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.bill.pushOff,portal,"Mobile-money prompts are not available right now. Use ""I have already paid"".",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 106 characters (layout),,Not reviewed
+pcc.bill.sandbox,portal,AzamPay SANDBOX: no real money moves.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 51 characters (layout),,Not reviewed
+pcc.bill.manual.amount,portal,Amount you paid (TZS),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.bill.manual.method,portal,How you paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.reference,portal,Payment reference,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.bill.manual.paidOn,portal,Date paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.manual.send,portal,Send to FitFlex,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 21 characters (layout),,Not reviewed
+pcc.bill.manual.note,portal,"FitFlex checks it, then a second person approves it. Nothing changes until then.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.bill.manual.sent,portal,Sent. FitFlex will check your payment.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 53 characters (layout),,Not reviewed
+pcc.bill.manual.m.mobile_money,portal,Mobile money,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.m.bank_transfer,portal,Bank transfer,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 18 characters (layout),,Not reviewed
+pcc.bill.manual.m.cash_deposit,portal,Cash deposit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.manual.m.cheque,portal,Cheque,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.manual.m.other,portal,Other,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.held,portal,"Until AzamPay confirms the amount in writing, every payment is checked by two FitFlex people before it counts. Your invoice shows as paid only after that.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 215 characters (layout),,Not reviewed
+pcc.bill.dontPayAgain,portal,Do not pay again while this is open.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 50 characters (layout),,Not reviewed
+pcc.bill.receipt,portal,Confirmation,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.receipt.applied,portal,Applied to invoice,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 25 characters (layout),,Not reviewed
+pcc.bill.receipt.credit,portal,Extra kept as account credit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 39 characters (layout),,Not reviewed
+pcc.bill.date,portal,Date,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.amount,portal,Amount,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.method,portal,Method,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.bill.refresh,portal,Check status,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
+pcc.bill.nextCheck,portal,Checking again in {seconds}s,[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {seconds}; aim for at most 39 characters (layout),,Not reviewed
+pcc.bill.stopped,portal,"Automatic checks stopped to save data. Tap ""Check status"" to look again.",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 100 characters (layout),,Not reviewed
+pcc.bill.creditTitle,portal,Account credit,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.bill.creditBody,portal,{amount}. Not cash: FitFlex applies it to future FitFlex invoices. It cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Billing tab,keep placeholders exactly: {amount}; must still say credit is not cash; aim for at most 125 characters (layout),,Not reviewed
+pcc.pay.initiating,portal,Starting payment,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 22 characters (layout),,Not reviewed
+pcc.pay.initiating.d,portal,Sending the payment prompt.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 37 characters (layout),,Not reviewed
+pcc.pay.waiting_authorisation,portal,Waiting for you to approve,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 36 characters (layout),,Not reviewed
+pcc.pay.waiting_authorisation.d,portal,Approve the prompt on your phone with your PIN.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 65 characters (layout),,Not reviewed
+pcc.pay.pending_confirmation,portal,Waiting for confirmation,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 33 characters (layout),,Not reviewed
+pcc.pay.pending_confirmation.d,portal,Waiting for AzamPay to confirm. This can take a few minutes.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 84 characters (layout),,Not reviewed
+pcc.pay.verification_pending,portal,"Payment reported, checking",[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 36 characters (layout),,Not reviewed
+pcc.pay.verification_pending.d,portal,AzamPay reported a payment. FitFlex is checking it.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 71 characters (layout),,Not reviewed
+pcc.pay.under_review,portal,Being checked by FitFlex,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 33 characters (layout),,Not reviewed
+pcc.pay.under_review.d,portal,Two FitFlex people check this payment before it counts. Do not pay again.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 102 characters (layout),,Not reviewed
+pcc.pay.outcome_unknown,portal,No answer yet,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 18 characters (layout),,Not reviewed
+pcc.pay.outcome_unknown.d,portal,We do not know yet whether money moved. Do not pay again: FitFlex will confirm what happened.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 130 characters (layout),,Not reviewed
+pcc.pay.failed,portal,Did not go through,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 25 characters (layout),,Not reviewed
+pcc.pay.failed.d,portal,No money was taken. You can try again.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 53 characters (layout),,Not reviewed
+pcc.pay.confirmed,portal,Payment confirmed,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 23 characters (layout),,Not reviewed
+pcc.pay.confirmed.d,portal,FitFlex confirmed your payment and is applying it.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 70 characters (layout),,Not reviewed
+pcc.pay.partially_settled,portal,Partly paid,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 15 characters (layout),,Not reviewed
+pcc.pay.partially_settled.d,portal,Part of the invoice is paid; the rest is still due.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 71 characters (layout),,Not reviewed
+pcc.pay.paid_not_applied,portal,"Paid, not yet applied",[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 29 characters (layout),,Not reviewed
+pcc.pay.paid_not_applied.d,portal,FitFlex has your money and will apply it to your account.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 79 characters (layout),,Not reviewed
+pcc.pay.fulfilled,portal,Paid and applied,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 22 characters (layout),,Not reviewed
+pcc.pay.fulfilled.d,portal,Applied to your invoice. Your plan or add-on is active once the invoice is paid.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 112 characters (layout),,Not reviewed
+pcc.pay.reversed,portal,Reversed,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 12 characters (layout),,Not reviewed
+pcc.pay.reversed.d,portal,This payment was reversed. FitFlex will contact you if anything is owed.,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 100 characters (layout),,Not reviewed
+pcc.pay.credited,portal,Extra kept as credit,[PROPOSAL NEEDED — native reviewer],Payments,aim for at most 28 characters (layout),,Not reviewed
+pcc.pay.credited.d,portal,You paid more than the balance. The extra is account credit (not cash).,[PROPOSAL NEEDED — native reviewer],Payments,must still say credit is not cash; aim for at most 99 characters (layout),,Not reviewed
+pcc.use.title,portal,Usage this period,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 23 characters (layout),,Not reviewed
+pcc.use.meter,portal,What,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.included,portal,Included,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.used,portal,Used,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.left,portal,Left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.unlimited,portal,Unlimited,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.unlimitedFree,portal,Unlimited on the Free plan,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 36 characters (layout),,Not reviewed
+pcc.use.operational,portal,Operational (never charged),[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 37 characters (layout),,Not reviewed
+pcc.use.billable,portal,Chargeable,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 14 characters (layout),,Not reviewed
+pcc.use.packs,portal,Prepaid packs,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.packLeft,portal,{left} left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {left}; aim for at most 15 characters (layout),,Not reviewed
+pcc.use.expires,portal,Expires {date},[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {date}; aim for at most 19 characters (layout),,Not reviewed
+pcc.use.budget,portal,Authorised extra budget,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 32 characters (layout),,Not reviewed
+pcc.use.budgetLeft,portal,{left} of {cap} left,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {cap} {left}; aim for at most 28 characters (layout),,Not reviewed
+pcc.use.rate,portal,Extra usage: {price} each,[PROPOSAL NEEDED — native reviewer],Partner centre (use),keep placeholders exactly: {price}; aim for at most 35 characters (layout),,Not reviewed
+pcc.use.periods,portal,Periods,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.disputes,portal,Disputed usage,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 19 characters (layout),,Not reviewed
+pcc.use.alerts,portal,Alerts,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.essential,portal,Security and essential account messages are never counted as chargeable usage.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 109 characters (layout),,Not reviewed
+pcc.use.none,portal,No metered features on your plan.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 46 characters (layout),,Not reviewed
+pcc.use.dispute,portal,Dispute,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.disputeSent,portal,Dispute sent. FitFlex will review it.,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 51 characters (layout),,Not reviewed
+pcc.use.period.open,portal,Open,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.period.review,portal,Being checked,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.period.closed,portal,Closed,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.open,portal,Open,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.under_review,portal,Being checked,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 18 characters (layout),,Not reviewed
+pcc.use.dispute.accepted,portal,Accepted,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 12 characters (layout),,Not reviewed
+pcc.use.dispute.rejected,portal,Not accepted,[PROPOSAL NEEDED — native reviewer],Partner centre (use),aim for at most 16 characters (layout),,Not reviewed
+pcc.help.enquiries,portal,Your enquiries,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.help.new,portal,Ask FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 15 characters (layout),,Not reviewed
+pcc.help.category,portal,Topic,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.message,portal,Message,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.messageHint,portal,Tell us what happened (10 to 2000 characters). Do not include PINs or passwords.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 112 characters (layout),,Not reviewed
+pcc.help.about,portal,About,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.send,portal,Send,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.sent,portal,Sent. Your reference is {ref}.,[PROPOSAL NEEDED — native reviewer],Help tab,keep placeholders exactly: {ref}; aim for at most 42 characters (layout),,Not reviewed
+pcc.help.reply,portal,Reply,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.you,portal,You,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.fitflex,portal,FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.noEnquiries,portal,No enquiries yet.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.help.noEffect,portal,An enquiry does not change any invoice or payment. FitFlex will answer here.,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 106 characters (layout),,Not reviewed
+pcc.help.cat.unrecognised_payment,portal,A payment I do not recognise,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 39 characters (layout),,Not reviewed
+pcc.help.cat.payment_not_confirmed,portal,My payment is not confirmed,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 37 characters (layout),,Not reviewed
+pcc.help.cat.invoice_discrepancy,portal,Something on an invoice looks wrong,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 49 characters (layout),,Not reviewed
+pcc.help.cat.usage_dispute,portal,Usage I disagree with,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.help.cat.missing_benefit,portal,Something I paid for is missing,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 43 characters (layout),,Not reviewed
+pcc.help.cat.account_credit,portal,My account credit,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.help.cat.subscription_change,portal,Changing my plan,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 22 characters (layout),,Not reviewed
+pcc.help.cat.cancellation,portal,Cancelling,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 14 characters (layout),,Not reviewed
+pcc.help.status.open,portal,Waiting for FitFlex,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 26 characters (layout),,Not reviewed
+pcc.help.status.answered,portal,Answered,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.status.closed,portal,Closed,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.invoice,portal,Invoice,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.payment_attempt,portal,Payment,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.payment_notice,portal,Payment notice,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 19 characters (layout),,Not reviewed
+pcc.help.related.addon,portal,Add-on,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.subscription,portal,Plan,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.help.related.usage_event,portal,Usage,[PROPOSAL NEEDED — native reviewer],Help tab,aim for at most 12 characters (layout),,Not reviewed
+pcc.notice.title,portal,Updates,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 12 characters (layout),,Not reviewed
+pcc.notice.deliveryOff,portal,"Shown here only. Nothing is sent by SMS, e-mail or push yet.",[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 84 characters (layout),,Not reviewed
+pcc.notice.invoice_issued,portal,A new invoice is ready.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 32 characters (layout),,Not reviewed
+pcc.notice.payment_due,portal,An invoice is due soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 32 characters (layout),,Not reviewed
+pcc.notice.payment_notice_received,portal,"We received your ""I have paid"" notice.",[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 53 characters (layout),,Not reviewed
+pcc.notice.payment_verified,portal,Your payment was confirmed.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 37 characters (layout),,Not reviewed
+pcc.notice.payment_rejected,portal,We could not confirm a payment notice.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 53 characters (layout),,Not reviewed
+pcc.notice.renewal_approaching,portal,Your plan renews soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 30 characters (layout),,Not reviewed
+pcc.notice.trial_ending,portal,Your free trial ends soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 36 characters (layout),,Not reviewed
+pcc.notice.grace_ending,portal,Your grace period ends soon.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 39 characters (layout),,Not reviewed
+pcc.notice.subscription_changed,portal,Your plan changed.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 25 characters (layout),,Not reviewed
+pcc.notice.subscription_expired,portal,Your plan ended; you are on the Free plan.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 58 characters (layout),,Not reviewed
+pcc.notice.provider_payment_received,portal,We received your mobile-money payment.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 53 characters (layout),,Not reviewed
+pcc.notice.provider_payment_held,portal,We are checking a payment.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 36 characters (layout),,Not reviewed
+pcc.notice.provider_payment_failed,portal,A payment did not go through. Nothing was taken.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 67 characters (layout),,Not reviewed
+pcc.notice.provider_payment_credit,portal,Extra money was kept as account credit.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 54 characters (layout),,Not reviewed
+pcc.notice.usage_budget_warning,portal,You are close to your usage budget.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 49 characters (layout),,Not reviewed
+pcc.notice.usage_pack_warning,portal,A usage pack is running low or expiring.,[PROPOSAL NEEDED — native reviewer],Notices,aim for at most 56 characters (layout),,Not reviewed
+pcc.terms.title,portal,How billing works,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 23 characters (layout),,Not reviewed
+pcc.terms.draft,portal,These explanations are drafts pending review by Tanzanian counsel. You are not asked to accept anything here.,[PROPOSAL NEEDED — native reviewer],Terms tab,legal wording: draft pending Tanzanian counsel; aim for at most 152 characters (layout),,Not reviewed
+pcc.terms.trial,portal,"Free trial: {days} days, once per account.",[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 58 characters (layout),,Not reviewed
+pcc.terms.due,portal,Invoices are due {days} days after they are issued.,[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 71 characters (layout),,Not reviewed
+pcc.terms.grace,portal,If a payment is late you keep access for {days} more days.,[PROPOSAL NEEDED — native reviewer],Terms tab,keep placeholders exactly: {days}; aim for at most 81 characters (layout),,Not reviewed
+pcc.terms.noProration,portal,No part-period charges or refunds.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 47 characters (layout),,Not reviewed
+pcc.terms.downgrade,portal,A lower plan or a cancellation starts at the end of the paid period.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 95 characters (layout),,Not reviewed
+pcc.terms.upgrade,portal,A higher plan starts once its payment is confirmed.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 71 characters (layout),,Not reviewed
+pcc.terms.credit,portal,Account credit is not cash. FitFlex applies it to future FitFlex invoices; it cannot be withdrawn.,[PROPOSAL NEEDED — native reviewer],Terms tab,must still say credit is not cash; aim for at most 137 characters (layout),,Not reviewed
+pcc.terms.verify,portal,Payments are checked by FitFlex finance and approved by a second person.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 100 characters (layout),,Not reviewed
+pcc.terms.disputes,portal,Disagree with usage? Dispute it from the Usage tab. Anything else: send an enquiry. Only FitFlex changes financial records.,[PROPOSAL NEEDED — native reviewer],Terms tab,aim for at most 172 characters (layout),,Not reviewed
+pcc.terms.documents,portal,"Invoices here are TEST documents, not fiscal receipts.",[PROPOSAL NEEDED — native reviewer],Terms tab,keep the word TEST in capitals; aim for at most 75 characters (layout),,Not reviewed
+rev.tab.enquiries,portal,Partner enquiries,[PROPOSAL NEEDED — native reviewer],Finance: Revenue section,aim for at most 23 characters (layout),,Not reviewed
+pcc.adm.tab,portal,Partner enquiries,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 23 characters (layout),,Not reviewed
+pcc.adm.title,portal,Partner billing enquiries,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 35 characters (layout),,Not reviewed
+pcc.adm.note,portal,"Answer partners here. A reply or a close changes no invoice, payment, credit or case: act on money through the usual two-person requests.",[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 191 characters (layout),,Not reviewed
+pcc.adm.partner,portal,Partner,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.updated,portal,Updated,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.reply,portal,Reply as FitFlex,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 22 characters (layout),,Not reviewed
+pcc.adm.close,portal,Close enquiry,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 18 characters (layout),,Not reviewed
+pcc.adm.replied,portal,Reply sent.,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 15 characters (layout),,Not reviewed
+pcc.adm.closed,portal,Enquiry closed.,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 21 characters (layout),,Not reviewed
+pcc.adm.readOnly,portal,You can read enquiries. Replying needs the partner billing permission.,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 98 characters (layout),,Not reviewed
+pcc.adm.filter.open,portal,Waiting,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.filter.answered,portal,Answered,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.filter.closed,portal,Closed,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.queue.finance,portal,Finance,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.queue.support,portal,Support,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.adm.queue,portal,Queue,[PROPOSAL NEEDED — native reviewer],Finance: enquiries,aim for at most 12 characters (layout),,Not reviewed
+pcc.auth.notDesignated,portal,"FitFlex has not yet recorded who pays for this gym. Until it does, plans and add-ons cannot be bought here. Your gym keeps all its current access, plans and benefits.",[PROPOSAL NEEDED — native reviewer],Billing authority notice,aim for at most 232 characters (layout),,Not reviewed
+pcc.cat.notDesignated,portal,Plans cannot be chosen until FitFlex records this gym\'s billing owner. You can still see your own invoices and ask FitFlex.,[PROPOSAL NEEDED — native reviewer],Plan catalogue,aim for at most 173 characters (layout),,Not reviewed
+pcc.setup.title,portal,Billing details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 21 characters (layout),,Not reviewed
+pcc.setup.intro,portal,FitFlex finance needs your business details before it can bill you. This never changes what your account can do today.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 165 characters (layout),,Not reviewed
+pcc.setup.state.not_started,portal,Not sent,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.state.pending_review,portal,Being reviewed,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 19 characters (layout),,Not reviewed
+pcc.setup.state.correction_required,portal,Correction needed,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 23 characters (layout),,Not reviewed
+pcc.setup.state.approved,portal,Approved,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.legalName,portal,Legal name,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 14 characters (layout),,Not reviewed
+pcc.setup.tradingName,portal,Trading name (optional),[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 32 characters (layout),,Not reviewed
+pcc.setup.tin,portal,"TIN (9 digits, if registered)",[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 40 characters (layout),,Not reviewed
+pcc.setup.vrn,portal,VRN (if VAT registered),[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 32 characters (layout),,Not reviewed
+pcc.setup.address,portal,Address,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.region,portal,Region,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.jurisdiction,portal,Tax configuration,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 23 characters (layout),,Not reviewed
+pcc.setup.notSure,portal,Not sure: let FitFlex decide,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 39 characters (layout),,Not reviewed
+pcc.setup.jurisdictionHelp,portal,Only configurations FitFlex has approved are listed. FitFlex never decides this from your location.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 138 characters (layout),,Not reviewed
+pcc.setup.send,portal,Send for review,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 21 characters (layout),,Not reviewed
+pcc.setup.resend,portal,Send corrected details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 30 characters (layout),,Not reviewed
+pcc.setup.sent,portal,Sent. FitFlex finance will review it.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 51 characters (layout),,Not reviewed
+pcc.setup.correction,portal,FitFlex asked for a correction,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 42 characters (layout),,Not reviewed
+pcc.setup.reference,portal,Reference,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 12 characters (layout),,Not reviewed
+pcc.setup.taxConfigured,portal,A tax configuration applies to your account.,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 61 characters (layout),,Not reviewed
+pcc.setup.taxNotConfigured,portal,"No tax configuration applies yet. FitFlex finance sets it after review, with a second person approving.",[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 144 characters (layout),,Not reviewed
+pcc.setup.edit,portal,Change details,[PROPOSAL NEEDED — native reviewer],Billing details (setup),aim for at most 19 characters (layout),,Not reviewed
+rev.tab.setups,portal,Billing details,[PROPOSAL NEEDED — native reviewer],Finance: Revenue section,aim for at most 21 characters (layout),,Not reviewed
+pcc.sadm.title,portal,Partner billing details,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 32 characters (layout),,Not reviewed
+pcc.sadm.note,portal,Review the details partners send. Approving files a tax configuration request for a second person to approve; it changes nothing else.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 187 characters (layout),,Not reviewed
+pcc.sadm.filter.submitted,portal,To review,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
+pcc.sadm.filter.correction_required,portal,Correction asked,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 22 characters (layout),,Not reviewed
+pcc.sadm.filter.approved,portal,Approved,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
+pcc.sadm.approve,portal,Approve,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
+pcc.sadm.correct,portal,Ask for a correction,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 28 characters (layout),,Not reviewed
+pcc.sadm.reason,portal,What should the partner correct? (shown to them),[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 67 characters (layout),,Not reviewed
+pcc.sadm.approved,portal,Approved.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
+pcc.sadm.approvedFiled,portal,Approved. A tax configuration request is waiting for a second person.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 96 characters (layout),,Not reviewed
+pcc.sadm.approvedNeedsCommercial,portal,Approved. The requested tax configuration must be filed by someone with commercial configuration access.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 145 characters (layout),,Not reviewed
+pcc.sadm.corrected,portal,Correction asked.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 23 characters (layout),,Not reviewed
+pcc.sadm.readOnly,portal,You can read billing details. Reviewing needs the partner billing permission.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 107 characters (layout),,Not reviewed
+pcc.sadm.submitted,portal,Sent,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
+pcc.err.setup_not_under_review,portal,This was already reviewed.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 36 characters (layout),,Not reviewed
+pcc.err.reviewer_must_differ,portal,Someone else must review details you sent yourself.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 71 characters (layout),,Not reviewed
