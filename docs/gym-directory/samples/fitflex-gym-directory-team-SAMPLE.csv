@@ -1,0 +1,11 @@
+﻿FitFlex gym directory export,team
+Exported at (Tanzania time),2026-12-15 17:41
+Exported by,Neema (test supervisor)
+Filters,from=2026-11-16; to=2026-12-15
+Records,4
+
+person,person_id,added,duplicates_created,archived_of_added,added_with_gps,checks,gyms_checked,published,publish_events,of_theirs_published,owner_agreed_recorded,owner_declined_recorded,owner_withdrew_recorded,drafts_open_now,owner_answer_pending_now,checks_overdue_now,avg_days_to_publish,avg_completeness,last_activity_eat
+Asha (test rep),uat_rep_asha,2,0,0,1,1,1,0,0,1,1,0,0,1,0,0,0,55,2026-12-15 17:41
+Juma (test rep),uat_rep_juma,2,0,0,1,1,1,0,0,0,0,0,0,2,2,0,,32.5,2026-12-15 17:41
+Neema (test supervisor),uat_sup_neema,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,,,2026-12-15 17:41
+All staff (unique records),,4,0,0,2,2,2,1,1,1,1,1,0,3,2,0,0,43.8,2026-12-15 17:41

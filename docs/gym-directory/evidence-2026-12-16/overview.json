@@ -1,0 +1,2119 @@
+{
+  "uniqueGyms": 14,
+  "partners": {
+    "active": 0,
+    "suspended": 0,
+    "onboarding": 0,
+    "missingPin": 0
+  },
+  "listings": {
+    "total": 14,
+    "unclaimed": 14,
+    "claimedInactive": 0,
+    "claimPending": 0,
+    "draft": 9,
+    "published": 3,
+    "unpublished": 2,
+    "missingPin": 6,
+    "duplicatePairs": 0,
+    "merged": 2,
+    "archived": 1,
+    "temporarilyClosed": 0,
+    "permanentlyClosed": 0
+  },
+  "verification": {
+    "months": 6,
+    "never": 7,
+    "overdue": 1,
+    "due_soon": 0,
+    "ok": 6
+  },
+  "permission": {
+    "none": 8,
+    "granted": 4,
+    "declined": 1,
+    "withdrawn": 0,
+    "conflict": 1
+  },
+  "completeness": {
+    "average": 56.1,
+    "complete": 1,
+    "nearly": 5,
+    "partial": 1,
+    "minimal": 7,
+    "weights": {
+      "name": 5,
+      "area": 10,
+      "place": 10,
+      "gps": 20,
+      "contact": 10,
+      "hours": 10,
+      "amenities": 10,
+      "description": 5,
+      "photos": 5,
+      "verified": 15
+    }
+  },
+  "coverage": {
+    "regions": [
+      {
+        "id": "tzr-arusha",
+        "name": "Arusha",
+        "parentId": null,
+        "listings": 2,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 87.5
+      },
+      {
+        "id": "tzr-dar-es-salaam",
+        "name": "Dar es Salaam",
+        "parentId": null,
+        "listings": 5,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 68
+      },
+      {
+        "id": "tzr-dodoma",
+        "name": "Dodoma",
+        "parentId": null,
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 15
+      },
+      {
+        "id": "tzr-geita",
+        "name": "Geita",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-iringa",
+        "name": "Iringa",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-kagera",
+        "name": "Kagera",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-katavi",
+        "name": "Katavi",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-kigoma",
+        "name": "Kigoma",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-kilimanjaro",
+        "name": "Kilimanjaro",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-lindi",
+        "name": "Lindi",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-manyara",
+        "name": "Manyara",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-mara",
+        "name": "Mara",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-mbeya",
+        "name": "Mbeya",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-morogoro",
+        "name": "Morogoro",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-mtwara",
+        "name": "Mtwara",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-mwanza",
+        "name": "Mwanza",
+        "parentId": null,
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 60
+      },
+      {
+        "id": "tzr-njombe",
+        "name": "Njombe",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-pwani",
+        "name": "Pwani",
+        "parentId": null,
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 25
+      },
+      {
+        "id": "tzr-rukwa",
+        "name": "Rukwa",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-ruvuma",
+        "name": "Ruvuma",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-shinyanga",
+        "name": "Shinyanga",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-simiyu",
+        "name": "Simiyu",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-singida",
+        "name": "Singida",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-songwe",
+        "name": "Songwe",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-tabora",
+        "name": "Tabora",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-tanga",
+        "name": "Tanga",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-mjini-magharibi",
+        "name": "Mjini Magharibi",
+        "parentId": null,
+        "listings": 2,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 70
+      },
+      {
+        "id": "tzr-unguja-north",
+        "name": "Unguja North",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-unguja-south",
+        "name": "Unguja South",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-pemba-north",
+        "name": "Pemba North",
+        "parentId": null,
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzr-pemba-south",
+        "name": "Pemba South",
+        "parentId": null,
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 25
+      }
+    ],
+    "districts": [
+      {
+        "id": "tzd-arusha-arusha-city",
+        "name": "Arusha City",
+        "parentId": "tzr-arusha",
+        "listings": 2,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 87.5
+      },
+      {
+        "id": "tzd-arusha-arusha",
+        "name": "Arusha",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-arusha-karatu",
+        "name": "Karatu",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-arusha-longido",
+        "name": "Longido",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-arusha-meru",
+        "name": "Meru",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-arusha-monduli",
+        "name": "Monduli",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-arusha-ngorongoro",
+        "name": "Ngorongoro",
+        "parentId": "tzr-arusha",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dar-es-salaam-ilala",
+        "name": "Ilala",
+        "parentId": "tzr-dar-es-salaam",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 95
+      },
+      {
+        "id": "tzd-dar-es-salaam-kigamboni",
+        "name": "Kigamboni",
+        "parentId": "tzr-dar-es-salaam",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dar-es-salaam-kinondoni",
+        "name": "Kinondoni",
+        "parentId": "tzr-dar-es-salaam",
+        "listings": 3,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 73.3
+      },
+      {
+        "id": "tzd-dar-es-salaam-temeke",
+        "name": "Temeke",
+        "parentId": "tzr-dar-es-salaam",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dar-es-salaam-ubungo",
+        "name": "Ubungo",
+        "parentId": "tzr-dar-es-salaam",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 25
+      },
+      {
+        "id": "tzd-dodoma-dodoma-city",
+        "name": "Dodoma City",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-kondoa-urban",
+        "name": "Kondoa Urban",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-bahi",
+        "name": "Bahi",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-chamwino",
+        "name": "Chamwino",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-chemba",
+        "name": "Chemba",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-kondoa",
+        "name": "Kondoa",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-kongwa",
+        "name": "Kongwa",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-dodoma-mpwapwa",
+        "name": "Mpwapwa",
+        "parentId": "tzr-dodoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-geita-urban",
+        "name": "Geita Urban",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-bukombe",
+        "name": "Bukombe",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-chato",
+        "name": "Chato",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-geita",
+        "name": "Geita",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-mbogwe",
+        "name": "Mbogwe",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-geita-nyanghwale",
+        "name": "Nyang'hwale",
+        "parentId": "tzr-geita",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-iringa-iringa-city",
+        "name": "Iringa City",
+        "parentId": "tzr-iringa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-iringa-mafinga-urban",
+        "name": "Mafinga Urban",
+        "parentId": "tzr-iringa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-iringa-iringa",
+        "name": "Iringa",
+        "parentId": "tzr-iringa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-iringa-kilolo",
+        "name": "Kilolo",
+        "parentId": "tzr-iringa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-iringa-mufindi",
+        "name": "Mufindi",
+        "parentId": "tzr-iringa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-bukoba-city",
+        "name": "Bukoba City",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-biharamulo",
+        "name": "Biharamulo",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-bukoba",
+        "name": "Bukoba",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-karagwe",
+        "name": "Karagwe",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-kyerwa",
+        "name": "Kyerwa",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-missenyi",
+        "name": "Missenyi",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-muleba",
+        "name": "Muleba",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kagera-ngara",
+        "name": "Ngara",
+        "parentId": "tzr-kagera",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-katavi-mpanda-urban",
+        "name": "Mpanda Urban",
+        "parentId": "tzr-katavi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-katavi-mlele",
+        "name": "Mlele",
+        "parentId": "tzr-katavi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-katavi-mpanda",
+        "name": "Mpanda",
+        "parentId": "tzr-katavi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-katavi-mpimbwe",
+        "name": "Mpimbwe",
+        "parentId": "tzr-katavi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-katavi-nsimbo",
+        "name": "Nsimbo",
+        "parentId": "tzr-katavi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kigoma-ujiji",
+        "name": "Kigoma-Ujiji",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kasulu-urban",
+        "name": "Kasulu Urban",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-buhigwe",
+        "name": "Buhigwe",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kakonko",
+        "name": "Kakonko",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kasulu",
+        "name": "Kasulu",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kibondo",
+        "name": "Kibondo",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-kigoma",
+        "name": "Kigoma",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kigoma-uvinza",
+        "name": "Uvinza",
+        "parentId": "tzr-kigoma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-moshi-city",
+        "name": "Moshi City",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-hai",
+        "name": "Hai",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-moshi",
+        "name": "Moshi",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-mwanga",
+        "name": "Mwanga",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-rombo",
+        "name": "Rombo",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-same",
+        "name": "Same",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-kilimanjaro-siha",
+        "name": "Siha",
+        "parentId": "tzr-kilimanjaro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-lindi-city",
+        "name": "Lindi City",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-kilwa",
+        "name": "Kilwa",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-lindi",
+        "name": "Lindi",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-liwale",
+        "name": "Liwale",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-nachingwea",
+        "name": "Nachingwea",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-lindi-ruangwa",
+        "name": "Ruangwa",
+        "parentId": "tzr-lindi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-babati-urban",
+        "name": "Babati Urban",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-mbulu-urban",
+        "name": "Mbulu Urban",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-babati",
+        "name": "Babati",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-hanang",
+        "name": "Hanang",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-kiteto",
+        "name": "Kiteto",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-mbulu",
+        "name": "Mbulu",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-manyara-simanjiro",
+        "name": "Simanjiro",
+        "parentId": "tzr-manyara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-musoma-city",
+        "name": "Musoma City",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-bunda-urban",
+        "name": "Bunda Urban",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-tarime-urban",
+        "name": "Tarime Urban",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-bunda",
+        "name": "Bunda",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-butiama",
+        "name": "Butiama",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-musoma",
+        "name": "Musoma",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-rorya",
+        "name": "Rorya",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-serengeti",
+        "name": "Serengeti",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mara-tarime",
+        "name": "Tarime",
+        "parentId": "tzr-mara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-mbeya-city",
+        "name": "Mbeya City",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-busokelo",
+        "name": "Busokelo",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-chunya",
+        "name": "Chunya",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-kyela",
+        "name": "Kyela",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-mbarali",
+        "name": "Mbarali",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-mbeya",
+        "name": "Mbeya",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mbeya-rungwe",
+        "name": "Rungwe",
+        "parentId": "tzr-mbeya",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-morogoro-city",
+        "name": "Morogoro City",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-ifakara-urban",
+        "name": "Ifakara Urban",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-gairo",
+        "name": "Gairo",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-kilombero",
+        "name": "Kilombero",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-kilosa",
+        "name": "Kilosa",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-malinyi",
+        "name": "Malinyi",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-morogoro",
+        "name": "Morogoro",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-mvomero",
+        "name": "Mvomero",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-morogoro-ulanga",
+        "name": "Ulanga",
+        "parentId": "tzr-morogoro",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-mtwara-city",
+        "name": "Mtwara City",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-masasi-urban",
+        "name": "Masasi Urban",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-newala-urban",
+        "name": "Newala Urban",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-masasi",
+        "name": "Masasi",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-mtwara",
+        "name": "Mtwara",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-nanyumbu",
+        "name": "Nanyumbu",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-newala",
+        "name": "Newala",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-tandahimba",
+        "name": "Tandahimba",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-mwanza-city",
+        "name": "Mwanza City",
+        "parentId": "tzr-mwanza",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 60
+      },
+      {
+        "id": "tzd-mwanza-ilemela-urban",
+        "name": "Ilemela Urban",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-buchosa",
+        "name": "Buchosa",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-kwimba",
+        "name": "Kwimba",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-magu",
+        "name": "Magu",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-misungwi",
+        "name": "Misungwi",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-sengerema",
+        "name": "Sengerema",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mwanza-ukerewe",
+        "name": "Ukerewe",
+        "parentId": "tzr-mwanza",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-njombe-urban",
+        "name": "Njombe Urban",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-makambako-urban",
+        "name": "Makambako Urban",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-ludewa",
+        "name": "Ludewa",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-makete",
+        "name": "Makete",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-njombe-rural",
+        "name": "Njombe Rural",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-njombe-wangingombe",
+        "name": "Wanging'ombe",
+        "parentId": "tzr-njombe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-kibaha-urban",
+        "name": "Kibaha Urban",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-bagamoyo",
+        "name": "Bagamoyo",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-chalinze",
+        "name": "Chalinze",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-kibaha",
+        "name": "Kibaha",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-kisarawe",
+        "name": "Kisarawe",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-mafia",
+        "name": "Mafia",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-mkuranga",
+        "name": "Mkuranga",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pwani-rufiji",
+        "name": "Rufiji",
+        "parentId": "tzr-pwani",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-rukwa-sumbawanga-city",
+        "name": "Sumbawanga City",
+        "parentId": "tzr-rukwa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-rukwa-kalambo",
+        "name": "Kalambo",
+        "parentId": "tzr-rukwa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-rukwa-nkasi",
+        "name": "Nkasi",
+        "parentId": "tzr-rukwa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-rukwa-sumbawanga",
+        "name": "Sumbawanga",
+        "parentId": "tzr-rukwa",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-songea-city",
+        "name": "Songea City",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-mbinga-urban",
+        "name": "Mbinga Urban",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-madaba",
+        "name": "Madaba",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-mbinga",
+        "name": "Mbinga",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-namtumbo",
+        "name": "Namtumbo",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-nyasa",
+        "name": "Nyasa",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-songea",
+        "name": "Songea",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-ruvuma-tunduru",
+        "name": "Tunduru",
+        "parentId": "tzr-ruvuma",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-shinyanga-city",
+        "name": "Shinyanga City",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-kahama-city",
+        "name": "Kahama City",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-kishapu",
+        "name": "Kishapu",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-msalala",
+        "name": "Msalala",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-shinyanga",
+        "name": "Shinyanga",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-shinyanga-ushetu",
+        "name": "Ushetu",
+        "parentId": "tzr-shinyanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-bariadi-urban",
+        "name": "Bariadi Urban",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-bariadi",
+        "name": "Bariadi",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-busega",
+        "name": "Busega",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-itilima",
+        "name": "Itilima",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-maswa",
+        "name": "Maswa",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-simiyu-meatu",
+        "name": "Meatu",
+        "parentId": "tzr-simiyu",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-singida-urban",
+        "name": "Singida Urban",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-ikungi",
+        "name": "Ikungi",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-iramba",
+        "name": "Iramba",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-itigi",
+        "name": "Itigi",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-manyoni",
+        "name": "Manyoni",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-mkalama",
+        "name": "Mkalama",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-singida-singida",
+        "name": "Singida",
+        "parentId": "tzr-singida",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-songwe-tunduma-urban",
+        "name": "Tunduma Urban",
+        "parentId": "tzr-songwe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-songwe-ileje",
+        "name": "Ileje",
+        "parentId": "tzr-songwe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-songwe-mbozi",
+        "name": "Mbozi",
+        "parentId": "tzr-songwe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-songwe-momba",
+        "name": "Momba",
+        "parentId": "tzr-songwe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-songwe-songwe",
+        "name": "Songwe",
+        "parentId": "tzr-songwe",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-tabora-urban",
+        "name": "Tabora Urban",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-nzega-urban",
+        "name": "Nzega Urban",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-igunga",
+        "name": "Igunga",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-kaliua",
+        "name": "Kaliua",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-nzega",
+        "name": "Nzega",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-sikonge",
+        "name": "Sikonge",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-urambo",
+        "name": "Urambo",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tabora-uyui",
+        "name": "Uyui",
+        "parentId": "tzr-tabora",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-tanga-city",
+        "name": "Tanga City",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-handeni-urban",
+        "name": "Handeni Urban",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-korogwe-urban",
+        "name": "Korogwe Urban",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-bumbuli",
+        "name": "Bumbuli",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-handeni",
+        "name": "Handeni",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-kilindi",
+        "name": "Kilindi",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-korogwe",
+        "name": "Korogwe",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-lushoto",
+        "name": "Lushoto",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-mkinga",
+        "name": "Mkinga",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-muheza",
+        "name": "Muheza",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-tanga-pangani",
+        "name": "Pangani",
+        "parentId": "tzr-tanga",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mjini-magharibi-magharibi-a",
+        "name": "Magharibi A",
+        "parentId": "tzr-mjini-magharibi",
+        "listings": 1,
+        "published": 1,
+        "activePartners": 0,
+        "averageCompleteness": 95
+      },
+      {
+        "id": "tzd-mjini-magharibi-magharibi-b",
+        "name": "Magharibi B",
+        "parentId": "tzr-mjini-magharibi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mjini-magharibi-zanzibar-west",
+        "name": "Zanzibar West",
+        "parentId": "tzr-mjini-magharibi",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-unguja-north-kaskazini-a",
+        "name": "Kaskazini A",
+        "parentId": "tzr-unguja-north",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-unguja-north-kaskazini-b",
+        "name": "Kaskazini B",
+        "parentId": "tzr-unguja-north",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-unguja-south-kati",
+        "name": "Kati",
+        "parentId": "tzr-unguja-south",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-unguja-south-kusini",
+        "name": "Kusini",
+        "parentId": "tzr-unguja-south",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pemba-north-micheweni",
+        "name": "Micheweni",
+        "parentId": "tzr-pemba-north",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pemba-north-wete",
+        "name": "Wete",
+        "parentId": "tzr-pemba-north",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-pemba-south-chake-chake",
+        "name": "Chake Chake",
+        "parentId": "tzr-pemba-south",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 25
+      },
+      {
+        "id": "tzd-pemba-south-mkoani",
+        "name": "Mkoani",
+        "parentId": "tzr-pemba-south",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mjini-magharibi-zanzibar-city",
+        "name": "Zanzibar City",
+        "parentId": "tzr-mjini-magharibi",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 45
+      },
+      {
+        "id": "tzd-pwani-kibiti",
+        "name": "Kibiti",
+        "parentId": "tzr-pwani",
+        "listings": 1,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": 25
+      },
+      {
+        "id": "tzd-mtwara-nanyamba-urban",
+        "name": "Nanyamba Urban",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      },
+      {
+        "id": "tzd-mtwara-nanyumbu-urban",
+        "name": "Nanyumbu Urban",
+        "parentId": "tzr-mtwara",
+        "listings": 0,
+        "published": 0,
+        "activePartners": 0,
+        "averageCompleteness": null
+      }
+    ],
+    "listingsWithoutRegion": 1,
+    "listingsWithoutDistrict": 2,
+    "activePartnersWithoutRegion": 0,
+    "activePartnersWithoutDistrict": 0
+  }
+}

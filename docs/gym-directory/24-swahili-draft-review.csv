@@ -212,3 +212,151 @@ gd.missing.district,district,wilaya,Listing editor,,,,Draft – not approved
 gd.ov.districts.only,Only districts with at least one gym are shown.,Zinaonyeshwa wilaya zenye angalau gym moja tu.,Directory overview,,,,Draft – not approved
 gd.map.district,District,Wilaya,Map,,,,Draft – not approved
 gd.dup.reason.same_name_same_district,same name in the same district,jina moja katika wilaya moja,Duplicate review,,,,Draft – not approved
+gd.view.permission_conflict,Answers conflict,Majibu yanapingana,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.status.conflict,Answers conflict,Majibu yanapingana,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.conflict.title,The answers on this gym and a record merged into it do not agree,Majibu ya gym hii na rekodi iliyounganishwa nayo hayaendani,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.conflict.body,It cannot be published until a new answer is recorded here. Ask the owner again and record what they say now.,Haiwezi kuchapishwa hadi jibu jipya lirekodiwe hapa. Muulize mmiliki tena na urekodi anachosema sasa.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.thisRecord,This record,Rekodi hii,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.settles,This new answer settles the conflict. The earlier answers stay in the history.,Jibu hili jipya linamaliza mgongano. Majibu ya awali yanabaki kwenye historia.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.fromMerged,On merged record {name},Kwenye rekodi iliyounganishwa {name},Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.correction,Correction,Marekebisho,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.corrects,Does this correct an earlier entry?,"Je, hili linarekebisha ingizo la awali?",Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.corrects.hint,The earlier entry stays as it was. Say in the note what was wrong.,Ingizo la awali linabaki kama lilivyo. Eleza kwenye maelezo kilichokuwa si sahihi.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.corrects.none,"No, this is a new answer","Hapana, hili ni jibu jipya",Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.note.why,What was wrong with the earlier entry,Kilichokuwa si sahihi kwenye ingizo la awali,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.own.recordNo,Record a no,"Rekodi ""hapana""",Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.problem.consent_conflict,The answers on this gym and a record merged into it do not agree.,Majibu ya gym hii na rekodi iliyounganishwa nayo hayaendani.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.problem.owner_permission_missing.merge,The yes came from a record that is no longer merged into this gym.,"""Ndiyo"" ilitoka kwenye rekodi ambayo haijaunganishwa tena na gym hii.",Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.ov.permission.note2,"{yes} agreed, {no} said no, {conflict} conflicting","{yes} wamekubali, {no} wamekataa, {conflict} yanapingana",Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.mergedRecords,Records merged into this gym,Rekodi zilizounganishwa na gym hii,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.mergedRecords.about,Their owner answers and checks are kept and count for this gym.,Majibu ya wamiliki na ukaguzi wake yanahifadhiwa na yanahesabiwa kwa gym hii.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.mergedRecords.line,merged {when}. Owner: {answer}. Checked: {checked}.,imeunganishwa {when}. Mmiliki: {answer}. Imekaguliwa: {checked}.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.mergedRecords.openNamed,Open {name},Fungua {name},Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.photo.withdraw,Permission withdrawn,Ruhusa imeondolewa,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdrawNamed,Permission withdrawn for {name},Ruhusa imeondolewa kwa {name},Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdraw.title,Record that this photo may no longer be used?,Rekodi kwamba picha hii haiwezi kutumika tena?,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdraw.body,The photo is hidden at once and never shown again. It stays on record with who asked and why.,Picha inafichwa mara moja na haitaonyeshwa tena. Inabaki kwenye kumbukumbu pamoja na aliyeomba na sababu.,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdrawn,Permission withdrawn. This photo is not shown.,Ruhusa imeondolewa. Picha hii haionyeshwi.,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdrawn.badge,Permission withdrawn,Ruhusa imeondolewa,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.withdrawn.line,{who} withdrew permission on {when}: {reason},{who} aliondoa ruhusa tarehe {when}: {reason},Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.reinstate,Put back,Rudisha,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.reinstateNamed,Put back {name},Rudisha {name},Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.reinstate.title,Put this photo back?,Rudisha picha hii?,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.photo.reinstate.body,Only if permission has been given again. Say who allowed it now. The withdrawal stays in the history.,Ikiwa tu ruhusa imetolewa tena. Taja aliyeruhusu sasa. Uondoaji unabaki kwenye historia.,Owner permission and merges (Scope B),Legal / consent; Privacy,,,Draft – not approved
+gd.h.gym_directory_photo_withdrawn,Photo permission withdrawn,Ruhusa ya picha imeondolewa,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.h.gym_directory_photo_reinstated,Photo put back,Picha imerudishwa,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.reason.consent_conflict,The owner answers conflict after a merge,Majibu ya wamiliki yanapingana baada ya kuunganisha,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.err.photo_withdrawn,Permission for this photo was withdrawn.,Ruhusa ya picha hii iliondolewa.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.err.photo_not_withdrawn,This photo has not been withdrawn.,Picha hii haijaondolewa ruhusa.,Owner permission and merges (Scope B),Legal / consent,,,Draft – not approved
+gd.area.retired,{name} (no longer used),{name} (haitumiki tena),Area fields (Scope C1),,,,Draft – not approved
+gd.area.retired.hint,This district is no longer used: since the 2022 census it is two districts. Choose the one this gym is in.,Wilaya hii haitumiki tena: tangu sensa ya 2022 ni wilaya mbili. Chagua ile ambayo gym hii iko.,Area fields (Scope C1),,,,Draft – not approved
+gd.err.field.retired_area,That area is no longer used. Choose one of the current ones.,Eneo hilo halitumiki tena. Chagua mojawapo ya yaliyopo sasa.,Area fields (Scope C1),,,,Draft – not approved
+gd.section.reports,Team report,Ripoti ya timu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.view.incomplete,Incomplete,Hazijakamilika,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.prev,Newer,Mpya zaidi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.next,Older,Za zamani zaidi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.addedBy,Added by,Imeongezwa na,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.addedBy.anyone,Anyone,Yeyote,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.addedBy.me,Me,Mimi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.addedFrom,Added from,Imeongezwa kuanzia,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.addedTo,Added to,Imeongezwa hadi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.title,Profile completeness,Ukamilifu wa wasifu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.about,"For staff only. It does not decide publishing, and the owner's answer is not part of it.","Kwa wafanyakazi tu. Haiamui kuchapisha, na jibu la mmiliki si sehemu yake.","Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.cp.col,Complete,Ukamilifu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.avg,Average complete,Wastani wa ukamilifu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.avg.tile,Average completeness (%),Wastani wa ukamilifu (%),"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.avg.note,Across all listings. Open the incomplete ones.,Kwa gym zote zilizoorodheshwa. Fungua ambazo hazijakamilika.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.filter,Completeness,Ukamilifu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.filter.all,Any,Yoyote,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.missingFilter,Missing,Kinachokosekana,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.missing,Missing: {list},Kinachokosekana: {list},"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.item,{part} ({weight}%),{part} ({weight}%),"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.complete,Complete,Kamili,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.nearly,Nearly complete,Karibu kamili,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.partial,Partly complete,Kamili kwa sehemu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.minimal,Little information,Taarifa chache,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.nearly.range,80 to 99%,80 hadi 99%,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.partial.range,50 to 79%,50 hadi 79%,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.class.minimal.range,Below 50%,Chini ya 50%,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.name,Gym name,Jina la gym,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.area,Region and district,Mkoa na wilaya,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.place,Address or local area,Anwani au eneo,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.gps,Map pin,Pini ya ramani,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.contact,Public contact,Mawasiliano ya umma,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.hours,Opening hours,Saa za kufungua,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.amenities,Facilities,Huduma,"Reports, completeness and exports (Scope A)",,"""Huduma"" for facilities: confirm (also used for services).",,Draft – not approved
+gd.cp.part.description,Description,Maelezo,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.photos,Photo with permission,Picha yenye ruhusa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.cp.part.verified,Checked and not overdue,Imekaguliwa na haijapitwa na muda,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.tab.open,To review,Za kukagua,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.tab.resolved,Resolved,Zilizomalizwa,"Reports, completeness and exports (Scope A)",,"""nakala"" = duplicate, as in the Phase 2 rows.",,Draft – not approved
+gd.dup.resolved.none,No duplicates have been settled yet.,Hakuna nakala zilizomalizwa bado.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.resolved.merged,Merged,Zimeunganishwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.resolved.separated,Merge undone,Uunganishaji umetenguliwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.resolved.not_duplicate,Not the same gym,Si gym moja,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.dup.resolved.by,"{who}, {when}","{who}, {when}","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.export.list,Export this list (CSV),Pakua orodha hii (CSV),"Reports, completeness and exports (Scope A)",,"""Pakua"" (download) for export: confirm.",,Draft – not approved
+gd.export.team,Export team report (CSV),Pakua ripoti ya timu (CSV),"Reports, completeness and exports (Scope A)",,"""Pakua"" (download) for export: confirm.",,Draft – not approved
+gd.export.incomplete,Export incomplete profiles (CSV),Pakua wasifu ambao haujakamilika (CSV),"Reports, completeness and exports (Scope A)",,"""Pakua"" (download) for export: confirm.",,Draft – not approved
+gd.export.saved,Saved {name},Imehifadhiwa {name},"Reports, completeness and exports (Scope A)",,"""Pakua"" (download) for export: confirm.",,Draft – not approved
+gd.team.title,Team report,Ripoti ya timu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.from,From,Kuanzia,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.to,To,Hadi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.show,Show,Onyesha,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.range,"{from} to {to} ({days} days, Tanzania time)","{from} hadi {to} (siku {days}, saa za Tanzania)","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.range.default,"The last 30 days, Tanzania time.","Siku 30 zilizopita, saa za Tanzania.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.range.tooLong,Choose at most 366 days.,Chagua siku 366 au chache.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.range.order,The start date is after the end date.,Tarehe ya kuanza iko baada ya tarehe ya mwisho.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.range.bad,Check the dates.,Angalia tarehe.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.none,No directory work in these dates.,Hakuna kazi ya saraka katika tarehe hizi.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.about,"Each person is counted for their own part: adding, checking, recording the owner's answer and publishing. A record a supervisor publishes still counts for the person who added it.","Kila mtu anahesabiwa kwa sehemu yake: kuongeza, kukagua, kurekodi jibu la mmiliki na kuchapisha. Rekodi inayochapishwa na msimamizi bado inahesabiwa kwa aliyeiongeza.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.now,"* As things stand now, whatever the dates.","* Kama ilivyo sasa, bila kujali tarehe.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.person,Person,Mtu,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.unknown,Not recorded,Haijarekodiwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.total,All staff (unique records),Wafanyakazi wote (rekodi za kipekee),"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.defs,How each figure is counted,Jinsi kila takwimu inavyohesabiwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.added,Added,Zilizoongezwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.checks,Checks,Ukaguzi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.gymsChecked,Gyms checked,Gym zilizokaguliwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.published,Published,Zilizochapishwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.ofTheirsPublished,Of theirs published,Zake zilizochapishwa,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.addedWithGps,Added with map pin,Zilizoongezwa na pini ya ramani,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.duplicatesCreated,Later found duplicate,Baadaye zilionekana nakala,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.consentGranted,Owner yes recorded,"""Ndiyo"" za wamiliki zilizorekodiwa","Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.col.consentDeclined,Owner no recorded,"""Hapana"" za wamiliki zilizorekodiwa","Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.col.consentWithdrawn,Owner withdrawal recorded,Uondoaji wa wamiliki uliorekodiwa,"Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.col.draftsOpen,Drafts open,Rasimu zilizo wazi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.consentPending,Owner not yet answered,Mmiliki bado hajajibu,"Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.col.overdue,Checks overdue,Ukaguzi uliopitwa na muda,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.avgDaysToPublish,Days to publish (average),Siku hadi kuchapishwa (wastani),"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.avgCompleteness,Completeness (average),Ukamilifu (wastani),"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.lastActivityAt,Last activity,Shughuli ya mwisho,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.archivedOfAdded,Archived,Zilizowekwa kando,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.col.publishEvents,Publish actions,Vitendo vya kuchapisha,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.added,"Records this person added in the dates, whatever happened to them after.","Rekodi alizoongeza mtu huyu katika tarehe hizi, bila kujali kilichotokea baadaye.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.checks,Every time this person marked a record checked in the dates. Checking the same gym twice counts twice.,Kila mara mtu huyu alipoweka rekodi kuwa imekaguliwa katika tarehe hizi. Kukagua gym moja mara mbili kunahesabiwa mara mbili.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.gymsChecked,Different gyms this person checked in the dates. A gym checked twice counts once.,Gym tofauti alizokagua mtu huyu katika tarehe hizi. Gym iliyokaguliwa mara mbili inahesabiwa mara moja.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.published,Different gyms this person published in the dates.,Gym tofauti alizochapisha mtu huyu katika tarehe hizi.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.ofTheirsPublished,Different gyms this person added that anyone published in the dates.,Gym tofauti alizoongeza mtu huyu ambazo mtu yeyote alizichapisha katika tarehe hizi.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.addedWithGps,Records added in the dates that have a map pin now.,Rekodi zilizoongezwa katika tarehe hizi ambazo sasa zina pini ya ramani.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.duplicatesCreated,Records added in the dates that were later merged into another gym.,Rekodi zilizoongezwa katika tarehe hizi ambazo baadaye ziliunganishwa na gym nyingine.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.consentGranted,Owner yes answers this person recorded in the dates.,"Majibu ya ""ndiyo"" ya wamiliki aliyorekodi mtu huyu katika tarehe hizi.","Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.def.consentDeclined,Owner no answers this person recorded in the dates.,"Majibu ya ""hapana"" ya wamiliki aliyorekodi mtu huyu katika tarehe hizi.","Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.def.consentWithdrawn,Owner withdrawals this person recorded in the dates.,Uondoaji wa wamiliki aliorekodi mtu huyu katika tarehe hizi.,"Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.def.draftsOpen,Drafts this person added that are still drafts now. Merged and archived records are left out.,Rasimu alizoongeza mtu huyu ambazo bado ni rasimu sasa. Rekodi zilizounganishwa na zilizowekwa kando haziingizwi.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.consentPending,Records this person added with no owner answer now. Merged and archived records are left out.,Rekodi alizoongeza mtu huyu ambazo sasa hazina jibu la mmiliki. Rekodi zilizounganishwa na zilizowekwa kando haziingizwi.,"Reports, completeness and exports (Scope A)",Legal / consent,,,Draft – not approved
+gd.team.def.overdue,Records this person added whose check is overdue now.,Rekodi alizoongeza mtu huyu ambazo ukaguzi wake sasa umepitwa na muda.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.avgDaysToPublish,For records added in the dates and since published: days from adding to first publishing.,Kwa rekodi zilizoongezwa katika tarehe hizi na kuchapishwa tangu hapo: siku kutoka kuongezwa hadi kuchapishwa mara ya kwanza.,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.avgCompleteness,"Average completeness of the records added in the dates, as they are now. Merged and archived records are left out.","Wastani wa ukamilifu wa rekodi zilizoongezwa katika tarehe hizi, kama zilivyo sasa. Rekodi zilizounganishwa na zilizowekwa kando haziingizwi.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.lastActivityAt,"The last time this person did anything in the gym directory, whatever the dates.","Mara ya mwisho mtu huyu alifanya chochote kwenye saraka ya gym, bila kujali tarehe.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.rules.title,Dates and records,Tarehe na rekodi,"Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.team.def.rules,"Dates are Tanzania days (East Africa Time), from the start of the first day to the end of the last. Merged and archived records still count for the work done on them. Partner gyms are not counted.","Tarehe ni siku za Tanzania (Saa za Afrika Mashariki), kuanzia mwanzo wa siku ya kwanza hadi mwisho wa siku ya mwisho. Rekodi zilizounganishwa na zilizowekwa kando bado zinahesabiwa kwa kazi iliyofanywa juu yake. Gym washirika hazihesabiwi.","Reports, completeness and exports (Scope A)",,,,Draft – not approved
+gd.quick.draft.restored,Your unsent gym from {when} was brought back. Check it and save.,Gym yako ambayo haikutumwa ya {when} imerudishwa. Iangalie na uhifadhi.,Quick add draft recovery,Privacy,,,Draft – not approved
+gd.quick.draft.notKept,"For privacy, the phone number, photo, notes and owner's answer are not kept on this device. Add them again if you have them.","Kwa faragha, namba ya simu, picha, maelezo na jibu la mmiliki havihifadhiwi kwenye kifaa hiki. Viongeze tena ukiwa navyo.",Quick add draft recovery,Privacy,,,Draft – not approved
+gd.quick.draft.discard,Discard draft,Futa rasimu,Quick add draft recovery,Privacy,,,Draft – not approved
+gd.quick.draft.discard.confirm,Discard this draft? What you typed will be cleared.,Futa rasimu hii? Ulichoandika kitafutwa.,Quick add draft recovery,Privacy,,,Draft – not approved
+env.banner,{env} environment. Not the live FitFlex service. Backend: {api},Mazingira ya {env}. Si huduma halisi ya FitFlex. Seva: {api},Environment banner (Scope C2),,,,Draft – not approved
+env.name.staging,Staging,Majaribio ya mwisho (staging),Environment banner (Scope C2),,"""Staging"" kept in brackets: technical term, staff only.",,Draft – not approved
+env.name.uat,UAT,UAT,Environment banner (Scope C2),,,,Draft – not approved
+env.name.test,Test,Majaribio,Environment banner (Scope C2),,,,Draft – not approved
+env.name.development,Development,Uundaji,Environment banner (Scope C2),,,,Draft – not approved

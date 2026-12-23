@@ -1,0 +1,11 @@
+﻿FitFlex gym directory export,incomplete
+Exported at (Tanzania time),2026-12-15 17:41
+Exported by,Neema (test supervisor)
+Filters,view=incomplete
+Records,4
+
+gym_id,name,region,district,ward_or_shehia,local_area,address,latitude,longitude,public_phone,public_email,public_website,listing_status,operating_status,ownership,owner_answer,last_checked_eat,check_status,next_check_due_eat,completeness_percent,completeness_class,missing_for_completeness,photos_shown,added_by,added_on_eat
+gym_4c6f0687195047bbaf032984266cd990,'=Mfano Formula Gym,,,,Kariakoo,,,,,,,draft,open,unclaimed,none,2026-12-15,ok,2027-06-15,30,minimal,gps area contact hours amenities description photos,0,Juma (test rep),2026-12-15
+gym_99743313ba844730b07dc54d1f3ed2e3,Mfano Fitness Mikocheni,,,,,"Plot 12, Mikocheni B",-6.765,39.247,'+255712000101,,,published,open,unclaimed,granted,2026-12-15,ok,2027-06-15,85,nearly,area photos,0,Asha (test rep),2026-12-15
+gym_f8431cb46def433691f4b3adefe167c8,Mfano Gym Sinza,,,,Sinza Mori,,,,'+255712000102,,,draft,open,unclaimed,declined,,never,,25,minimal,gps verified area hours amenities description photos,0,Asha (test rep),2026-12-15
+gym_ccf67a0286f548649f79e5d2acdc7eb9,Mfano Ukumbi wa Mazoezi — Stone Town,,,,Mji Mkongwe,,-6.162,39.188,,,,draft,open,unclaimed,none,,never,,35,minimal,verified area contact hours amenities description photos,0,Juma (test rep),2026-12-15

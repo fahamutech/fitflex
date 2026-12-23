@@ -1,0 +1,17 @@
+{
+  "userId": "e2e_gd_rep",
+  "savedAt": "2026-12-16T04:03:17.656Z",
+  "requestId": "1fa3a958-1069-4df4-8635-9cdafca50bf5",
+  "name": "Mfano Quick Add Gym",
+  "place": {
+    "adminRegionId": "tzr-mjini-magharibi",
+    "adminDistrictId": "",
+    "adminWardId": ""
+  },
+  "neighbourhood": "Mwanakwerekwe",
+  "source": "",
+  "sourceOther": "",
+  "location": "",
+  "checked": false,
+  "at": null
+}
