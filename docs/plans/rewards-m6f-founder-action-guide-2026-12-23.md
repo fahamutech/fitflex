@@ -129,7 +129,7 @@ member and redemption journeys.
 
 ## 6. Native iPhone via Xcode
 
-**Simulator [C], available on fitflex-mobile#370 (D-R118; open):**
+**Simulator [C], on release-candidate (fitflex-mobile#370, D-R118):**
 
 ```bash
 xcrun simctl keychain booted add-root-cert ~/.fitflex-uat-m6f/ca/ca.crt
@@ -152,7 +152,7 @@ only). Details in fitflex-mobile `docs/uat/rewards-ios-uat.md` §4.
 | Route | Evidence label | Status |
 |---|---|---|
 | Safari member web over the Mac gateway | iPhone Safari web | Ready to run (§5) |
-| Native iOS Simulator | iOS Simulator | fitflex-mobile#370 open (D-R118); founder review |
+| Native iOS Simulator | iOS Simulator | On release-candidate (fitflex-mobile#370, D-R118); needs the UAT Firebase iOS app (§1) |
 | Native physical iPhone (Xcode) | Native iOS device | Needs App ID/device approval (§6) |
 | TestFlight UAT | — | Not recommended; not authorised |
 

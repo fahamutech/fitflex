@@ -148,3 +148,9 @@ portal#372 → d93b444; #371 → fd0bd0d; #373 (retargeted to RC, CI green) → 
 - **functions#490 (F-1, D-R112)** refreshed with release-candidate (13 commits, incl. another session's #491), loyalty specs 357/357 locally on a fresh `fitflex_ci_*` database, CI green on head dec99f0 → merged ff12fba (pinned, ordinary merge). RC tree identical to the tested head.
 - **mobile#370 not merged:** its build is red only because release-candidate itself is red since 2026-12-22: two `member_activity_test.dart` tests pin the clock to 2026-09-23, and the visit tile ignored the injected clock (real date now past its 90-day window).
 - **Fix opened: fitflex-mobile#372** (2 files; production behaviour unchanged). CI green. Waiting for founder approval to merge it; then #370 is refreshed and merged when green.
+
+## Checkpoint 9 — 2026-12-23 — iOS Simulator UAT merged (founder: "Merge both")
+
+- **fitflex-mobile#372 closed, not merged:** another session's fitflex-mobile#371 had already fixed the same visit-tile clock defect on release-candidate (2a657f2, build green), so #372 was redundant.
+- **fitflex-mobile#370 (D-R118)** refreshed with release-candidate (clean), UAT + activity tests 52/52 locally, build green on head ba3539e → merged 8fbf2a8 (pinned, ordinary merge). RC tree identical to the tested head; no Xcode project or workflow file changed; `uat/rewards-apk` not triggered.
+- **Open:** parent#216 only. Not on main; flags off; no device tested; M7-5 not started.
