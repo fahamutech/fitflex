@@ -55,10 +55,9 @@ file without the `com.fitflexafrica.mobile.uat` app.
 5. Each test phone: install and trust the test certificate (parent repo `docs/gym-directory/47-uat-device-connection.md`
    §3 Android, §2 iPhone); compare the fingerprint `uat.mjs start` prints.
 
-**Only one UAT stack per Mac.** Ports 4310–4312/4320 and the database account `fitflex_uat_app` are fixed. On 22 Dec
-2026 another session's UAT stack was holding those ports, so the end-to-end gateway run was **not** done; a second
-`setup` would reset the shared account and disturb that stack. Stop the other stack first (its owner), or approve the
-proposed change in §7.
+**Second stack (updated 2026-12-23).** With functions#489 (stacked on #480) a Mac can run more than one stack: see §7.
+The end-to-end gateway run was done on 23 Dec 2026 on a second instance, `m6f`, while the other session's stack kept
+4310–4320. All 18 health checks passed.
 
 ## 4. Build and install the Android UAT app
 1. On your word only: the reviewed `release-candidate` commit is pushed to branch **`uat/rewards-apk`** (the workflow
@@ -77,13 +76,18 @@ network policy, no UAT icons; a UAT **release** build is refused.
 ## 5. iPhone Safari (no new Apple or Firebase resources)
 - **Now:** the partner side runs in iPhone Safari on the UAT portal `https://<Mac IP>:4311/` (redemption, history,
   status, cases) with the test certificate trusted.
-- **Member app in Safari — feasible, not built:** add a `build-member-web` step to `uat.mjs` (like `build-portal`):
-  `flutter build web --dart-define=API_BASE=https://uat-backend.fitflex.invalid:4310 --dart-define=UAT_BUILD=true`
-  with the three Rewards switches, served by the existing gateway on a fourth port (4313) with the same address swap
-  the portal uses. Needed changes: the gateway serves one more static folder; the web UAT start-up applies the same
-  `/health` proof (web has no package name, so the package check is skipped there — already how the code treats
-  non-Android). No new dependency. Needs your OK. Evidence class: **iPhone Safari web**, never
-  native iOS (D-R79). Camera scanning in Safari works over HTTPS.
+- **Member app in Safari — gateway side built (functions#489, not merged):** the gateway serves a member web build on its
+  own HTTPS port (4313, or base + 3 on an instance), applying the same address swap as the portal. `health` checks it.
+  - What is still needed (your steps first):
+    1. Firebase UAT project → Add app → **Web**; keep the web config off repositories and chats.
+    2. After #357 is approved, build from it in a mobile checkout:
+       `flutter build web --dart-define=API_BASE=https://uat-backend.fitflex.invalid:4310 --dart-define=UAT_BUILD=true`
+       plus the three Rewards switches and the Firebase UAT web options as dart-defines.
+    3. Run `FITFLEX_UAT_INSTANCE=m6f node scripts/uat/uat.mjs setup --member-web=<that checkout>/build/web`, then `start`.
+  - The web start-up applies the same `/health` proof. Web has no package name, so the package check does not apply there.
+  - A web UAT build made with the production Firebase options must never be served: the UAT start-up refuses the
+    production project.
+  - Evidence class: **iPhone Safari web**, never native iOS (D-R79).
 
 ## 6. Native iPhone — route i1 (Xcode install to registered test iPhones): approach and UAT configuration proposal
 Selected by you on 22 Dec 2026. **Nothing created.** No App Store Connect change, no TestFlight, no distribution.
@@ -112,10 +116,24 @@ Selected by you on 22 Dec 2026. **Nothing created.** No App Store Connect change
 - Limits of i1: development builds expire (7 days on a free account, a year with the paid team profile); only registered
   devices; push needs an APNs key in the **UAT** Firebase project if push is ever tested (not in M6f).
 
-## 7. Proposed (not built): a second UAT stack on one Mac
-If two people must run UAT on one Mac: `FITFLEX_UAT_PORT_BASE` (e.g. 4410 → 4410/4411/4412/4420) and
-`FITFLEX_UAT_ROLE`/database suffix (e.g. `fitflex_uat_app_b`, `fitflex_uat_b`), each with its own `FITFLEX_UAT_HOME`
-(already supported). Small change in `scripts/uat/uat-lib.mjs`; needs your approval before it is made or used.
+## 7. A second UAT stack on one Mac (built 2026-12-23: functions#489, stacked on #480, not merged)
+
+Every command takes `FITFLEX_UAT_INSTANCE=<name>`. Without it, the default stack is unchanged.
+
+1. Use a fitflex-portal checkout of its own: its `out/` folder is served live, and setup refuses a checkout that another stack uses.
+2. `FITFLEX_UAT_INSTANCE=m6f FITFLEX_UAT_PORT_BASE=4330 node scripts/uat/uat.mjs setup --portal-repo=<own portal checkout>`
+   - Ports: 4330 backend, 4331 portal, 4332 certificate, 4333 member web, 4340 internal.
+   - Account: `fitflex_uat_app_m6f`. Database: `fitflex_uat_m6f`. Folder: `~/.fitflex-uat-m6f`.
+3. Rewards on: add `UAT_REWARDS=true` and a UAT key to `~/.fitflex-uat-m6f/uat.env`, as in §3. Then `build-portal`, so the
+   partner Rewards screens are in the UAT portal.
+4. `FITFLEX_UAT_INSTANCE=m6f node scripts/uat/uat.mjs start` (or `health`, `links --session-starting`, `stop`).
+5. When finished: `FITFLEX_UAT_INSTANCE=m6f node scripts/uat/uat.mjs teardown --yes`. This drops the instance's database and
+   account and deletes its folder. It is never allowed on the default stack.
+
+Setup refuses a database, portal checkout or port range that another stack on the Mac already uses.
+
+**State on 23 Dec 2026:** instance `m6f` exists on the Mac. It is stopped, with Rewards on and a portal built from portal
+RC b27c965 before the Rewards portal flag was added. Run `build-portal` once more before a rehearsal.
 
 ## 8. What stays pending
 Physical-device evidence (Android phone, iPhone Safari, native iPhone), the end-to-end gateway run, side-by-side install

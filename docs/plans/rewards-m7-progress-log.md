@@ -80,3 +80,28 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 **Open PRs (none merged):** functions#487, #488, #486, #480; portal#369; mobile#357; parent#216.
 
 **Next:** M6f local UAT infrastructure and the review of #480 and #357, then the final report.
+
+## Checkpoint 4 — 2026-12-23 — M6f readiness; final report
+
+**Completed**
+- **functions#489** `feat/uat-instances-m6f-1223` (36e6731), stacked on #480. Not merged.
+  - Adds independent UAT instances: ports, restricted account, database, folder and teardown, plus an optional Safari member-web listener.
+  - The default stack is unchanged.
+  - UAT specs: 34/34 on isolated `fitflex_ci_uatinst_1223`.
+- **Private HTTPS gateway integration test** on instance `m6f` (4330–4333/4340): all 18 checks green, including the /health isolation proof and the Rewards switches. The other session's 4310–4320 stack was untouched (same process IDs).
+- **Real checks:**
+  - a conflict refusal (same portal checkout);
+  - teardown of a throwaway instance (only its own database, account and folder were removed).
+- **Review of #480 and #357 against RC:**
+  - #480 is mergeable, green, 10 behind RC with no overlap, and 34/34 on a local RC + #480 merge.
+  - #357 is mergeable, green, level with RC, UAT tests 26/26, analyzer clean.
+- **Founder setup guide** §3/§5/§7 updated: second stack, Safari member web, instance commands.
+- **Final report:** `docs/plans/rewards-m7-1e-m7-2-m6f-report-2026-12-23.md`.
+
+**Running:** portal#369 Playwright shards (GitHub CI).
+
+**Decisions needed:** see the final report §15.
+
+**Open PRs (none merged):** functions#486, #487, #488, #480, #489; portal#369; mobile#357; parent#216.
+
+**Stop:** waiting for founder review before any merge or M7-3.
