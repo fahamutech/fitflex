@@ -96,3 +96,17 @@ All partner-portal strings are in `fitflex-portal/src/lib/i18n-loyalty-campaigns
 | Preview | `pc.p.*`, `pc.p.scn.*` (D-R102 examples E1–E6), `pc.r.*` (eligibility reasons), `pc.check.*` | Reasons follow `MEMBER_ELIGIBILITY` |
 | Review, handover and submission | `pc.d.*`, `pc.stage.*`, `pc.h.*`, `pc.actor.*` | "Send to FitFlex" confirmation explains that the draft is locked while FitFlex reviews it |
 | Server errors | `pc.e.*` | Known codes only; anything else falls back to a generic line |
+
+### M7-3 and M7-4 — partner lifecycle and FitFlex governance (portal), added 2026-12-23
+
+Draft Swahili for native review (A3 precedent), no `[SW-PENDING]` on screens. The same e2e guard applies (no raw key,
+placeholder, `undefined`, `NaN` or `[SW-PENDING]` on any screen, English and Swahili). All open for founder review; not merged.
+
+| PR | File | Keys (EN = SW count) | Notes for the reviewer |
+|---|---|---|---|
+| portal#372 (M7-3a) | `i18n-loyalty-campaigns.ts` | `pc.l.*` — 72 | Status lines, approved vs proposed terms, withdraw, prepare a change. "Approved terms" vs "proposed terms" must stay clearly different words |
+| portal#373 (M7-3b) | `i18n-loyalty-campaigns.ts` | `pc.o.*` — 135 | Pause/resume, closure categories (D-R110), inventory breakdown (D-R117), notices. Pause reasons must not accuse members (`suspected_misuse`) |
+| portal#371 (M7-3c) | `i18n-loyalty-partner.ts` | `om.staff.scope.loyalty_manage`, `.hint`, `om.staff.loyalty.note` — 3 | Must say clearly that giving rewards ≠ managing campaigns |
+| portal#374 (M7-4) | `i18n-loyalty-admin-campaigns.ts` | `ac.*` — 233 (objective labels reuse `pc.obj.*`) | FitFlex admin queue, comparison (D-R116), hold kinds, termination with independent approval. Staff-facing; "FitFlex" stays untranslated |
+
+Known pre-existing defect (not from these PRs): the Swahili development-environment banner shows "[SW pending review]" twice.

@@ -124,3 +124,17 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 **#480:** refreshed with RC (aa3c327, clean); UAT/health specs 17/17, including "production answer exactly as before". Remote CI running.
 
 **Defect noted (pre-existing, not from this work):** the environment strip shows "[SW pending review]" twice in Swahili.
+
+## Checkpoint 6 — 2026-12-23 — remaining merges, M7-3, M7-4, integrated acceptance, M6f, final
+
+**Merged into release-candidate (pinned, ordinary merge):** portal#369 → 4b5922c; functions#480 → 21d8d98; functions#489 → f60b9b1 (CI 51363377314 green; RC tree = tested head); mobile#357 → aac9c25 (RC tree = head; full suite +5142 −2, both pre-existing on RC 4a7acd6; UAT APK workflow not triggered).
+
+**M7-3:** portal#372 (3a), #373 (3b, stacked), #371 (3c). **M7-4:** portal#374 (stacked on #373), with the Part F acceptance spec + driver. All open.
+
+**Part F:** integration worktree (#374 + #371) against the real isolated backend: flag on 41 passed / 2 skipped, flag off 2 / 41; 18 journey records all ok (UI, HTTP and labelled service-level); money tables unchanged.
+
+**D-R118:** mobile#370 (Simulator route), built and run on the iOS Simulator; stop screen proven. Physical device needs separate approval.
+
+**Docs:** M6f founder action guide; localisation register (M7-3/M7-4); D-R110..118 statuses; final report `rewards-m7-3-m7-4-final-report-2026-12-23.md`.
+
+**Stop:** founder review. No main promotion; M7-5+ not started.
