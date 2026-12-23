@@ -54,7 +54,7 @@ fitflex-mobile → Settings → Secrets and variables → Actions. Claude does n
 | Secret | `GOOGLE_SERVICES_JSON_UAT` | Full contents of the UAT `google-services.json` |
 | Variable | `UAT_FIREBASE_PROJECT_ID` | The UAT project ID, typed by hand (independent check) |
 | Variable | `UAT_API_ALLOWED_HOSTS` | The Mac's LAN IP and/or `<mac-name>.local`, comma-separated |
-| Variable | `UAT_API_BASE` | `https://<mac-lan-ip>:4460` (the instance API port from §3) |
+| Variable | `UAT_API_BASE` | `https://<mac-lan-ip>:4330` (the instance API port from §3) |
 
 Do not edit `GOOGLE_SERVICES_JSON`, `API_BASE` or any production secret. The workflow refuses a UAT file whose project
 ID or number matches production, an API that is the live server, a public host, or plain http.
@@ -70,8 +70,11 @@ export FITFLEX_UAT_INSTANCE=m6f
 ```
 
 ```bash
-FITFLEX_UAT_PORT_BASE=4460 node scripts/uat/uat.mjs setup --portal-repo=<portal RC worktree>
+FITFLEX_UAT_PORT_BASE=4330 node scripts/uat/uat.mjs setup --portal-repo=<portal RC worktree>
 ```
+
+The m6f instance already exists on this Mac (set up 2026-12-23, base 4330, `UAT_REWARDS=true`, currently stopped), so
+setup is needed only on another Mac or after `teardown`.
 
 Then in `~/.fitflex-uat-m6f/uat.env` set `UAT_REWARDS=true` and a UAT-only key
 `UAT_LOYALTY_CODE_HMAC_KEYS="uat1:<64 hex>"` (generate with `openssl rand -hex 32`; never reuse a production key).
@@ -85,8 +88,8 @@ node scripts/uat/uat.mjs start
 ```
 
 `start` runs every health check: database `fitflex_uat_m6f` through account `fitflex_uat_app_m6f`, isolation, backend,
-portal, certificate, address, and "Rewards UAT switches on in the backend". Ports: API **4460**, portal **4461**,
-certificate download **4462**, member web **4463**, backend (internal) **4470**. `GET https://<mac>:4460/health` must
+portal, certificate, address, and "Rewards UAT switches on in the backend". Ports: API **4330**, portal **4331**,
+certificate download **4332**, member web **4333**, backend (internal) **4340**. `GET https://<mac>:4330/health` must
 answer `environment: "uat"` with `databaseVerified: true`, `integrations: "none"`, `data: "synthetic"`; otherwise the
 UAT apps show their stop screen.
 
@@ -110,7 +113,7 @@ member and redemption journeys.
 2. Download the artifact `fitflex-uat-rewards-apk-<run>`. In `uat-build-manifest.json` check: `apiHost` is the Mac,
    `firebaseProject` is the UAT project, all three switches `true`, `apkSha256` equals the file's SHA-256
    (`shasum -a 256 app-debug.apk`).
-3. Phone: install the test certificate (`docs/gym-directory/47-uat-device-connection.md` §3, served on port 4462), then
+3. Phone: install the test certificate (`docs/gym-directory/47-uat-device-connection.md` §3, served on port 4332), then
    allow "Install unknown apps" for the file manager and install `app-debug.apk`. It installs as **FitFlex UAT** beside
    the Play app.
 4. Open it: the amber **UAT** ribbon must show. A stop screen means isolation failed: stop and report; do not work
@@ -120,7 +123,7 @@ member and redemption journeys.
 
 1. Install and trust the test certificate: doc 47 §2 (Settings → General → VPN & Device Management, then About →
    Certificate Trust Settings).
-2. Open `https://<mac-lan-ip>:4463/` (member web) and `https://<mac-lan-ip>:4461/` (portal). Evidence is labelled
+2. Open `https://<mac-lan-ip>:4333/` (member web) and `https://<mac-lan-ip>:4331/` (portal). Evidence is labelled
    "iPhone Safari web", never "native iOS".
 3. Remove the profile when UAT ends (doc 47 §2 Remove).
 
@@ -133,7 +136,7 @@ xcrun simctl keychain booted add-root-cert ~/.fitflex-uat-m6f/ca/ca.crt
 ```
 
 ```bash
-scripts/uat/ios-uat.sh run https://localhost:4460 ~/.fitflex-uat/ios/GoogleService-Info-UAT.plist "iPhone 18 Pro"
+scripts/uat/ios-uat.sh run https://localhost:4330 ~/.fitflex-uat/ios/GoogleService-Info-UAT.plist "iPhone 18 Pro"
 ```
 
 It refuses the live API, plain http off the Mac, a production plist, a plist for another bundle, or a plist inside the
