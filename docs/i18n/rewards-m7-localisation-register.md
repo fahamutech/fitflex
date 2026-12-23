@@ -74,3 +74,25 @@ English is the source; Swahili column left empty (`[SW-PENDING]` in code) for na
 | Member card | `rewards.situation.terminated` | This campaign ended on {date}. Visits after that do not earn stamps. Rewards you already earned stay valid. | D-R109 | `date` | Card banner, 3 lines | | | needed |
 | Member card | `rewards.situation.support` | Questions or a problem? Contact FitFlex support. | D-R109 support + disputes | — | Link line | | | needed |
 | Admin termination | `admin.rewards.termination.*` | Propose ending / Approve ending / Decline / Withdraw / Assessment out of date — refresh | Admin portal (English-only admin surface per existing rule; listed for completeness) | — | Buttons | | | needed |
+
+
+### M7-2 — partner campaign builder (portal), added 2026-12-23
+
+All partner-portal strings are in `fitflex-portal/src/lib/i18n-loyalty-campaigns.ts` (PR fitflex-portal#369). There are 279 `pc.*` keys, with the same set in English and Swahili (checked by script).
+
+- The Swahili is a draft for native review (A3 precedent). It is tracked in `rewards-swahili-native-review.md`.
+- No `[SW-PENDING]` placeholder is used.
+- The e2e test fails if any screen shows a raw key, a `{placeholder}`, `undefined`, `NaN` or `[SW-PENDING]`.
+
+| Group | Keys | Notes for the reviewer |
+|---|---|---|
+| Navigation and page | `pc.nav`, `pc.title`, `pc.subtitle`, `pc.gym.pick`, `pc.you.*` | Sidebar label ≤ 22 chars |
+| Access and states | `pc.noAccess.*`, `pc.notEnabled.*`, `pc.noGyms`, `pc.err.*`, `pc.retry` | Plain; no technical words |
+| Dashboard and first campaign | `pc.dash.*`, `pc.first.*`, `pc.att.*`, `pc.status.*` | Metric labels must fit one line on a 4-card row |
+| Notices | `pc.notices*`, `pc.notice.*` | `{name}` is a staff display name |
+| Builder steps | `pc.s.*`, `pc.b.*`, `pc.start.*`, `pc.obj.*`, `pc.tpl.*`, `pc.basics.*` | Step labels appear as buttons; keep them short |
+| Fields | `pc.f.*`, `pc.who.*`, `pc.welcome.*`, `pc.rt.*`, `pc.rewardType.rules` | `{visits}`, `{days}`, `{max}`, `{min}`, `{n}` placeholders |
+| Cost planner | `pc.calc.*` | Must say plainly that it is planning only, never a FitFlex charge (D-R85) |
+| Preview | `pc.p.*`, `pc.p.scn.*` (D-R102 examples E1–E6), `pc.r.*` (eligibility reasons), `pc.check.*` | Reasons follow `MEMBER_ELIGIBILITY` |
+| Review, handover and submission | `pc.d.*`, `pc.stage.*`, `pc.h.*`, `pc.actor.*` | "Send to FitFlex" confirmation explains that the draft is locked while FitFlex reviews it |
+| Server errors | `pc.e.*` | Known codes only; anything else falls back to a generic line |

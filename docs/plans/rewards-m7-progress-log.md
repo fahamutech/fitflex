@@ -45,3 +45,38 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 **Open PRs (none merged):** functions#487, #488, #486, #480; mobile#357; parent#216.
 
 **Next:** M7-2 portal campaign creation (isolated fitflex-portal worktree), then M6f local UAT, then the final report.
+
+## Checkpoint 3 — 2026-12-23 — M7-1E regression green; M7-2 PR open
+
+**Completed**
+- **Full backend regression for M7-1E:** 5145/5145 passed, 0 failed, 0 skipped.
+  - Ran at 766322d (#487 + #488 together) on a fresh isolated DB, `fitflex_ci_m71efull_1223` (213 migrations).
+  - GitHub CI: #487 green. #488 has no CI run because its base is the #487 branch; the local run covers it.
+- **M7-2 partner campaign builder:** fitflex-portal#369, `feat/loyalty-m7-2-campaign-builder-1223` (17f3147), base release-candidate b27c965. Not merged.
+  - It builds Part E items 1–24.
+  - Behind `NEXT_PUBLIC_LOYALTY_CAMPAIGNS`, default off.
+  - There is no cancellation UI (D-R104).
+- **M7-2 e2e:** 9/9 passed, four consecutive green runs after the fixes. Flag off: 1/1.
+  - Ran against the real backend (functions RC 8387f39) on the isolated DB `fitflex_e2e_m72_1223`.
+  - `tsc` is clean. `next build` passes with the flag off and with it on.
+- **Fixed during testing:** an end-date drift.
+  - The server keeps `endsAt` as 00:00 EAT after the last day. The portal now shows that last day, so a save no longer moves the end date by one day.
+  - Campaign links carry the gym (`?g=`).
+- **Visual review pack:** `docs/plans/rewards-m7-2-visual-review-pack-2026-12-23/INDEX.md`, with 33 screens from the e2e run.
+- **Swahili:** all 279 `pc.*` keys have Swahili drafts (A3 precedent), registered for native review. No `[SW-PENDING]` placeholder appears on any screen.
+
+**Finding F-1 (backend, already on release-candidate, not changed):**
+- When FitFlex rejects a new campaign, `redraft` credits the editable copy to the rejecting reviewer (`createdBy: actor.id`).
+- That reviewer then gets `403 self_approval` on the corrected version, so only a second reviewer can approve.
+- Proposed fix: keep the rejected terms' author on the copy. This needs founder approval and would be its own backend PR.
+
+**Running:** portal CI on #369.
+
+**Decisions needed:**
+- F-1: fix it, or keep the "second reviewer" behaviour.
+- Whether to add the campaigns e2e to the portal CI workflow. This would be a change to `.github/workflows/portal-checks.yml`, which needs approval.
+- Closure and termination category lists (from checkpoint 2).
+
+**Open PRs (none merged):** functions#487, #488, #486, #480; portal#369; mobile#357; parent#216.
+
+**Next:** M6f local UAT infrastructure and the review of #480 and #357, then the final report.
