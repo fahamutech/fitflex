@@ -154,3 +154,26 @@ portal#372 → d93b444; #371 → fd0bd0d; #373 (retargeted to RC, CI green) → 
 - **fitflex-mobile#372 closed, not merged:** another session's fitflex-mobile#371 had already fixed the same visit-tile clock defect on release-candidate (2a657f2, build green), so #372 was redundant.
 - **fitflex-mobile#370 (D-R118)** refreshed with release-candidate (clean), UAT + activity tests 52/52 locally, build green on head ba3539e → merged 8fbf2a8 (pinned, ordinary merge). RC tree identical to the tested head; no Xcode project or workflow file changed; `uat/rewards-apk` not triggered.
 - **Open:** parent#216 only. Not on main; flags off; no device tested; M7-5 not started.
+
+## Checkpoint 10 — 2026-12-24 — Part A reconciliation (brief "M7-3/M7-4 closure and M7-5 authorisation")
+
+**Branch heads (fetched 2026-12-24):** functions main 299c2f7 / RC 8bab620; portal main e1e3215 / RC b36572b; mobile main 5e3dda5 / RC 8fbf2a8; parent main b8e2a93 / RC d3533b5.
+
+| Rewards work | main | release-candidate |
+|---|---|---|
+| M0–M6e (backend, portal, member + partner app) | yes | yes |
+| M7-1A..1E backend (#482–#485, #487, #488), UAT isolation (#480, #489), flake fix #486 | yes (functions#492) | yes |
+| **F-1 reviewer attribution (functions#490, ff12fba)** | **no** | yes |
+| M7-2 builder, M7-3a/b/c (portal#369, #372, #373, #371) | yes (portal#375) | yes |
+| **M7-4 admin governance + Part F acceptance spec (portal#374, b36572b)** | **no** | yes |
+| UAT APK workflow (mobile#357), visit-tile clock fix (mobile#371) | yes (mobile#373) | yes |
+| **iOS Simulator UAT (mobile#370, 8fbf2a8)** | **no** | yes |
+| Rewards docs (parent#216, d3533b5) | no | yes |
+
+- **Open Rewards PRs:** none. **Unpublished Rewards work:** none (only local, never-pushed integration branch `int/rewards-m73-m74-1223`, tree equal to portal RC). Open PRs from other sessions, untouched: portal#376, #368; mobile#374, #369, #313; parent#221. functions RC also carries another session's partner P6 (#493), not on main.
+- **Consequence on main:** main has the M7-3 partner screens and the M7-1E backend **without** the F-1 fix and without the M7-4 admin screens. Harmless while switches are off; **F-1 and M7-4 must be promoted before any campaign switch is turned on in production** (otherwise a reviewer who rejects becomes the author and cannot approve the resubmission, and there is no admin review screen).
+- **Switch defaults:** backend `LOYALTY*` (15 switches) are read per request, all default off; routes answer 404 `feature_disabled`. Portal `NEXT_PUBLIC_LOYALTY_CAMPAIGNS`, `…_PARTNER_REDEMPTION`, `…_REDEMPTION_CASES` appear in no deploy workflow (only in the CI e2e job). Mobile `LOYALTY_REWARDS`, `LOYALTY_REDEMPTION`, `LOYALTY_PARTNER_REDEMPTION` appear only in `uat-rewards-apk.yml`.
+- **Activation risk noted:** `uat-rewards-apk.yml` is now on mobile main and runs on any push to a branch named `uat/rewards-apk`. It builds a debug UAT app only and refuses the live server, and it needs a secret that does not exist yet, so it cannot ship anything today; nobody should push that branch without the founder's go-ahead. No production configuration was read or changed.
+- **Docs:** #216 is merged; this log continues on branch `docs/rewards-m7-5-1224` (new PR).
+
+**D-R124 storage:** data volume was 100 % full, 2.4 GB free. Removed only regenerable build output in this workstream's own worktrees whose PRs are merged (`.next` in 4 portal worktrees, Flutter `build/` in 10 mobile worktrees): now 11 GB free (98 %). Nothing else touched. Further candidates needing the founder's or another session's say-so: Xcode DerivedData 11 GB, CoreSimulator 9.4 GB, Gradle cache 6.7 GB, npm cache 4.3 GB, `.worktrees/` 32 GB (other sessions), ~45 old portal worktrees (~2 GB each, mostly `node_modules` + `.next`), ~40 old `fitflex_ci_*` databases (~70 MB each).
