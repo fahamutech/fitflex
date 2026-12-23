@@ -162,7 +162,7 @@ It opens `CommercialCentrePage`, which has a segmented control with the same six
 | Plan change preview/confirm | `POST /partner/centre/subscription/preview` | `POST /partner/centre/subscription` (subscribe/upgrade), `/trial`, `/schedule-change`, `/cancel`, `/resume` |
 | Add-on store | `GET /partner/addons` | `POST /partner/addons/preview` |
 | Add-on order confirm | preview | `POST /partner/addons/orders` (self-service) |
-| My add-ons | `GET /partner/addons/mine` | cancel, resume, renew |
+| My add-ons | `GET /partner/addons/mine`, `GET /partner/addons` | cancel, resume; order after `POST /partner/addons/preview` (PARTNER_ADDONS_SELF_SERVICE, off) |
 | Invoices | `GET /partner/billing/invoices` | — |
 | Invoice detail | `GET /partner/billing/invoices/:id`, `/payment-attempts` | — |
 | Invoice document | `GET …/pdf` | — |
@@ -173,7 +173,7 @@ It opens `CommercialCentrePage`, which has a segmented control with the same six
 | Payment confirmation | `GET …/receipt` | — |
 | Payments and credit | `GET /partner/billing/payments` | — |
 | Usage | `GET /partner/usage`, `/usage/events` | `POST /partner/usage/disputes` |
-| Notices | `GET /partner/centre/notifications` | `POST …/:id/read` (own) |
+| Notices | `GET /partner/centre/notifications` (delivery off; shown in the centre only) | — (no read tracking was built; see the completion report) |
 | Help | `GET /partner/centre/enquiries`, `/terms` | `POST /partner/centre/enquiries` |
 
 ## 6. Commercial state matrix (partner-facing wording keys)
