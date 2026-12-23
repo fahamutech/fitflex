@@ -1,5 +1,7 @@
 # Release 2 (P4c only): final approval pack (2026-12-16)
 
+> **Superseded (2026-12-23):** Release 2 was not used. functions#435 and portal#341 were closed on 2026-12-20, because P4c reached `main` through the owner-approved whole-release-candidate promotion (functions#465 `3bd7247`, portal#363 `a009829`). This pack is kept as a record only.
+
 **Nothing here has been merged to `main`, migrated in production or deployed.** This pack asks for the owner's decision. The runbook is `docs/release/release-2-p4c-runbook-2026-12-15.md`.
 
 ## 1. What is in Release 2

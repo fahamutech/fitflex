@@ -1,5 +1,7 @@
 # P5c entry gate report (2026-12-16)
 
+> **Status note (2026-12-23):** this report is a snapshot from 2026-12-16. Since then the gate PRs (functions#445, portal#350) and the controls (functions#446, portal#353) were merged into release-candidate, and all of it reached `main`, dormant, through the owner-approved whole-release-candidate promotions of 2026-12-20 (functions#465, portal#363, parent fitflex#214) and 2026-12-22 (functions#479). Every partner switch is off. The current status is in `p5c-authorisation-status-2026-12-16.md`.
+
 Instruction: "FitFlex Africa — P5b.1 Conditional Acceptance and P5c Entry Gate".
 
 **Nothing went to `main`. No production migration, deployment, production observation, live provider call, real charge, real invoice or partner restriction took place.** Every partner switch is still off.

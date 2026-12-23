@@ -1,4 +1,4 @@
-# P5c entry gate acceptance: status report (first issued 2026-12-16, updated 2026-12-23)
+# P5c entry gate acceptance: status report (first issued 2026-12-16, updated 2026-12-23 after replacement Instruction 1)
 
 This report answers the owner instruction "FitFlex Africa — P5c Entry Gate Acceptance and Sandbox Implementation Authorization".
 
@@ -10,18 +10,20 @@ This report answers the owner instruction "FitFlex Africa — P5c Entry Gate Acc
 
   The 2026-12-20 promotion carried P4c, P5a, P5b, P5b.1, the P5c entry gate and the controls (functions#411, #434, #441, #443, #445, #446). Every partner switch stays off.
 - **Release 2 (functions#435, portal#341) is closed as superseded.** P4c reached `main` through the whole-release-candidate promotion instead.
-- **P5c itself has still not started.** The original P5c Instructions 1–4 are still missing.
+- **P5c itself has not started.** The originals were never found. The owner has now issued a replacement set, and Instruction 1 arrived on 2026-12-23 (see below).
 
 No production observation, live provider call, real charge, real invoice, data copy or permission change took place. This session ran no production migration or deployment. The promotions and their deploys ran under the owner's separate go-ahead, outside this workstream.
 
-## Headline: P5c is waiting for the original Instructions 1–4
-The authorisation says: "Confirm receipt of all four original instructions. If any instruction is missing, request the missing instruction before implementing."
+## Headline: replacement P5c Instruction 1 of 4 received (2026-12-23)
+The owner issued a **replacement set of P5c Instructions 1–4**. It supersedes the unavailable original prompts and their acceptance criteria. Waiting for the originals has stopped.
 
-**I still cannot confirm receipt.** As of 2026-12-23 none of the four is in any session, report or repository document:
-- What exists: only the preparation documents, `p5c-azampay-assessment-2026-12-15.md` and `p5c-decision-register-2026-12-15.md` (P5C-1..5, all undecided).
-- Another session received "P5c Instruction 1 of 4", which was then withdrawn as the wrong prompt.
+**Received:** Instruction 1 of 4, "Automated Partner Payment Collection: Authorization, Scope and Commercial Policies". It does the following:
+- accepts this report and the development closure of P5b.1, the entry gate and the controls;
+- authorises merging this docs PR (fitflex#198) into release-candidate, never `main`;
+- sets the P5c objective: partner invoices paid through the AzamPay sandbox and allocated by the existing partner financial engine;
+- records owner decisions P5C-1..5, now in `p5c-decision-register-2026-12-15.md`.
 
-**Please paste P5c Instructions 1, 2, 3 and 4.** Once they arrive, I will reconcile them against the 55 acceptance criteria and this authorisation, then build in the sandbox only.
+**Not yet received:** Instructions 2, 3 and 4. **Implementation does not start until all four are in.** Instruction 1 §8 lists the assessment to do before any code changes.
 
 ## Status by section
 
@@ -37,7 +39,7 @@ The authorisation says: "Confirm receipt of all four original instructions. If a
 | 8 | Tax first-jurisdiction rule | **Built, on `main`** (functions#445). |
 | 9 | BL-53 monitoring | **Partly built, on `main`.** Before live charging, it still needs a named alert owner and an alert channel. |
 | 10 | Release 2 | **Superseded** (see above). The B1–B7 owner checks were not separately recorded for it. |
-| 11 | P5c sandbox | **Not started.** Waiting for Instructions 1–4. |
+| 11 | P5c sandbox | **Not started.** Replacement Instruction 1 received 2026-12-23; waiting for Instructions 2–4. Decisions P5C-1..5 recorded. |
 
 ## Controls PRs: merge record
 | PR | Final head | Merged into RC | Notes |
@@ -78,9 +80,7 @@ None of these is authorised or done.
 - AzamPay is sandbox only.
 - Swahili strings are English placeholders awaiting native review.
 - The key-encryption key is not set in any environment.
-- This docs PR (fitflex#198) is still open into release-candidate.
 
 ## What I need from the owner
-1. P5c Instructions 1–4, pasted in full.
-2. The output of the R-01 read-only permissions query.
-3. A decision on merging docs PR fitflex#198 into release-candidate.
+1. P5c replacement Instructions 2, 3 and 4.
+2. The output of the R-01 read-only permissions query (a production activation dependency, not a sandbox blocker).
