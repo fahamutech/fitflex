@@ -27,6 +27,23 @@ All are ordinary merge commits, pinned with `--match-head-commit` to the verifie
 The mobile#357 merge did **not** run the UAT APK workflow. The only runs it started were the normal RC "Build Flutter
 APK" and the RC web preview.
 
+### Addendum 2026-12-23 (later): M7-3 and M7-4 merged on the founder's instruction "Merge the M7-3 and M7-4 stack when green"
+
+Each was merged only after all six portal checks were green, as an ordinary merge commit pinned to the verified head.
+The stacked PRs were retargeted to `release-candidate` first so that CI ran on them.
+
+| PR | Verified head | Merge commit |
+|---|---|---|
+| portal#372 M7-3a | c5f505e35026aa82b9ffa86212c2e68ba66ff6bc | d93b444f022be963e43931ee885a8511b4eb6be8 |
+| portal#371 M7-3c | a4b25d01d12a15270263b4d2fb5f544ddd3494d4 | fd0bd0d858f402d85afb0154ee7d43abe69b6b8d |
+| portal#373 M7-3b | d36ab4a019144758a30c12c2b9f161d0ae17d86e | 67e1c2375d3ee75d5d846895412bd5fc9de315d4 |
+| portal#374 M7-4 + Part F acceptance | 23e7f7ff5801e6d41634b30c48fba803bac4c17a | b36572bbfa34bbc72bbcc049a29813d9a0e504e7 |
+
+Post-merge regression on the exact release-candidate tree (b36572b, which also holds another session's portal#370):
+type-check clean; campaign suite on the real isolated backend, flag on **41 passed, 2 skipped**, flag off **2 passed,
+41 skipped**. Flags stay off; nothing was deployed; `main` is untouched. The rows for these four PRs in §2 below are
+therefore closed; functions#490, mobile#370 and parent#216 remain open.
+
 ## 2. Remaining open PRs (founder review; none to be merged automatically)
 
 | Repo | PR | Content | Base |

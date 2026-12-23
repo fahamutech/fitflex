@@ -138,3 +138,7 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 **Docs:** M6f founder action guide; localisation register (M7-3/M7-4); D-R110..118 statuses; final report `rewards-m7-3-m7-4-final-report-2026-12-23.md`.
 
 **Stop:** founder review. No main promotion; M7-5+ not started.
+
+## Checkpoint 7 — 2026-12-23 — M7-3 and M7-4 merged into release-candidate (founder: "Merge the M7-3 and M7-4 stack when green")
+
+portal#372 → d93b444; #371 → fd0bd0d; #373 (retargeted to RC, CI green) → 67e1c23; #374 (retargeted to RC, CI green) → b36572b. All pinned, ordinary merges, no auto-merge. Post-merge on the RC tree: tsc clean; campaign suite 41 passed / 2 skipped (flag on), 2 / 41 (flag off). Still open: functions#490, mobile#370, parent#216. No main promotion; flags off; M7-5 not started.
