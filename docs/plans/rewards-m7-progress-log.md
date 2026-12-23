@@ -142,3 +142,9 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 ## Checkpoint 7 — 2026-12-23 — M7-3 and M7-4 merged into release-candidate (founder: "Merge the M7-3 and M7-4 stack when green")
 
 portal#372 → d93b444; #371 → fd0bd0d; #373 (retargeted to RC, CI green) → 67e1c23; #374 (retargeted to RC, CI green) → b36572b. All pinned, ordinary merges, no auto-merge. Post-merge on the RC tree: tsc clean; campaign suite 41 passed / 2 skipped (flag on), 2 / 41 (flag off). Still open: functions#490, mobile#370, parent#216. No main promotion; flags off; M7-5 not started.
+
+## Checkpoint 8 — 2026-12-23 — F-1 merged; iOS UAT PR blocked by a red RC build (founder: "Merge #490 and mobile#370 when green")
+
+- **functions#490 (F-1, D-R112)** refreshed with release-candidate (13 commits, incl. another session's #491), loyalty specs 357/357 locally on a fresh `fitflex_ci_*` database, CI green on head dec99f0 → merged ff12fba (pinned, ordinary merge). RC tree identical to the tested head.
+- **mobile#370 not merged:** its build is red only because release-candidate itself is red since 2026-12-22: two `member_activity_test.dart` tests pin the clock to 2026-09-23, and the visit tile ignored the injected clock (real date now past its 90-day window).
+- **Fix opened: fitflex-mobile#372** (2 files; production behaviour unchanged). CI green. Waiting for founder approval to merge it; then #370 is refreshed and merged when green.
