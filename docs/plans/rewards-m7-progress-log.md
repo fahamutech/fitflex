@@ -105,3 +105,22 @@ Durable log of checkpoints for M7-1E, M7-2 and M6f (founder brief "Current state
 **Open PRs (none merged):** functions#486, #487, #488, #480, #489; portal#369; mobile#357; parent#216.
 
 **Stop:** waiting for founder review before any merge or M7-3.
+
+## Checkpoint 5 — 2026-12-23 — brief "M7-1E and M7-2 conditional acceptance, M7-3/M7-4 authorisation": reconciliation and merges
+
+**Reconciled heads:** #486 49433ae, #487 be32ab8, #488 766322d, #480 562fb5f, #489 36e6731, portal#369 17f3147, mobile#357 7147492, parent#216 878d471. Unrelated work untouched. D-R110..D-R118 recorded (8593013).
+
+**Merged into functions release-candidate (ordinary merge commits, pinned to the verified head, no auto-merge):**
+| PR | Head | Merge commit | Evidence |
+|---|---|---|---|
+| #486 flaky web-gym-profile test | 49433ae | 38e767b | test-only; CI green |
+| #487 M7-1E-1 enrolment closure (+ D-R110, D-R111, D-R115) | caed50c | 9e8b4da | CI green; closure spec 13/13; loyalty 342/342 |
+| #488 M7-1E-2 emergency termination (retargeted to RC; + D-R115 termination part, D-R111 termination part) | d073640 | 586a928 | CI green; termination spec 8/8; full backend 5150/5150 locally on the head whose tree equals the merge |
+
+**F-1 (D-R112):** functions#490 open for review (head bdeaa24, contains RC 586a928). 7 regression tests, including emergency termination after a reject/correct/same-reviewer approve cycle; loyalty 357/357. Not merged.
+
+**portal#369 (D-R113, D-R114):** campaign e2e steps added to `portal-checks.yml` (flag on/off, real backend, own throw-away DB). Phone-width wizard: compact progress, step picker, sticky Back/Continue above the environment strip, Save and exit, 200% text. Campaign suite against a backend equal to RC 586a928: flag on 9/9, flag off 1/1. Remote CI at 352d733: all 6 jobs green (the campaign steps ran: 9 passed / 1 passed). Head 3a7d1e3 (large-text fix) CI running. Screenshots: `rewards-m7-2-mobile-wizard-screenshots-2026-12-23/` (320, 360, 390, 430, 768 px; 200% text; Save and exit).
+
+**#480:** refreshed with RC (aa3c327, clean); UAT/health specs 17/17, including "production answer exactly as before". Remote CI running.
+
+**Defect noted (pre-existing, not from this work):** the environment strip shows "[SW pending review]" twice in Swahili.
