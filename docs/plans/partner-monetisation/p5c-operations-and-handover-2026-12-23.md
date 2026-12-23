@@ -53,6 +53,8 @@
 
 ### When a callback is missing
 
+> **Superseded by P5c.1** (`p5c1-sandbox-and-operations-2026-12-23.md`): an expired attempt now opens an `outcome_unknown` case that blocks a new checkout until a signed callback arrives or two people resolve it. The text below is the original P5c behaviour, kept for history.
+
 - The attempt stays `pending_provider`.
 - After 10 minutes the job marks it `expired`. Expired is not failed, and the invoice can be paid again.
 - A late signed success is still accepted (`expired` → `verification_pending` → `allocated`). If the invoice was paid in the meantime, the money becomes non-cash credit once and is flagged for review.
@@ -106,6 +108,8 @@ A held payment comes from one of these: amount mismatch, second success, transac
 
 ## 4. Reconciliation runbook (daily, and whenever an alert appears)
 
+> **P5c.1:** step 2's check is now `booksBalanced` (verified = applied + credit + reversed), and every signed success is held while `PARTNER_BILLING_PROVIDER_AMOUNT_ATTESTED` is off. See `p5c1-sandbox-and-operations-2026-12-23.md` §2–§3.
+
 1. **Revenue Centre → Revenue → Provider payments → Health.** Confirm that the last successful run is less than 30 minutes old (the job runs every 15 minutes). If it is older, check `PARTNER_BILLING_PROVIDER_RECONCILE` and the BFast job logs (`[partner-provider] reconcile`).
 2. **Figures.** "Applied to invoices" + "Kept as account credit" must not exceed "Verified receipts". Every run checks this; a breach raises `provider_reconciliation_alert` and lists the attempt ids in the run's stats.
 3. **Held payments.** For each open case:
@@ -118,6 +122,8 @@ A held payment comes from one of these: amount mismatch, second success, transac
 6. **Never** change a provider row by hand. The guards refuse most changes. A correction is always a two-person request.
 
 ## 5. Recovery runbook
+
+> **P5c.1:** the timeout and missing-callback rows below are superseded (unknown outcome, not "can be paid again"). See `p5c1-sandbox-and-operations-2026-12-23.md` §3 and §6.
 
 | Situation | What happens on its own | What a person does |
 |---|---|---|
