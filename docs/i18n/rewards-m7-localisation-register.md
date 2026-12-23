@@ -51,3 +51,26 @@ Status values: `needed` (string defined, no Swahili) · `draft` (Swahili propose
 Rows for the M7-1C overview, commitments preview, settings and member preview are added when those screens are designed in M7-2 / M7-5; the backend returns their figures and codes only.
 
 **Before a live pilot:** every row used on a pilot screen is `approved`, the reviewer and date are filled in, and a build check confirms no `[SW-PENDING]` string reaches a pilot device.
+
+### M7-1E — enrolment closure and emergency termination (D-R104..D-R109), added 2026-12-23
+
+English is the source; Swahili column left empty (`[SW-PENDING]` in code) for native review. No translation written.
+
+| Screen | Key | English | Context | Parameters | Layout | Swahili | Reviewer | Status |
+|---|---|---|---|---|---|---|---|---|
+| Partner close dialog | `rewards.closure.title` | Close enrolment | Owner action on a running campaign (D-R104) | — | Dialog title | | | needed |
+| Partner close dialog | `rewards.closure.body` | Nobody new can join. Members already in keep earning until {endDate}. This cannot be undone. | Preview + confirmation (D-R107) | `endDate` | ≤ 3 lines | | | needed |
+| Partner close dialog | `rewards.closure.category.*` | Reward supply ending / Budget limit / Business change / Campaign review / Other | Proposed categories | — | Select options | | | needed |
+| Partner close dialog | `rewards.closure.confirm` | I understand, close enrolment | Confirm button | — | Button ≤ 28 chars | | | needed |
+| Partner overview | `rewards.attention.enrolment_closed` | Enrolment closed | Attention chip | — | Chip ≤ 18 chars | | | needed |
+| Partner cancel | `rewards.error.use_close_enrolment` | Members are already in this campaign. Close enrolment instead. | 409 on cancel | — | Toast, 2 lines | | | needed |
+| Partner notices | `rewards.notice.enrolment_closed` | Enrolment was closed for {campaign} | Gym notice | `campaign` | List row | | | needed |
+| Partner notices | `rewards.notice.termination_under_review` | FitFlex is reviewing {campaign} | Gym notice (no reason shown) | `campaign` | List row | | | needed |
+| Partner notices | `rewards.notice.campaign_terminated` | FitFlex ended {campaign}. Earned rewards stay valid. | Gym notice | `campaign` | List row, 2 lines | | | needed |
+| Member card | `rewards.situation.enrolment_closed` | This campaign is closed to new members. Collect {remaining} more stamps by {deadline}. | D-R109 | `remaining`, `deadline` | Card banner, 2 lines | | | needed |
+| Member card | `rewards.situation.reward_kept` | Your reward is safe. Use it before {expiry}. | D-R109 earned rewards | `expiry` | Card banner | | | needed |
+| Member card | `rewards.situation.emergency_suspension` | This campaign is paused by FitFlex. Your stamps and rewards are kept. | D-R109 | — | Card banner, 2 lines | | | needed |
+| Member card | `rewards.situation.termination_under_review` | FitFlex is reviewing this campaign. Your stamps and rewards are kept for now. | D-R109 | — | Card banner, 2 lines | | | needed |
+| Member card | `rewards.situation.terminated` | This campaign ended on {date}. Visits after that do not earn stamps. Rewards you already earned stay valid. | D-R109 | `date` | Card banner, 3 lines | | | needed |
+| Member card | `rewards.situation.support` | Questions or a problem? Contact FitFlex support. | D-R109 support + disputes | — | Link line | | | needed |
+| Admin termination | `admin.rewards.termination.*` | Propose ending / Approve ending / Decline / Withdraw / Assessment out of date — refresh | Admin portal (English-only admin surface per existing rule; listed for completeness) | — | Buttons | | | needed |

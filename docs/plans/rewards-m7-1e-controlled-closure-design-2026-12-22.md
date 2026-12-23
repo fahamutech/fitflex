@@ -148,3 +148,14 @@ Campaign: target 8 stamps, 20 rewards, ends 31 Jan. On 10 Jan: 12 members active
 - **F-1E-4** May an owner reopen enrolment after closing it? (Proposed: no in the pilot.)
 - **F-1E-5** During B, may the owner still extend the end date by revision? (Proposed: no; the members' promise is the original date.)
 - **F-1E-6** Member copy for B and C (localisation register rows; native Swahili review; counsel for the termination wording).
+
+---
+
+## Founder review outcome and implementation (2026-12-23)
+
+The founder approved M7-1E as D-R104..D-R109 (decision register). Implemented as two stacked backend PRs into release-candidate, **not merged**:
+
+- **functions#487** (be32ab8): enrolment closure — D-R104, D-R105, D-R107, D-R108, member situation (D-R109).
+- **functions#488** (766322d, stacked): emergency termination by two independent administrators — D-R106, D-R109.
+
+Differences from the proposal above: emergency termination now needs **two** administrators (proposal had one admin decision); closure is irreversible (no reopen path); a stale impact assessment blocks approval until the initiator refreshes it and the approver reviews the new fingerprint. Founder test mapping and results are in the PR descriptions and the progress log.
