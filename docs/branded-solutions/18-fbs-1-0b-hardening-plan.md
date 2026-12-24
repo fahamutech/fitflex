@@ -1,10 +1,10 @@
 # FBS-1.0b — authorisation hardening slice: plan for approval
 
-Status: **Approved 2026-12-17 (A, B1, C, D). MERGED into functions `release-candidate` 2026-12-20**: #459 (41b94af), #460 (dbe55c3, includes an FBS-1.0 inventory-spec fix for the loyalty M2 routes) and #462 (74cfae7). RC CI is green at 74cfae7. Not on `main`. D-FBS-23 = B1; D-FBS-24 = now. D-FBS-25 and D-FBS-26 are still open. Flags `STAFF_SESSION_REVOCATION` and `STRICT_GYM_SCOPE` are not set in any environment.
+Status: **Approved 2026-12-17 (A, B1, C, D). Merged into functions `release-candidate` 2026-12-20** (#459 41b94af, #460 dbe55c3, #462 74cfae7) **and on functions `main` since 2026-12-20 via the promotion #465.** The staff re-add fix (B1) is functions #467 (339dec3 on RC 2026-12-21), on `main` since 2026-12-22 via #479. Client messages for the new refusals and the re-add notice: portal #368 (5a6ccd1) and mobile #369 (498d9c8), merged into `release-candidate` 2026-12-23, not on `main`; their Swahili is placeholder text pending native review. Deployment of `main` was not verified as part of this work. D-FBS-23 = B1; D-FBS-24 = now. D-FBS-25 and D-FBS-26 are still open. Flags `STAFF_SESSION_REVOCATION` and `STRICT_GYM_SCOPE` are not set in any environment.
 
 - Prerequisites: functions #459 (FBS-1.0) and #460 (FBS-1.1) merged into `release-candidate`. This slice builds on their specs.
 - Repository: `fitflex-functions` only.
-- Portal and mobile: no change needed. Both already sign the user out on any 401 (`fitflex-portal/src/lib/api.ts`, `fitflexmobile/lib/shared/api_client.dart`). No other client depends on the responses that change.
+- Portal and mobile: no change was needed for the slice itself (messages for its refusals followed later in portal #368 and mobile #369). Both already sign the user out on any 401 (`fitflex-portal/src/lib/api.ts`, `fitflexmobile/lib/shared/api_client.dart`). No other client depends on the responses that change.
 
 ## 1. Goal
 
