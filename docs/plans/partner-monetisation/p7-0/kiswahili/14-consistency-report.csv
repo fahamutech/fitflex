@@ -1,0 +1,41 @@
+check,key_or_term,mobile_or_first,portal_or_second,action
+"same key, different English",pcc.bill.manual.amount,Amount you paid (TSh),Amount you paid (TZS),Decide one English source text (or confirm the difference is intended) before translating
+key on one platform only,pcc.ao.qtyAdd,Add one,,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.ao.qtyRemove,Remove one,,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.entryHint,"Your plan, invoices, payments and usage (TEST)",,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.entryHintStaff,What your workplace's plan includes,,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.mock.label,MOCKED for testing: not a real AzamPay answer,,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,rev.tab.enquiries,,Partner enquiries,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.tab,,Partner enquiries,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.title,,Partner billing enquiries,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.note,,"Answer partners here. A reply or a close changes no invoice, payment, credit or case: act on money through the usual two-person requests.",Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.partner,,Partner,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.updated,,Updated,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.reply,,Reply as FitFlex,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.close,,Close enquiry,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.replied,,Reply sent.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.closed,,Enquiry closed.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.readOnly,,You can read enquiries. Replying needs the partner billing permission.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.filter.open,,Waiting,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.filter.answered,,Answered,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.filter.closed,,Closed,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.queue.finance,,Finance,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.queue.support,,Support,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.adm.queue,,Queue,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,rev.tab.setups,,Billing details,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.title,,Partner billing details,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.note,,Review the details partners send. Approving files a tax configuration request for a second person to approve; it changes nothing else.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.filter.submitted,,To review,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.filter.correction_required,,Correction asked,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.filter.approved,,Approved,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.approve,,Approve,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.correct,,Ask for a correction,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.reason,,What should the partner correct? (shown to them),Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.approved,,Approved.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.approvedFiled,,Approved. A tax configuration request is waiting for a second person.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.approvedNeedsCommercial,,Approved. The requested tax configuration must be filed by someone with commercial configuration access.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.corrected,,Correction asked.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.readOnly,,You can read billing details. Reviewing needs the partner billing permission.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.sadm.submitted,,Sent,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.err.setup_not_under_review,,This was already reviewed.,Usually intended (platform-specific screen); translate in the same terms
+key on one platform only,pcc.err.reviewer_must_differ,,Someone else must review details you sent yourself.,Usually intended (platform-specific screen); translate in the same terms

@@ -1,0 +1,33 @@
+term,occurrences,unique_strings,example_keys,existing_glossary_entry,existing_candidate_Kiswahili,existing_candidate_status,Proposed Kiswahili,Reviewer comments,Approval status
+Plan,112,54,pcc.nav | pcc.title | pcc.subtitle | pcc.subtitle.staff,plan,mpango / mipango,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Trial,18,9,pcc.err.trial_already_used | pcc.sub.status.trialing | pcc.sub.trialEnds | pcc.cat.trial,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Cancel / cancellation,20,7,pcc.cancel | pcc.sub.status.cancelled | pcc.cat.rules | pcc.done.cancel,cancelled / cancel,imeghairiwa / ghairi,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Renewal / renew,16,8,pcc.ov.renewal | pcc.ov.noRenewal | pcc.cat.action.schedule_downgrade | pcc.cat.action.cancel_to_default,renew,"""Lipia tena"" on buttons; ""Endeleza uanachama"" in titles","Decided — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Billing period,36,16,pcc.sub.status.grace | pcc.cat.perPeriod | pcc.cat.rules | pcc.cat.period,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Add-on,36,17,pcc.subtitle | pcc.tab.addons | pcc.ent.origin.add_on | pcc.pv.overlap,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Prepaid pack,4,2,pcc.use.packs | pcc.notice.usage_pack_warning,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Usage,23,11,pcc.subtitle | pcc.tab.usage | pcc.use.title | pcc.use.rate,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Entitlement / what your plan includes,19,10,pcc.subtitle | pcc.subtitle.staff | pcc.ov.seePlan | pcc.ov.staffOnly,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Protected benefit,6,3,pcc.ov.protected | pcc.ent.protectedUntil | pcc.ent.protected,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Billing owner,4,2,pcc.err.billing_owner_not_designated | pcc.cat.notDesignated,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Billing account,4,2,pcc.pv.accountSetup | pcc.err.tax_configuration_missing,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Billing details,7,4,pcc.err.setup_under_review | pcc.setup.title | rev.tab.setups | pcc.sadm.title,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Invoice,76,38,pcc.subtitle | pcc.subtitle.staff | pcc.testBanner | pcc.err.invoice_already_issued,invoice,ankara,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Account credit,19,9,pcc.ov.credit | pcc.pv.credit | pcc.bill.receipt.credit | pcc.bill.creditTitle,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Payment,176,84,pcc.subtitle | pcc.subtitle.staff | pcc.err.payment_already_pending | pcc.err.too_many_open_enquiries,payment,malipo,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+"Manual payment / ""I have paid""",6,3,pcc.err.manual_payment_pending | pcc.err.amount_above_provider_limit | pcc.notice.payment_notice_received,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Payment notice,8,4,pcc.err.manual_payment_pending | pcc.help.related.payment_notice | pcc.notice.payment_notice_received | pcc.notice.payment_rejected,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Mobile money,4,2,pcc.bill.method.push | pcc.bill.manual.m.mobile_money,mobile money,mtandao wa simu,"Decided — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Refund,6,3,pcc.cat.rules | pcc.pv.cancel | pcc.terms.noProration,refund,marejesho,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Receipt,6,3,pcc.testBanner | pcc.bill.notFiscal | pcc.terms.documents,receipt,risiti,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Reference,8,4,pcc.bill.manual.reference | pcc.help.sent | pcc.err.duplicate_enquiry | pcc.setup.reference,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Amount,12,7,pcc.err.amount_above_provider_limit | pcc.bill.payAmount | pcc.bill.manual.amount | pcc.bill.held,amount,kiasi,"Recommended — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Balance / outstanding,6,3,pcc.bill.balance | pcc.bill.payAmount | pcc.pay.credited.d,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Tax / VAT,17,9,pcc.cat.withTax | pcc.pv.tax | pcc.bill.tax | pcc.setup.vrn,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Discount,2,1,pcc.pv.discount,discount,punguzo,"Recommended 2026-10-19 (draft) — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Price,18,8,pcc.subtitle.staff | pcc.ov.staffOnly | pcc.cat.perPeriod | pcc.cat.notPriced,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Enquiry,26,15,pcc.err.invoice_already_issued | pcc.err.enquiry_closed | pcc.cat.selfServiceOff | pcc.pv.withdrawNotAllowed,enquiry,ulizo / maulizo,"status not recorded — candidate only, not native-approved",[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Dispute,8,4,pcc.use.disputes | pcc.use.dispute | pcc.use.disputeSent | pcc.terms.disputes,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Finance (FitFlex team),11,6,pcc.terms.verify | pcc.err.too_many_open_financial_enquiries | pcc.setup.intro | pcc.setup.sent,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+Terms,2,1,pcc.tab.help,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+TEST marker,17,8,pcc.subtitle | pcc.testBanner | pcc.cat.withTax | pcc.pv.tax,,,none,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
