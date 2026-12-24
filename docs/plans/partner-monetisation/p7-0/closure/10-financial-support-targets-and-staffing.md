@@ -1,5 +1,29 @@
 # §6 Financial support: targets, escalation at the caps, staffing
 
+## 0. Owner-approved targets (24 Dec 2026) and configuration gap
+
+Approved initial **internal response** targets. They are not resolution times and are never published externally:
+
+| Class | Approved target | Can the build express it exactly? |
+|---|---|---|
+| Potentially unauthorised charge | 2 business hours | **No.** `<n>h` counts elapsed hours, not business hours |
+| Duplicate charge | 4 business hours | **No** (same reason) |
+| Paid but unapplied | 4 business hours | **No** (same reason) |
+| Standard financial enquiry | 1 working day | **Yes** (default `1d`) |
+| Ordinary commercial enquiry | 2 working days | **No.** One "standard" class covers every non-priority enquiry, so financial and ordinary cannot have different targets |
+
+**Decision applied (owner §5):** the implementation is kept as is, and there is no SLA engine:
+- every class keeps the one-working-day default;
+- none of the `PARTNER_ENQUIRY_TARGET_*` variables is set;
+- priority cases are still listed first.
+
+**Configuration gap, recorded:**
+1. Business-hours counting: configurable opening hours, with hour targets counted only inside them.
+2. A separate target for ordinary (non-financial) enquiries.
+3. An approved annual holiday calendar, including the applicable Zanzibar holidays. `PARTNER_SUPPORT_HOLIDAYS` accepts dates, but **no dates are entered or invented**; finance supplies the approved list.
+
+Until the gap is closed, the support routine treats the approved figures as working guidance. Staff answer the three priority classes first, the same business day.
+
 ## 1. Targets (built, configurable, internal)
 
 Owner decision (24 Dec 2026): **one working day** is the initial target for a financial enquiry. The higher-priority classes get their own targets, which are configurable. Their values are an owner decision: until set, they equal the standard target. No faster figure has been assumed.

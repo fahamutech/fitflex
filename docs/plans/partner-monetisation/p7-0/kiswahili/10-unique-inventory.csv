@@ -96,7 +96,7 @@ SW-PCC-094,Coming later (not for sale),2,pcc.ent.status.planned,pcc.ent.status.p
 SW-PCC-095,Add-on,4,pcc.ent.origin.add_on | pcc.help.related.addon,pcc.ent.origin.add_on | pcc.help.related.addon,What your plan includes | Help tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-096,Agreement with FitFlex,2,pcc.ent.origin.arrangement,pcc.ent.origin.arrangement,What your plan includes,30,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-097,Set by FitFlex,2,pcc.ent.origin.adjusted,pcc.ent.origin.adjusted,What your plan includes,19,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-098,Standard,2,pcc.ent.origin.default,pcc.ent.origin.default,What your plan includes,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-098,Standard,3,pcc.ent.origin.default,pcc.ent.origin.default | pcc.adm.pri.standard,"What your plan includes | Finance: partner enquiries, internal priority (staff only)",12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-099,—,2,pcc.ent.origin.none,pcc.ent.origin.none,What your plan includes,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-100,Protected until {date},2,pcc.ent.protectedUntil,pcc.ent.protectedUntil,What your plan includes,30,keep placeholders exactly: {date},[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-101,Protected,2,pcc.ent.protected,pcc.ent.protected,What your plan includes,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
@@ -175,7 +175,7 @@ SW-PCC-173,Invoices,2,pcc.bill.invoices,pcc.bill.invoices,Billing tab,12,,[PROPO
 SW-PCC-174,Payments,2,pcc.bill.payments,pcc.bill.payments,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-175,Invoice,4,pcc.bill.number | pcc.help.related.invoice,pcc.bill.number | pcc.help.related.invoice,Billing tab | Help tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-176,Issued,2,pcc.bill.issued,pcc.bill.issued,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-177,Due,2,pcc.bill.due,pcc.bill.due,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-177,Due,3,pcc.bill.due,pcc.bill.due | pcc.adm.target.due_state,"Billing tab | Finance: partner enquiries, internal priority (staff only)",12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-178,Balance,2,pcc.bill.balance,pcc.bill.balance,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-179,Open,6,pcc.bill.open | pcc.use.period.open | pcc.use.dispute.open,pcc.bill.open | pcc.use.period.open | pcc.use.dispute.open,Billing tab | Partner centre (use),12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-180,Download PDF (TEST),2,pcc.bill.pdf,pcc.bill.pdf,Billing tab,26,keep the word TEST in capitals,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
@@ -184,7 +184,7 @@ SW-PCC-182,Partly paid,4,pcc.bill.inv.partially_paid | pcc.pay.partially_settled
 SW-PCC-183,Paid,6,pcc.bill.inv.paid | pcc.bill.paid | pcc.bill.filter.paid,pcc.bill.filter.paid | pcc.bill.inv.paid | pcc.bill.paid,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-184,Credited,4,pcc.bill.inv.credited | pcc.bill.credited,pcc.bill.inv.credited | pcc.bill.credited,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-185,Closed,7,pcc.bill.inv.uncollectible | pcc.use.period.closed | pcc.help.status.closed,pcc.bill.inv.uncollectible | pcc.use.period.closed | pcc.help.status.closed | pcc.adm.filter.closed,Billing tab | Partner centre (use) | Help tab | Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-186,Overdue,2,pcc.bill.overdue,pcc.bill.overdue,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-186,Overdue,3,pcc.bill.overdue,pcc.bill.overdue | pcc.adm.target.overdue,"Billing tab | Finance: partner enquiries, internal priority (staff only)",12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-187,Lines,2,pcc.bill.lines,pcc.bill.lines,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-188,Subtotal,2,pcc.bill.subtotal,pcc.bill.subtotal,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-189,TEST document. Not a fiscal receipt.,2,pcc.bill.notFiscal,pcc.bill.notFiscal,Billing tab,50,keep the word TEST in capitals,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
@@ -199,7 +199,7 @@ SW-PCC-197,Network,2,pcc.bill.operator,pcc.bill.operator,Billing tab,12,,[PROPOS
 SW-PCC-198,Send payment prompt,2,pcc.bill.send,pcc.bill.send,Billing tab,26,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-199,"Mobile-money prompts are not available right now. Use ""I have already paid"".",2,pcc.bill.pushOff,pcc.bill.pushOff,Billing tab,106,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-200,AzamPay SANDBOX: no real money moves.,2,pcc.bill.sandbox,pcc.bill.sandbox,Billing tab,51,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-201,Amount you paid (TSh),1,pcc.bill.manual.amount,,Billing tab,29,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-201,Amount you paid (TSh),2,pcc.bill.manual.amount,pcc.bill.manual.amount,Billing tab,29,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-202,How you paid,2,pcc.bill.manual.method,pcc.bill.manual.method,Billing tab,16,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-203,Payment reference,2,pcc.bill.manual.reference,pcc.bill.manual.reference,Billing tab,23,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-204,Date paid,2,pcc.bill.manual.paidOn,pcc.bill.manual.paidOn,Billing tab,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
@@ -385,33 +385,71 @@ SW-PCC-383,All,2,pcc.bill.filter.all,pcc.bill.filter.all,Billing tab,12,,[PROPOS
 SW-PCC-384,"Your plan, invoices, payments and usage (TEST)",1,pcc.entryHint,,Partner centre (entryHint),64,keep the word TEST in capitals,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-385,What your workplace's plan includes,1,pcc.entryHintStaff,,Partner centre (entryHintStaff),49,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
 SW-PCC-386,MOCKED for testing: not a real AzamPay answer,1,pcc.mock.label,,Partner centre (mock),62,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-387,Amount you paid (TZS),1,,pcc.bill.manual.amount,Billing tab,29,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-388,Partner enquiries,2,,rev.tab.enquiries | pcc.adm.tab,Finance: Revenue section | Finance: enquiries,23,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-389,Partner billing enquiries,1,,pcc.adm.title,Finance: enquiries,35,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-390,"Answer partners here. A reply or a close changes no invoice, payment, credit or case: act on money through the usual two-person requests.",1,,pcc.adm.note,Finance: enquiries,191,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-391,Partner,1,,pcc.adm.partner,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-392,Updated,1,,pcc.adm.updated,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-393,Reply as FitFlex,1,,pcc.adm.reply,Finance: enquiries,22,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-394,Close enquiry,1,,pcc.adm.close,Finance: enquiries,18,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-395,Reply sent.,1,,pcc.adm.replied,Finance: enquiries,15,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-396,Enquiry closed.,1,,pcc.adm.closed,Finance: enquiries,21,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-397,You can read enquiries. Replying needs the partner billing permission.,1,,pcc.adm.readOnly,Finance: enquiries,98,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-398,Waiting,1,,pcc.adm.filter.open,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-399,Finance,1,,pcc.adm.queue.finance,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-400,Support,1,,pcc.adm.queue.support,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-401,Queue,1,,pcc.adm.queue,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-402,Partner billing details,1,,pcc.sadm.title,Finance: billing details review,32,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-403,Review the details partners send. Approving files a tax configuration request for a second person to approve; it changes nothing else.,1,,pcc.sadm.note,Finance: billing details review,187,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-404,To review,1,,pcc.sadm.filter.submitted,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-405,Correction asked,1,,pcc.sadm.filter.correction_required,Finance: billing details review,22,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-406,Approve,1,,pcc.sadm.approve,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-407,Ask for a correction,1,,pcc.sadm.correct,Finance: billing details review,28,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-408,What should the partner correct? (shown to them),1,,pcc.sadm.reason,Finance: billing details review,67,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-409,Approved.,1,,pcc.sadm.approved,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-410,Approved. A tax configuration request is waiting for a second person.,1,,pcc.sadm.approvedFiled,Finance: billing details review,96,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-411,Approved. The requested tax configuration must be filed by someone with commercial configuration access.,1,,pcc.sadm.approvedNeedsCommercial,Finance: billing details review,145,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-412,Correction asked.,1,,pcc.sadm.corrected,Finance: billing details review,23,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-413,You can read billing details. Reviewing needs the partner billing permission.,1,,pcc.sadm.readOnly,Finance: billing details review,107,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-414,Sent,1,,pcc.sadm.submitted,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-415,This was already reviewed.,1,,pcc.err.setup_not_under_review,Error / refusal message,36,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
-SW-PCC-416,Someone else must review details you sent yourself.,1,,pcc.err.reviewer_must_differ,Error / refusal message,71,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-387,Partner enquiries,2,,rev.tab.enquiries | pcc.adm.tab,Finance: Revenue section | Finance: enquiries,23,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-388,Partner billing enquiries,1,,pcc.adm.title,Finance: enquiries,35,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-389,"Answer partners here. A reply or a close changes no invoice, payment, credit or case: act on money through the usual two-person requests.",1,,pcc.adm.note,Finance: enquiries,191,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-390,Partner,1,,pcc.adm.partner,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-391,Updated,1,,pcc.adm.updated,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-392,Reply as FitFlex,1,,pcc.adm.reply,Finance: enquiries,22,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-393,Close enquiry,1,,pcc.adm.close,Finance: enquiries,18,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-394,Reply sent.,1,,pcc.adm.replied,Finance: enquiries,15,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-395,Enquiry closed.,1,,pcc.adm.closed,Finance: enquiries,21,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-396,You can read enquiries. Replying needs the partner billing permission.,1,,pcc.adm.readOnly,Finance: enquiries,98,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-397,Waiting,1,,pcc.adm.filter.open,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-398,Finance,1,,pcc.adm.queue.finance,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-399,Support,1,,pcc.adm.queue.support,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-400,Queue,1,,pcc.adm.queue,Finance: enquiries,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-401,Partner billing details,1,,pcc.sadm.title,Finance: billing details review,32,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-402,Review the details partners send. Approving files a tax configuration request for a second person to approve; it changes nothing else.,1,,pcc.sadm.note,Finance: billing details review,187,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-403,To review,1,,pcc.sadm.filter.submitted,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-404,Correction asked,1,,pcc.sadm.filter.correction_required,Finance: billing details review,22,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-405,Approve,1,,pcc.sadm.approve,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-406,Ask for a correction,1,,pcc.sadm.correct,Finance: billing details review,28,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-407,What should the partner correct? (shown to them),1,,pcc.sadm.reason,Finance: billing details review,67,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-408,Approved.,1,,pcc.sadm.approved,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-409,Approved. A tax configuration request is waiting for a second person.,1,,pcc.sadm.approvedFiled,Finance: billing details review,96,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-410,Approved. The requested tax configuration must be filed by someone with commercial configuration access.,1,,pcc.sadm.approvedNeedsCommercial,Finance: billing details review,145,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-411,Correction asked.,1,,pcc.sadm.corrected,Finance: billing details review,23,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-412,You can read billing details. Reviewing needs the partner billing permission.,1,,pcc.sadm.readOnly,Finance: billing details review,107,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-413,Sent,1,,pcc.sadm.submitted,Finance: billing details review,12,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-414,This was already reviewed.,1,,pcc.err.setup_not_under_review,Error / refusal message,36,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-415,Someone else must review details you sent yourself.,1,,pcc.err.reviewer_must_differ,Error / refusal message,71,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-416,Usage pack: used only at the gyms you are billing owner for,2,pcc.ao.usageOnlyBadge,pcc.ao.usageOnlyBadge,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-417,Account-wide: applies to every gym on this account,2,pcc.ao.accountWideBadge,pcc.ao.accountWideBadge,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-418,Needs you to be the billing owner of every gym on this account,2,pcc.ao.needsAllGyms,pcc.ao.needsAllGyms,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-419,Where usage packs apply,2,pcc.ao.scopeTitle,pcc.ao.scopeTitle,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-420,"You are the billing owner of some of your gyms, not all. You can buy prepaid usage packs: they are used only at the gyms listed under ""Used at"". Plans and account-wide add-ons need a billing owner for every gym; FitFlex records that decision.",2,pcc.ao.scopeIntro,pcc.ao.scopeIntro,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-421,Used at,2,pcc.ao.scopeEligible,pcc.ao.scopeEligible,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-422,Not covered,2,pcc.ao.scopeExcluded,pcc.ao.scopeExcluded,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-423,no billing owner decided yet,2,pcc.ao.scopeReason.billing_owner_not_designated,pcc.ao.scopeReason.billing_owner_not_designated,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-424,billed to another owner,2,pcc.ao.scopeReason.billed_to_another_owner,pcc.ao.scopeReason.billed_to_another_owner,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-425,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",2,pcc.ao.scopeConfirm,pcc.ao.scopeConfirm,Add-ons: usage-pack scope (OD-1),,keep placeholders {excluded} {gyms},[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-426,none,2,pcc.ao.scopeNone,pcc.ao.scopeNone,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-427,a gym,2,pcc.ao.unnamedGym,pcc.ao.unnamedGym,Add-ons: usage-pack scope (OD-1),,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-428,Internal target,1,,pcc.adm.target,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-429,due {date},1,,pcc.adm.target.due,"Finance: partner enquiries, internal priority (staff only)",,keep placeholders {date},[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-430,standard target,1,,pcc.adm.target.default,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-431,{n} working day(s),1,,pcc.adm.target.days,"Finance: partner enquiries, internal priority (staff only)",,keep placeholders {n},[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-432,{n} hour(s),1,,pcc.adm.target.hours,"Finance: partner enquiries, internal priority (staff only)",,keep placeholders {n},[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-433,Answered in time,1,,pcc.adm.target.met,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-434,Answered late,1,,pcc.adm.target.missed,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-435,Closed without a reply,1,,pcc.adm.target.closed_without_reply,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-436,"Internal to FitFlex: the partner never sees this priority or target, and it is not a promise to them.",1,,pcc.adm.pri.internal,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-437,Duplicate charge,1,,pcc.adm.pri.duplicate_charge,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-438,Possibly unauthorised charge,1,,pcc.adm.pri.unauthorised_charge,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-439,"Paid, not applied",1,,pcc.adm.pri.paid_not_applied,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-440,set by FitFlex,1,,pcc.adm.pri.source.staff,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-441,suggested by the category,1,,pcc.adm.pri.source.category,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-442,default,1,,pcc.adm.pri.source.default,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-443,Priority,1,,pcc.adm.pri.label,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-444,Why (kept in the history),1,,pcc.adm.pri.reason,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-445,Change priority,1,,pcc.adm.pri.set,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-446,Priority changed. The history keeps the earlier one.,1,,pcc.adm.pri.saved,"Finance: partner enquiries, internal priority (staff only)",,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-447,Choose one of the listed priorities.,1,,pcc.err.invalid_priority,Refusal message,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-448,Tax filing missing,1,,pcc.sadm.filter.needs_filing,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-449,File the tax configuration request,1,,pcc.sadm.file,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-450,Filed. A tax configuration request is waiting for a second person.,1,,pcc.sadm.filed,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-451,Already filed. Nothing new was created.,1,,pcc.sadm.alreadyFiled,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-452,This tax configuration already applies to the account.,1,,pcc.sadm.alreadyApplies,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-453,There is nothing to file for these details.,1,,pcc.sadm.nothingToFile,Finance: billing details review / tax filing,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval
+SW-PCC-454,This owner is not the designated billing owner of their gym(s). FitFlex must record the billing owner before these details can be approved. Nothing was changed.,1,,pcc.err.billing_authority_required,Refusal message,,,[PROPOSAL NEEDED — native reviewer],,Not reviewed — pending native approval

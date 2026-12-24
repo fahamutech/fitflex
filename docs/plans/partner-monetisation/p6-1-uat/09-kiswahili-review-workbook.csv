@@ -667,7 +667,7 @@ pcc.bill.operator,portal,Network,[PROPOSAL NEEDED — native reviewer],Billing t
 pcc.bill.send,portal,Send payment prompt,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 26 characters (layout),,Not reviewed
 pcc.bill.pushOff,portal,"Mobile-money prompts are not available right now. Use ""I have already paid"".",[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 106 characters (layout),,Not reviewed
 pcc.bill.sandbox,portal,AzamPay SANDBOX: no real money moves.,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 51 characters (layout),,Not reviewed
-pcc.bill.manual.amount,portal,Amount you paid (TZS),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 29 characters (layout),,Not reviewed
+pcc.bill.manual.amount,portal,Amount you paid (TSh),[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 29 characters (layout),,Not reviewed
 pcc.bill.manual.method,portal,How you paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 16 characters (layout),,Not reviewed
 pcc.bill.manual.reference,portal,Payment reference,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 23 characters (layout),,Not reviewed
 pcc.bill.manual.paidOn,portal,Date paid,[PROPOSAL NEEDED — native reviewer],Billing tab,aim for at most 12 characters (layout),,Not reviewed
@@ -866,3 +866,57 @@ pcc.sadm.readOnly,portal,You can read billing details. Reviewing needs the partn
 pcc.sadm.submitted,portal,Sent,[PROPOSAL NEEDED — native reviewer],Finance: billing details review,aim for at most 12 characters (layout),,Not reviewed
 pcc.err.setup_not_under_review,portal,This was already reviewed.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 36 characters (layout),,Not reviewed
 pcc.err.reviewer_must_differ,portal,Someone else must review details you sent yourself.,[PROPOSAL NEEDED — native reviewer],Error / refusal message,aim for at most 71 characters (layout),,Not reviewed
+pcc.ao.usageOnlyBadge,mobile,Usage pack: used only at the gyms you are billing owner for,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.accountWideBadge,mobile,Account-wide: applies to every gym on this account,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.needsAllGyms,mobile,Needs you to be the billing owner of every gym on this account,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeTitle,mobile,Where usage packs apply,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeIntro,mobile,"You are the billing owner of some of your gyms, not all. You can buy prepaid usage packs: they are used only at the gyms listed under \""Used at\"". Plans and account-wide add-ons need a billing owner for every gym; FitFlex records that decision.",[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeEligible,mobile,Used at,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeExcluded,mobile,Not covered,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeReason.billing_owner_not_designated,mobile,no billing owner decided yet,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeReason.billed_to_another_owner,mobile,billed to another owner,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeConfirm,mobile,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),keep placeholders {excluded} {gyms},,Not reviewed
+pcc.ao.scopeNone,mobile,none,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.unnamedGym,mobile,a gym,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.usageOnlyBadge,portal,Usage pack: used only at the gyms you are billing owner for,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.accountWideBadge,portal,Account-wide: applies to every gym on this account,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.needsAllGyms,portal,Needs you to be the billing owner of every gym on this account,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeTitle,portal,Where usage packs apply,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeIntro,portal,"You are the billing owner of some of your gyms, not all. You can buy prepaid usage packs: they are used only at the gyms listed under ""Used at"". Plans and account-wide add-ons need a billing owner for every gym; FitFlex records that decision.",[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeEligible,portal,Used at,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeExcluded,portal,Not covered,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeReason.billing_owner_not_designated,portal,no billing owner decided yet,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeReason.billed_to_another_owner,portal,billed to another owner,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.scopeConfirm,portal,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),keep placeholders {excluded} {gyms},,Not reviewed
+pcc.ao.scopeNone,portal,none,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.ao.unnamedGym,portal,a gym,[PROPOSAL NEEDED — native reviewer],Add-ons: usage-pack scope (OD-1),,,Not reviewed
+pcc.adm.target,portal,Internal target,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.due,portal,due {date},[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",keep placeholders {date},,Not reviewed
+pcc.adm.target.default,portal,standard target,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.days,portal,{n} working day(s),[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",keep placeholders {n},,Not reviewed
+pcc.adm.target.hours,portal,{n} hour(s),[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",keep placeholders {n},,Not reviewed
+pcc.adm.target.due_state,portal,Due,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.overdue,portal,Overdue,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.met,portal,Answered in time,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.missed,portal,Answered late,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.target.closed_without_reply,portal,Closed without a reply,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.internal,portal,"Internal to FitFlex: the partner never sees this priority or target, and it is not a promise to them.",[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.standard,portal,Standard,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.duplicate_charge,portal,Duplicate charge,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.unauthorised_charge,portal,Possibly unauthorised charge,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.paid_not_applied,portal,"Paid, not applied",[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.source.staff,portal,set by FitFlex,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.source.category,portal,suggested by the category,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.source.default,portal,default,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.label,portal,Priority,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.reason,portal,Why (kept in the history),[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.set,portal,Change priority,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.adm.pri.saved,portal,Priority changed. The history keeps the earlier one.,[PROPOSAL NEEDED — native reviewer],"Finance: partner enquiries, internal priority (staff only)",,,Not reviewed
+pcc.err.invalid_priority,portal,Choose one of the listed priorities.,[PROPOSAL NEEDED — native reviewer],Refusal message,,,Not reviewed
+pcc.sadm.filter.needs_filing,portal,Tax filing missing,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.sadm.file,portal,File the tax configuration request,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.sadm.filed,portal,Filed. A tax configuration request is waiting for a second person.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.sadm.alreadyFiled,portal,Already filed. Nothing new was created.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.sadm.alreadyApplies,portal,This tax configuration already applies to the account.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.sadm.nothingToFile,portal,There is nothing to file for these details.,[PROPOSAL NEEDED — native reviewer],Finance: billing details review / tax filing,,,Not reviewed
+pcc.err.billing_authority_required,portal,This owner is not the designated billing owner of their gym(s). FitFlex must record the billing owner before these details can be approved. Nothing was changed.,[PROPOSAL NEEDED — native reviewer],Refusal message,,,Not reviewed
