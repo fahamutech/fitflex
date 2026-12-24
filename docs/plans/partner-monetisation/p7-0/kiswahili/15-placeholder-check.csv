@@ -89,3 +89,8 @@ pcc.help.sent,portal,Sent. Your reference is {ref}.,{ref},42,30,portal sw table 
 pcc.terms.trial,portal,"Free trial: {days} days, once per account.",{days},58,42,portal sw table = English (placeholders identical by construction),ok
 pcc.terms.due,portal,Invoices are due {days} days after they are issued.,{days},71,51,portal sw table = English (placeholders identical by construction),ok
 pcc.terms.grace,portal,If a payment is late you keep access for {days} more days.,{days},81,58,portal sw table = English (placeholders identical by construction),ok
+pcc.ao.scopeConfirm,mobile,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",{excluded} {gyms},,144,placeholders match,ok
+pcc.ao.scopeConfirm,portal,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",{excluded} {gyms},,144,portal sw table = English (placeholders identical by construction),ok
+pcc.adm.target.due,portal,due {date},{date},,10,portal sw table = English (placeholders identical by construction),ok
+pcc.adm.target.days,portal,{n} working day(s),{n},,18,portal sw table = English (placeholders identical by construction),ok
+pcc.adm.target.hours,portal,{n} hour(s),{n},,11,portal sw table = English (placeholders identical by construction),ok
