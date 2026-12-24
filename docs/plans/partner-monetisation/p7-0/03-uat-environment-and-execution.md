@@ -27,7 +27,7 @@ Runbook: `../p6-1-uat/00-strategy-and-runbook.md`; personas `../p6-1-uat/03-pers
 That stack is not the partner stack. P7.0 adds `UAT_PARTNER_COMMERCIAL=true` to `uat.env`. It turns on the runbook switch list in the backend and the partner screens in the UAT portal build, and never the money switches; health checks both.
 
 Operator steps for device UAT:
-1. `FITFLEX_UAT_INSTANCE=p70 FITFLEX_UAT_PORT_BASE=4330 node scripts/uat/uat.mjs setup --portal-repo=<portal RC worktree>`.
+1. `FITFLEX_UAT_INSTANCE=p70 FITFLEX_UAT_PORT_BASE=4350 node scripts/uat/uat.mjs setup --portal-repo=<portal RC worktree>`.
 2. Add `UAT_PARTNER_COMMERCIAL=true` to `~/.fitflex-uat-p70/uat.env`.
 3. Seed with `partner-commercial-uat.mjs` against that instance's database, using its own signing secret.
 4. Run `start`, then `health`; every line must pass.
