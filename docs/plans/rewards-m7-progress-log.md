@@ -214,3 +214,32 @@ New observations M75-D5..D8 are in the M7-6 defect register.
 - portal#377 picked up a comment-only conflict when another session's work reached portal RC; release-candidate was merged into the branch (5ecf95f) and pushed; the e2e suite was not re-run locally after that merge (remote CI re-runs it).
 - **Stopped for founder review.** Nothing merged, nothing on main, no deployment, no production switch touched.
 
+
+---
+
+# Round: M7-5 conditional acceptance, defect closure, M7-6 execution and M8 discovery (brief of 2026-12-24)
+
+Decisions D-R129..D-R140 recorded in `docs/decisions/rewards-decision-register.md`.
+
+## Checkpoint 15 — 2026-12-24 — repository and storage review (D-R138)
+
+- Heads read fresh (not assumed): functions RC 7271dbc, portal RC 02e1881, mobile RC 868e24b, parent RC 650647c. functions#494 0a32f03 green; functions#497 63274da conflicting with RC (another work package added a UAT profile); portal#377 5ecf95f (one unrelated CI job failed, re-run green); mobile#375–#380 open and green.
+- Storage: 7.9 GB free at the start. Removed only this workstream's inactive, regenerable outputs (dependency folders and build outputs of finished Rewards worktrees): about 13 GB free afterwards. Nothing of another session, no database, no simulator device, no evidence removed. Larger shared candidates were itemised for separate approval and left alone.
+
+## Checkpoint 16 — 2026-12-24 — defect correction (Part B)
+
+| Decision | Defect | Backend | Portal | App |
+|---|---|---|---|---|
+| D-R129 | M75-D5 | new contract + migration (category, partner-facing explanation, ≥1 required change, legacy classification) — NEW PR, stays open | screens + browser tests — NEW PR, stays open | display in a NEW PR, stays open |
+| D-R130 | M75-D6 | already authoritative (unchanged) | n/a | redeem gate, in the M7-5 stack |
+| D-R131 | M75-D4 | `primaryStatus`, `restrictions`, `operations` (in the new contract PR) | one primary status, works with and without the new fields | one primary status (owner screens and member card), in the M7-5 stack |
+| D-R132 | M75-D8 | `terminationReview`, and the review category no longer reaches the gym in notices or history (in the new contract PR) | neutral review note | shown when the server says a review is open |
+| D-R133 | M75-D7 | overview rows carry `terminated`, `outstandingCommitments` | fixed | fixed, in the M7-5 stack |
+| D-R134 | M75-D1 | n/a | label map + fallback | label map + fallbacks, in the M7-5 stack |
+
+Found while fixing: the `termination_under_review` notice and the partner history carried the internal termination category to the gym. Removed in the new backend contract PR.
+
+## Checkpoint 17 — 2026-12-24 — merges into release-candidate (Part C)
+
+- **functions#494 MERGED**: verified on RC 7271dbc + #494 (all 363 Rewards specs, including the permission matrix: owner, manage-only, redeem-only, both, neither, revoked, former staff, another gym). Ordinary merge commit `5016d7b1403716787c24c0c5052770cbb5a4b603`, pinned to head 0a32f03. The merged tree is byte-identical to the verified local merge.
+- **functions#497**: conflict resolved in `scripts/uat/uat.mjs` by keeping both the Rewards campaign profile and the other work package's partner commercial block (branch head ad2991d). Against RC the branch still changes only its own four files. UAT operator, database guard, health proof, HTTPS gateway, instances and sign-in specs: 74 passed on RC 5016d7b + #497.
