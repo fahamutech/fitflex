@@ -11,5 +11,6 @@ Authorised by the owner's "P7.0 Engineering Acceptance, Final Closure and UAT En
 | `14-ownership-assessment-authorisation.md` | §13 checklist and approval record |
 | `15-external-packs-a-f.md` | §14 six packs |
 | `16-readiness-matrix.md` | §15 manual payment pilot; updated P7 readiness matrix |
+| `17-operator-setup-checklist.md` | Final acceptance §7: the one operator checklist, A (Claude, local) · B (GitHub) · C (Firebase) · D (Apple) · E (devices and testers) |
 
 Code changes (OD-1 UI, L-1/L-2/L-3, response allow-lists, D-P70-01, TZS label, support targets) are in narrow release-candidate PRs listed in the closure report. They are **not merged** until review and merge authorisation.
