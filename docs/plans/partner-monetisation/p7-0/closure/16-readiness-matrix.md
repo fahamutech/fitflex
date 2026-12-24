@@ -22,7 +22,7 @@
 | Android UAT APK | Workflow ready | — | Secret, variables, branch (doc 11 §3) | P7.3 |
 | iOS UAT | Script ready; D-P70-01 fixed | Full plist validation; safe stop in app | App ID, devices, profile, plist (doc 11 §4) | P7.3 |
 | Human UAT | 0 cases run | 7 P7.0 cases added | Testers, devices | P7.3 |
-| Kiswahili | Pack ready | TZS fixed; new keys are placeholders | Native reviewer (E-20) | P7.3 (Swahili partners) |
+| Kiswahili / currency | Pack ready | New keys are placeholders; currency TZS vs TSh (D-8) needs an owner decision (doc 12 §4) | Native reviewer (E-20); currency decision | P7.3 (Swahili partners) |
 | Observation | Built, dormant | Checklist (doc 13) | E-12, E-14, E-17, privacy, retention, roles | P7.1 |
 | Ownership assessment | Procedure ready | Approval record and checklist (doc 14) | Data-owner authorisation | P7.4 for affected gyms |
 | Legal, tax, provider | Packs ready (doc 15) | — | E-01..E-10 | P7.3/P7.4 |

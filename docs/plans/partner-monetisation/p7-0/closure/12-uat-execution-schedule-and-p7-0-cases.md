@@ -37,11 +37,20 @@ Each session starts with `uat.mjs links --session-starting` and ends with `uat.m
 | TC-P70-04 | L-2 | 1 + 16/17 | portal | Finance ends 1's designation while 1 has the plan preview open; 1 confirms | Refused ("billing owner not designated"); nothing bought | backend spec L-2 (lock race) | No |
 | TC-P70-05 | L-3 | 16 (without commercial maker) approves a setup with a requested jurisdiction; 18 files it | portal | Revenue → Billing details → Tax filing missing → File | One request filed; repeating says "Already filed"; the invoice tax already issued is unchanged | backend spec L-3 (repeat, concurrent, linked) | No |
 | TC-P70-06 | §6 targets | 13 (open payment enquiry); 18 | portal | Revenue → Partner enquiries | Target shown ("Paid, not applied", suggested by the category); 18 sets "Duplicate charge" with a reason; the partner's thread shows none of it | backend spec §6; portal e2e | No |
-| TC-P70-07 | TZS label | 11 | mobile | Pay → "I have paid" | The amount field says "(TZS)" | mobile i18n | Device |
+| TC-P70-07 | Currency label | 11 | portal + mobile | Pay → "I have paid" | The amount label matches the owner's currency decision on both surfaces | — (decision pending) | Device |
 
 ## 4. Localisation (§11)
 
-- **Done:** mobile `pcc.bill.manual.amount` now reads "Amount you paid (TZS)". Its Swahili entry stays a `[SW-PENDING]` placeholder. Currency is TZS everywhere in the partner centre (portal `tzs()` prints `TZS`).
+- **Currency: owner decision needed (not changed).** §11 says "standardize currency presentation on TZS across mobile and portal". This conflicts with owner decision **D-8 (19 Oct 2026)**: money is displayed as "TSh" in English and Swahili, and "TZS" is only the ISO code. A mobile test enforces D-8.
+  - Only the portal partner centre already shows "TZS".
+  - Elsewhere the mobile app has about 80 "TSh" strings in 17 files (members, vendors, events, partner centre) and about 45 test files.
+  - The portal has "TSh" in B2B, events and other screens.
+  - Changing the one partner label alone would show "TSh 5,900" beside "(TZS)" on the same screen, so it was not changed.
+
+  Options for the owner:
+  - **(a)** TZS everywhere in both apps (reverses D-8; one mechanical change per app with tests);
+  - **(b)** TZS in the partner commercial centre only (the app formats partner amounts as TZS);
+  - **(c)** keep TSh (D-8) and change the portal partner centre to TSh.
 - **New strings in the closure:**
   - mobile: 12 OD-1 keys, as `[SW-PENDING]` placeholders;
   - portal: OD-1, §6 and L-1/L-3 keys, as sw = en under `[SW-PENDING-NATIVE-REVIEW]`.
