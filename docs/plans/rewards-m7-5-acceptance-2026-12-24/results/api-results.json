@@ -1,0 +1,378 @@
+{
+ "run": "a5fe2b",
+ "gym": "gym_m75a5fe2b_8bbceb",
+ "campaign": "lcp_303fe921d8454e78",
+ "results": [
+  {
+   "test": 1,
+   "title": "Manager creates campaign on mobile",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "create": 201,
+    "status": "draft",
+    "managerCannotSubmit": "403 owner_required"
+   }
+  },
+  {
+   "test": 2,
+   "title": "Owner receives it on the portal",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "handover": 201,
+    "ownerSeesHandover": 200,
+    "handoverState": "ready",
+    "preparedBy": "Baraka Manager (acc)",
+    "ownerNotices": [
+     "handover_ready"
+    ]
+   }
+  },
+  {
+   "test": 3,
+   "title": "Owner returns it",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "return": "200",
+    "managerSees": "returned",
+    "reasonShown": true
+   }
+  },
+  {
+   "test": 4,
+   "title": "Manager corrects on mobile",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "edit": "200",
+    "handoverAgain": "201"
+   }
+  },
+  {
+   "test": 5,
+   "title": "Owner submits on mobile",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "submit": "200",
+    "status": "pending_approval"
+   }
+  },
+  {
+   "test": 6,
+   "title": "FitFlex rejects",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "reject": "200",
+    "status": "draft",
+    "reasonVisibleToOwner": true
+   }
+  },
+  {
+   "test": 7,
+   "title": "Owner corrects and resubmits",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "correct": "200",
+    "resubmit": "200",
+    "status": "pending_approval"
+   }
+  },
+  {
+   "test": 8,
+   "title": "Same eligible reviewer approves",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "approve": "200",
+    "status": "scheduled"
+   }
+  },
+  {
+   "test": 9,
+   "title": "Campaign activates",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "before": "scheduled",
+    "lifecycleRun": 200,
+    "after": "active"
+   }
+  },
+  {
+   "test": 10,
+   "title": "Direct member joins through the app",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "listed": true,
+    "join": "201",
+    "cards": 1
+   }
+  },
+  {
+   "test": 11,
+   "title": "Historical Pass visitor joins",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "eligibility": "eligible",
+    "join": "201"
+   }
+  },
+  {
+   "test": 12,
+   "title": "Expired Pass visitor qualifies from historical visits",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "join": "201",
+    "activeSubscription": false
+   }
+  },
+  {
+   "test": 13,
+   "title": "Insufficient visits produce a clear explanation",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "join": "409 visits_required",
+    "eligibility": "visits_required"
+   }
+  },
+  {
+   "test": 14,
+   "title": "Welcome credits appear correctly",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "memberWithOneEarlierVisit": 1,
+    "memberWithNoEarlierVisit": 0,
+    "cardShows": 1,
+    "approvedCap": 1
+   }
+  },
+  {
+   "test": 15,
+   "title": "Rejoining awards no duplicate credits",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "withdraw": "200",
+    "rejoin": "201",
+    "welcomeCreditEntriesEver": 1
+   }
+  },
+  {
+   "test": 16,
+   "title": "Existing members retain original terms after revision",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "revise": 201,
+    "submit": 200,
+    "approve": "200",
+    "existingMemberTarget": 3,
+    "currentTarget": 4,
+    "memberCardTarget": 3
+   }
+  },
+  {
+   "test": 17,
+   "title": "Inventory warnings appear consistently",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "committed": 4,
+    "total": 5,
+    "ownerSees": "low",
+    "managerSees": "low"
+   }
+  },
+  {
+   "test": 18,
+   "title": "Inventory increase requires commercial review",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "managerTries": "403 owner_required",
+    "ownerLargeIncrease": "409 pass_exposure_review_required",
+    "previewSaysReview": true
+   }
+  },
+  {
+   "test": 19,
+   "title": "Manager pauses campaign",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "pause": "200",
+    "status": "paused"
+   }
+  },
+  {
+   "test": 20,
+   "title": "Owner receives the action item",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "ownerNoticeKinds": [
+     "manager_pause",
+     "manager_pause",
+     "handover_ready",
+     "handover_ready"
+    ],
+    "pauseNotice": {
+     "kind": "manager_pause",
+     "read": false,
+     "actionRequired": true
+    }
+   }
+  },
+  {
+   "test": 21,
+   "title": "Owner resumes",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "resume": "200",
+    "status": "active"
+   }
+  },
+  {
+   "test": 22,
+   "title": "Enrolment closes",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "managerTries": "403 owner_required",
+    "ownerCloses": "200",
+    "memberCardSituation": "enrolment_closed"
+   }
+  },
+  {
+   "test": 24,
+   "title": "New enrolment is refused",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "join": "409 enrolment_closed",
+    "campaignPage": {
+     "status": 200,
+     "enrolmentClosed": true,
+     "situation": "enrolment_closed"
+    }
+   }
+  },
+  {
+   "test": 26,
+   "title": "Independent emergency termination",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "propose": "200",
+    "proposerApproves": "403 second_approver_required",
+    "secondAdministrator": "200",
+    "memberSawWhileUnderReview": "termination_under_review",
+    "memberSeesAfter": "terminated"
+   }
+  },
+  {
+   "test": 28,
+   "title": "Separate staff permissions are enforced",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "manageOnlyRedeems": "403 acl_forbidden",
+    "redeemOnlyManages": "403 acl_forbidden",
+    "manageOnlyManages": 200,
+    "redeemOnlyRedeems": "422 invalid_code"
+   }
+  },
+  {
+   "test": 29,
+   "title": "Permission revocation takes effect immediately",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "before": 200,
+    "ownerRevokes": "200",
+    "sameSessionAfter": "403 acl_forbidden"
+   }
+  },
+  {
+   "test": 30,
+   "title": "Notice read status remains recipient-specific",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "sharedNotice": "manager_pause",
+    "ownerAfterReading": true,
+    "coOwnerAfterOwnerRead": false,
+    "coOwnerUnreadCount": "4 -> 4",
+    "managerNoticeCount": 1
+   }
+  },
+  {
+   "test": 31,
+   "title": "Concurrent operations are handled correctly",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "owner": "200 ok",
+    "manager": "409 version_conflict",
+    "succeeded": 1
+   }
+  },
+  {
+   "test": 32,
+   "title": "All relevant feature switches can be disabled safely",
+   "category": "API test",
+   "ok": true,
+   "detail": {
+    "LOYALTY_CAMPAIGNS /owner/loyalty/gyms/:gym/campaigns": {
+     "on": 200,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY_CAMPAIGNS /admin/loyalty/campaigns": {
+     "on": 200,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY_ENROLMENT /me/loyalty/campaigns": {
+     "on": 200,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY_REDEEM /owner/loyalty/gyms/:gym/redemptions/validate": {
+     "on": 422,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY /me/loyalty/cards": {
+     "on": 200,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY /owner/loyalty/gyms/:gym/campaigns": {
+     "on": 200,
+     "off": "404 feature_disabled"
+    },
+    "LOYALTY_LIFECYCLE /admin/loyalty/lifecycle/run": {
+     "on": "not called",
+     "off": "409 lifecycle_disabled"
+    }
+   }
+  },
+  {
+   "test": 33,
+   "title": "Financial records remain unchanged",
+   "category": "Service test (database fingerprint around the API run)",
+   "ok": true,
+   "detail": {
+    "tablesChecked": 43,
+    "changed": []
+   }
+  }
+ ]
+}

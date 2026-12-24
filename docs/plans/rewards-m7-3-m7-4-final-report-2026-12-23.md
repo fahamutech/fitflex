@@ -197,7 +197,7 @@ server refuses anyway.
 | 1–4 | Manager prepares, owner returns, manager corrects and hands over, owner submits | **UI** (loyalty-campaigns.spec, owner and manager) |
 | 5–7 | Reviewer rejects with required changes, owner corrects, eligible reviewer approves | **UI** (M7-2 approval tracking + M7-4 reject/approve) |
 | 8 | Campaign becomes active on its start | **Service** (lifecycle run) |
-| 9 | Direct member joins | **Service** (no member screens before M7-5) |
+| 9 | Direct member joins | **Service** (run at service level in that round; the member join screens have existed in the app since M5 — corrected 2026-12-24, D-R121) |
 | 10 | Pass-history member joins; 1-visit member refused (`visits_required`) | **Service** |
 | 11 | Welcome credits applied, capped (2 of target 4) | **Service** |
 | 12 | Revision protects existing members (4 vs 5) | **Service** + **UI** comparison (#372/#374) |
