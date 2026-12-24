@@ -116,6 +116,10 @@ Severity: Critical (money, data, privacy, wrong reward), High (journey blocked),
 | M75-D2 | 2026-12-24 | mobile CI | First M7-5A/B pushes failed the repository rule "no string shows TZS" (app says TSh) | Medium | fixed in the M7-5 stack before review |
 | M75-D3 | 2026-12-24 | portal RC e2e | A campaign assertion still expected the pre-F-1 answer | Low | fixed in portal#377 |
 | M75-D4 | 2026-12-24 | member app | Gym pause and FitFlex hold can both show a note on the same card (two messages) | Low | open; wording review at M7-6 |
+| M75-D5 | 2026-12-24 | API + portal + app | FitFlex can reject with a free-text reason and no structured required change; that reason is not shown to the partner anywhere | Medium | open; founder decision (show the reason, or make a required change mandatory) |
+| M75-D6 | 2026-12-24 | app, redeem screen | Manage-only staff can open the redeem screen by direct address (no menu entry); every redeem action is refused by the server | Low | open |
+| M75-D7 | 2026-12-24 | app, owner campaign screen + dashboard | After FitFlex ends a campaign: "Ending" and "Ended" shown together; listed under "Current campaigns"; "1 members" | Low | open; wording |
+| M75-D8 | 2026-12-24 | app, owner campaign screen | Termination under review: the member is told, the owner's screen shows nothing | Decision | open; founder decision |
 
 ## 7. Regression suite
 
