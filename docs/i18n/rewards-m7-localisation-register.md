@@ -110,3 +110,11 @@ placeholder, `undefined`, `NaN` or `[SW-PENDING]` on any screen, English and Swa
 | portal#374 (M7-4) | `i18n-loyalty-admin-campaigns.ts` | `ac.*` — 233 (objective labels reuse `pc.obj.*`) | FitFlex admin queue, comparison (D-R116), hold kinds, termination with independent approval. Staff-facing; "FitFlex" stays untranslated |
 
 Known pre-existing defect (not from these PRs): the Swahili development-environment banner shows "[SW pending review]" twice.
+
+## M7-5 mobile (2026-12-24, PRs open: fitflex-mobile#375–#380)
+
+- `lib/shared/rewards/partner_campaign_strings.dart` is **generated** from the portal's campaign strings by `tool/rewards/gen_campaign_strings.cjs` (same English and draft Swahili as the portal; "TZS" becomes "TSh" in the app). Do not hand-edit; change the portal source and regenerate.
+- App-only keys are under `pcm.*` (navigation, wizard chrome, permission and notice wording that the portal does not have), English and draft Swahili together.
+- M7-5F member lifecycle lines (enrolment closed, paused, FitFlex review, ended by FitFlex, original-terms protection) are in the member Rewards strings, draft Swahili.
+- All Swahili is DRAFT pending native review; no placeholder text is shown on screen. Screens for the reviewer: `docs/plans/rewards-m7-5-acceptance-2026-12-24/mobile/*-sw-*`.
+

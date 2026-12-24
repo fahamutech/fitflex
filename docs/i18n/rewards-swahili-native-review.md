@@ -25,6 +25,7 @@ On 2026-12-21 the founder asked for complete Swahili drafts (instruction A3). Th
 - "FitFlex Pass" stays untranslated, as a brand name.
 - M6c: "msimbo wa zawadi" (reward code), "Zawadi imethibitishwa" (reward confirmed), "Umerudishiwa" (given back to you), "Ripoti tatizo" (report a problem). Please check the countdown and code-ended wording carefully: members read it at the counter.
 - M7-2: "kampeni" (campaign), "rasimu" (draft), "mmiliki" (owner), "msimamizi" (manager), "wageni wa FitFlex Pass" (FitFlex Pass visitors), "mihuri ya kukaribisha" (welcome stamps), "Panga gharama yako" (plan your cost). Please check the cost-planner note: it must say clearly that this is not a FitFlex charge.
+- M7-5 (app): campaign management reuses the portal wording; new app lines: "Hatua 1 kati ya 6" (step 1 of 6), "Anza mwanzo" (start from scratch), "Inafungwa" (closing), "Kampeni hii ilisitishwa na FitFlex" (this campaign was ended by FitFlex), "Ulijiunga kwa masharti haya" (you joined under these terms). Please check the ended/paused/closed wording carefully: members read it when something has gone wrong.
 - Existing app lines carry `// TODO(sw-review)`. Keep the marker until each line is reviewed.
 
 **After review:** record the reviewer and date in this table, remove the TODO markers, and change the file headers from DRAFT to reviewed.
