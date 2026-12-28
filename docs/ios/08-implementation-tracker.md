@@ -98,9 +98,9 @@ Open:
 
 | Item | Effect | Next |
 |---|---|---|
-| No client passes campaign data into the app (TestFlight and App Store cannot; Android does not read the Play referrer yet) | Campaign rows show visits and taps, never registrations | Build the Android referrer reader |
-| Website counts a visit under partner and code together; the app sends only the code | Partner rows join only for links with a code and no partner name | Align the two; until then use code-only links |
-| `lead_submitted` is never sent | "Leads" from the web is always 0 | Send it from the partner form, or drop the column |
+| Campaign data into the app | Built for Android behind `ACQUISITION_INSTALL_REFERRER` (off): mobile `6ffaf6c`. iPhone cannot carry it (TestFlight and the App Store pass nothing). One record per account, first write wins, so a member with saved link codes is not asked "How did you hear" | Play data-safety form and privacy wording before switching on; prove on a real phone through a Play track |
+| Partner rows | Fixed: rows are keyed on the code when there is one, else the partner name (functions `5dd6096`). The same code under two names shows no name | Give every partner link a code, and tell people to type that code |
+| `lead_submitted` | Fixed: an accepted SMS-link form on `/join` is counted once per visit (website `e2d066c`) | — |
 | `ANDROID_APP_ID` / `IOS_APP_STORE_ID` can be changed on the backend only; website and portal pin the values | Changing the env alone would make `/join` refuse the links | Documented in `ACQUISITION_GATEWAY.md`; leave defaults |
 | No report control for the buyer side of shop conversations, and none for gym owners | Narrower than the backend allows | Decide with D-IOS-25 |
 | Maintenance and iPhone notes fall back to English for Swahili visitors when the Swahili field is empty | English text on the Swahili page | Decide: require both, or keep the fallback |
@@ -108,7 +108,9 @@ Open:
 | Cross-product Swahili terms (mobile money, trainer, renew, app, check-in) | Inconsistent between app, portal and website | Settle before native review |
 | Backend ops strings (job titles, TestFlight expiry exception titles) are English only | Staff-facing only | Follow existing ops convention unless told otherwise |
 
-Switch order that avoids a broken state: backend deployed and migrated first; then `ACQUISITION_GATEWAY` on and check `GET /public/app-distribution` serves the Play link; then the portal flag; then the website merge; mobile `ACQUISITION_SOURCE_PROMPT` and `UGC_REPORTS` only in a build released after the matching backend flag (`ACQUISITION_GATEWAY`, `UGC_REPORTS_EXTENDED`) is on. Each step needs the owner's go-ahead.
+`release-candidate` moved again on the evening of 28 Dec (AI Assistant 3A and 3B.1, gym directory, design changes) and was merged into the functions, portal and mobile branches; the website branch took `main`. CI is green on all four heads after the merges.
+
+Switch order that avoids a broken state: backend deployed and migrated first; then `ACQUISITION_GATEWAY` on and check `GET /public/app-distribution` serves the Play link; then the portal flag; then the website merge; mobile `ACQUISITION_SOURCE_PROMPT` and `UGC_REPORTS` and `ACQUISITION_INSTALL_REFERRER` only in a build released after the matching backend flag (`ACQUISITION_GATEWAY`, `UGC_REPORTS_EXTENDED`) is on. Each step needs the owner's go-ahead.
 
 ### Branches and `release-candidate`
 
