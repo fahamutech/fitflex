@@ -8,10 +8,10 @@ All are drafts. None is approved, merged, deployed or activated. Nothing here is
 
 | Repo | PR | Into | Commit | What | Implemented | Tested | Approved | Merged | Deployed | Activated |
 |---|---|---|---|---|---|---|---|---|---|---|
-| fitflex-functions | [#516](https://github.com/fahamutech/fitflex-functions/pull/516) | `release-candidate` | `b6f444e` | Distribution config, `/join` events, self-reported source, growth report, expiry alert job | Yes | Yes (see §2) | No | No | No | No (`ACQUISITION_GATEWAY` off) |
-| fitflex-portal | [#393](https://github.com/fahamutech/fitflex-portal/pull/393) | `release-candidate` | `0311ea8` | `/admin/growth`: overview, campaigns, partners, distribution management | Yes | Yes | No | No | No | No (`NEXT_PUBLIC_ACQUISITION_GATEWAY` off) |
-| fitflex-mobile | [#388](https://github.com/fahamutech/fitflex-mobile/pull/388) | `release-candidate` | `461f7e0` | Optional "How did you hear of us" sheet; iPhone wording fix (C-10) | Yes | Yes (CI only) | No | No | No | No (`ACQUISITION_SOURCE_PROMPT` off; the wording fix has no switch) |
-| fitflex-website | [#19](https://github.com/nassabuba/fitflex-website/pull/19) | `main` (its production branch; the repo has no release-candidate) | `a1284c3` | `/join` page, link checks, QR, tracking client | Yes | Yes | No | No | No | No (iOS channel `none`; no TestFlight link set) |
+| fitflex-functions | [#516](https://github.com/fahamutech/fitflex-functions/pull/516) | `release-candidate` | `b6f444e` and later (see PR) | Distribution config, `/join` events, self-reported source, growth report, expiry alert job | Yes | Yes (see §2) | No | No | No | No (`ACQUISITION_GATEWAY` off) |
+| fitflex-portal | [#393](https://github.com/fahamutech/fitflex-portal/pull/393) | `release-candidate` | `0311ea8` and later (see PR) | `/admin/growth`: overview, campaigns, partners, distribution management | Yes | Yes | No | No | No | No (`NEXT_PUBLIC_ACQUISITION_GATEWAY` off) |
+| fitflex-mobile | [#388](https://github.com/fahamutech/fitflex-mobile/pull/388) | `release-candidate` | `461f7e0` and later (see PR) | Optional "How did you hear of us" sheet; iPhone wording fix (C-10) | Yes | Yes (CI only) | No | No | No | No (`ACQUISITION_SOURCE_PROMPT` off; the wording fix has no switch) |
+| fitflex-website | [#19](https://github.com/nassabuba/fitflex-website/pull/19) | `main` (its production branch; the repo has no release-candidate) | `a1284c3`, `52fafb3` | `/join` page, link checks, QR, tracking client | Yes | Yes | No | No | No | No (iOS channel `none`; no TestFlight link set) |
 | fitflex (parent) | [#230](https://github.com/fahamutech/fitflex/pull/230) | `release-candidate` | n/a | This directory | Yes | n/a | No | No | n/a | n/a |
 
 Merging the website PR publishes `/join`, because Cloudflare Pages builds from `main`. That merge is part of gate G1 in [09](09-owner-decision-register.md).
@@ -66,8 +66,22 @@ Choices the backend made that the documents should be read with:
 
 | ID | Item | State |
 |---|---|---|
-| R1 | iPhone wording that promised Android-only features (C-10) | Implemented and tested in mobile #388 |
-| R2–R14 | Reviewer accounts, test gyms, payment decision, privacy policy link, privacy manifest, deletion request path, reporting on reviews and threads, iOS offers toggle, motion purpose string, Swahili placeholders, single support contact, iPhone-only target, App Store Connect forms | Not started. Most wait on an owner decision in [09](09-owner-decision-register.md) |
+| R1 | iPhone wording that promised Android-only features (C-10) | Implemented and tested, mobile #388 |
+| R6 | App privacy manifest (C-05) | Implemented and tested in CI (Android build only), mobile #388. Xcode wiring unconfirmed |
+| R8 | Report on reviews and enquiry threads (C-07) | Implemented and tested, dormant: functions #516 (`UGC_REPORTS_EXTENDED`), portal #393, mobile #388 (`UGC_REPORTS`) |
+| R9 | Hide the offers switch on iPhone (C-08) | Implemented and tested, mobile #388 |
+| R10 | Remove the motion permission text (C-09) | Implemented and tested, mobile #388 |
+| R11 | Swahili placeholders (C-11) | 692 drafts implemented and tested, mobile #388. No native review |
+| R7 | In-app deletion request (C-06) | Planned only. Waits on D-IOS-17 to D-IOS-20 |
+| R2–R5, R12–R14 | Reviewer accounts, test gyms, payment decision, privacy policy, support contact, iPhone-only target, App Store Connect forms | Not started; owner decisions or actions |
+
+### Security and privacy review (28 Dec)
+
+A read-only review of the two backend commits found no blocker with the flags off and eleven items to fix before either is switched on. All eleven are fixed in functions #516; portal #393, mobile #388 and website #19 were brought in line (App Store link pinned to FitFlex's app id, thread messages visible to admins only while a report is open, product review restore, small counts withheld, events retention of 400 days). Open after the review: D-IOS-21 to D-IOS-23 in [09](09-owner-decision-register.md), and three deployment facts that cannot be read from the repos (proxy hop count, production `NODE_ENV`, whether migrations run before new code serves).
+
+### Branches and `release-candidate`
+
+`release-candidate` moved during the day. It was merged into the functions, portal and mobile branches on 28 Dec. All work for this initiative sits on one branch per repo, so each PR now carries more than one piece; the PR descriptions list them.
 
 Also not built: reading the Play install referrer in the Android app (the website already sends it), and the extra cohort metrics listed for later in [05](05-growth-dashboard-requirements.md).
 

@@ -40,22 +40,22 @@ Ship what a member in Dar es Salaam can do end to end today: sign up, find a par
 
 | # | Item | Finding | Repo | State |
 |---|---|---|---|---|
-| R1 | iPhone-neutral activity wording | C-10 | mobile | On branch, awaiting CI |
+| R1 | iPhone-neutral activity wording | C-10 | mobile | Implemented and tested (CI), mobile #388 |
 | R2 | Reviewer accounts and data | C-01 | backend data | Not started (owner) |
 | R3 | Test gyms out of the live list | C-02 | data | Not started (owner decision) |
 | R4 | Payment state decided and described | C-03 | — | Owner |
 | R5 | Policy published; link in app | C-04 | website, mobile | Blocked on counsel |
-| R6 | App privacy manifest | C-05 | mobile | Not started (needs a Mac build) |
-| R7 | Deletion request path for refused cases; staff | C-06 | backend, mobile | Not started; touches account logic, needs plan |
-| R8 | Report on reviews and enquiry threads | C-07 | mobile, backend | Not started |
-| R9 | Hide offers toggle on iOS | C-08 | mobile | Not started (small) |
-| R10 | Remove motion purpose string on iOS | C-09 | mobile | Not started (small; pinned test changes) |
-| R11 | Visible Swahili placeholders | C-11 | mobile | Not started |
+| R6 | App privacy manifest | C-05 | mobile | Implemented and tested (CI), mobile #388. **No iOS build made**: Xcode wiring unconfirmed until a Mac or CI iOS build |
+| R7 | Deletion request path for refused cases; staff | C-06 | backend, mobile | Planned, not started: waits on D-IOS-17 to D-IOS-20 |
+| R8 | Report on reviews and enquiry threads | C-07 | mobile, backend, portal | Implemented and tested, dormant (functions #516, portal #393, mobile #388). Not built: word filter, blocking a party, silencing a closed thread |
+| R9 | Hide offers toggle on iOS | C-08 | mobile | Implemented and tested (CI), mobile #388 |
+| R10 | Remove motion purpose string on iOS | C-09 | mobile | Implemented and tested (CI), mobile #388. Watch for ITMS-90683 on upload (the pedometer pod is still linked) |
+| R11 | Visible Swahili placeholders | C-11 | mobile | 692 drafts implemented and tested (CI), mobile #388 (owner instruction 28 Dec). **Not reviewed by a native speaker**; workbook `docs/swahili-review-2026-12-28.md` in the mobile repo |
 | R12 | One support contact everywhere | C-15 | all | Owner (D-IOS-05) |
 | R13 | iPhone-only target | C-12 | mobile | Owner (D-IOS-04) |
 | R14 | Privacy label, age rating, listing | C-31, C-32 | App Store Connect | Drafted in [13](13-app-store-submission-checklist.md) |
 
-R1 was done in this pass because it is text-only. R6, R9, R10 and R13 are small but were **not** done here: no Flutter or Xcode is available in this environment to build or test them, and `test/ios_store_readiness_test.dart` pins the affected files.
+Updated 2026-12-28 (second pass): R1, R6, R8, R9, R10 and R11 are on branches and pass CI. CI builds Android only; nothing here has been built or run for iOS. R13 waits on D-IOS-04.
 
 ## 4. Recommended build
 

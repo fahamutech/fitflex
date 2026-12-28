@@ -40,6 +40,15 @@ Decisions given in the brief apply as written. Open decisions list a recommendat
 | D-IOS-14 | Storefronts | Tanzania only / East Africa / all | Tanzania only at first | Listing |
 | D-IOS-15 | What to do with posts that already say "App Store" | Edit / delete / leave | Edit or delete before Apple review | C-28 |
 | D-IOS-16 | Update social rules, DM replies and the Flexi knowledge line once the public link is live | — | Yes, at gate G5 | Marketing |
+| D-IOS-17 | Timeframe promised for an in-app deletion request | 30 days / other | 30 days, confirmed with counsel; it also belongs in the privacy policy | R7 |
+| D-IOS-18 | Trainers who have ever had a booking: deletion is refused today and cannot be completed | Anonymise the profile and keep bookings / keep refusing | Anonymise and keep bookings | R7 |
+| D-IOS-19 | Gym owner asks to delete | FitFlex closes the gym / wait for a transfer | Contact the owner, close the listing if nobody takes over in the window, then delete | R7 |
+| D-IOS-20 | Staff accounts | Self-delete in the app / "ask your employer" | Self-delete, if a test shows the business's records survive | R7 |
+| D-IOS-21 | Admin permission for reading reported conversations and hiding product reviews | `social` only / also `shop` | Owner's call; today `social` | R8 switch-on |
+| D-IOS-22 | A vendor's account deletion leaves customers' enquiry threads (existing behaviour) | Delete them / keep | Delete them | Privacy; not changed |
+| D-IOS-23 | Response time stated to people who report content, and who checks the queue daily | 24 hours / none stated | 24 hours, with a named person | R8 copy |
+| D-IOS-24 | Offensive-word filter (Apple 1.2): behaviour and who supplies the Swahili and English list | Reject on submit / hold as flagged | Reject on submit | R8-D, not built |
+| D-IOS-25 | Closing a reported thread does not hide messages or stop replies; no block between a member and a trainer or vendor | Build hide and block / defer and explain to Apple | Build before App Store review | R8 |
 
 ## 4. Approval gates (each needs an explicit go-ahead in chat; approval does not carry over)
 
