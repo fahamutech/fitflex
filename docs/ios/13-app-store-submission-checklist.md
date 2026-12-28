@@ -55,22 +55,40 @@ Suggested set: gym list, gym profile, pass with QR, trainer booking, shop, activ
 
 Contact, demo sign-in and notes: [12](12-apple-reviewer-package.md).
 
-## 4. App privacy answers (draft; must match [06](06-app-store-compliance-matrix.md) §3 and the final policy)
+## 4. App privacy answers (draft; must match the app's privacy manifest and the final policy)
 
-| Data type | Collected | Linked to user | Tracking | Purpose |
-|---|---|---|---|---|
-| Name, email, phone | Yes | Yes | No | App functionality |
-| Precise location | Yes | Yes | No | App functionality |
-| Photos | Yes | Yes | No | App functionality |
-| Contacts | No (system picker; one entry searched, not kept) | — | — | Confirm with counsel |
-| Fitness | Yes | Yes | No | App functionality |
-| Purchase history | Yes | Yes | No | App functionality |
-| User content (posts, reviews), customer support | Yes | Yes | No | App functionality |
-| User ID | Yes | Yes | No | App functionality |
-| Product interaction (promotion views, random session id) | Yes | No | No | Analytics |
-| Health, financial info, browsing history, advertising data, diagnostics | No | — | — | — |
+Revised 2026-12-28 to match `ios/Runner/PrivacyInfo.xcprivacy` in the mobile repo (mobile #388), which was derived from what the app's code actually sends to the FitFlex backend. The earlier draft of this table said "No" to health and financial information; the code says otherwise. Enter the answers below in App Store Connect, and change the manifest in the same commit if any answer changes. No tracking; no tracking domains.
 
-The optional "How did you hear about FitFlex?" answer, when that switch is on, is "Other data → linked → Analytics".
+| App Store Connect data type | Collected | Linked to user | Tracking | Purpose | What it is in FitFlex |
+|---|---|---|---|---|---|
+| Name | Yes | Yes | No | App functionality | Display name; legal name in partner verification |
+| Email address | Yes | Yes | No | App functionality | Sign-in and recovery |
+| Phone number | Yes | Yes | No | App functionality | Sign-in; mobile-money payer number |
+| Physical address | Yes | Yes | No | App functionality | Partner verification address |
+| Health | Yes | Yes | No | App functionality | Height and weight in the member profile |
+| Fitness | Yes | Yes | No | App functionality | Activities, workouts, goals, recorded runs |
+| Payment info | Yes | Yes | No | App functionality | Bank and account number at bank checkout; mobile-money number and network |
+| Precise location | Yes | Yes | No | App functionality | GPS of a recorded run; gym coordinates set by an owner |
+| Coarse location | Yes | Yes | No | App functionality | Shop area chosen for "near you" |
+| Contacts | Yes | Yes | No | App functionality | One friend's phone or email picked for an invitation. The address book is not uploaded. **Judgement call 1** |
+| Emails or text messages | Yes | Yes | No | App functionality | Enquiry conversations with trainers and vendors |
+| Photos or videos | Yes | Yes | No | App functionality | Profile, gym and product photos; verification documents |
+| Other user content | Yes | Yes | No | App functionality | Reviews, comments, posts, run notes, reports |
+| User ID | Yes | Yes | No | App functionality | Account id and username |
+| Purchase history | Yes | Yes | No | App functionality | Passes, subscriptions, shop and event orders |
+| Product interaction | Yes | Yes | No | Analytics, App functionality | First-party counts of promotion and shop views. **Judgement calls 2 and 3** |
+| Other data | Yes | Yes | No | App functionality | Date of birth, gender, fitness goals and level; verification tax and identity details |
+| Device ID, search history, browsing history, advertising data, diagnostics | No | — | — | — | No push token is sent from iPhone; no crash or analytics SDK is in the app |
+
+Judgement calls for the owner, with counsel where it touches the policy:
+
+1. **Contacts.** Declared because a picked contact's phone or email is sent to the server to find or invite a friend. Arguable either way; declaring is the safer answer. Whether the backend keeps that value after the lookup is not verified.
+2. **Product interaction "linked".** The usage-count endpoint also accepts anonymous callers; signed-in requests were assumed to be linked.
+3. **"Analytics" as a purpose.** Added for product interaction only, because the app does send first-party usage counts. Nothing is shared with a third party.
+
+Not verified: what the plugins' own privacy manifests declare (plugin sources were not available), and whether the backend stores shop search text.
+
+The optional "How did you hear about FitFlex?" answer, when that switch is on, falls under "Other data → linked → Analytics"; add the Analytics purpose to Other data before switching it on for iPhone.
 
 ## 5. Age rating (new questionnaire; answer truthfully in the console)
 
