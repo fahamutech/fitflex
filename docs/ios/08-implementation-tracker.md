@@ -79,6 +79,37 @@ Choices the backend made that the documents should be read with:
 
 A read-only review of the two backend commits found no blocker with the flags off and eleven items to fix before either is switched on. All eleven are fixed in functions #516; portal #393, mobile #388 and website #19 were brought in line (App Store link pinned to FitFlex's app id, thread messages visible to admins only while a report is open, product review restore, small counts withheld, events retention of 400 days). Open after the review: D-IOS-21 to D-IOS-23 in [09](09-owner-decision-register.md), and three deployment facts that cannot be read from the repos (proxy hop count, production `NODE_ENV`, whether migrations run before new code serves).
 
+### Contract check and Swahili audit (28 Dec, later)
+
+A read-only contract check across the five PRs found no hard break and thirteen mismatches. A read-only Swahili audit found the structure clean and a set of wording problems.
+
+Fixed and pushed (CI results in the PRs):
+
+| Item | Where |
+|---|---|
+| Switching the backend on would have hidden the Android link until an admin saved. The config now starts with Android available at the verified Play link; iPhone still starts empty | functions `ea9b25f` |
+| App Store link rule differed between backend, portal and website. One rule everywhere; a spec compares backend and website over 1,792 combinations | functions `ea9b25f`, portal `5eece4a` |
+| Admin "iPhone instructions" were never shown. Now shown on `/join` under the TestFlight steps as plain text | website `66ad0ac` |
+| Portal form limits, per-field server errors, availability pre-checks | portal `5eece4a` |
+| "How did you hear" answer lost for good after a failed save | mobile `8136a4b` |
+| Swahili: "reversed" read as refunded, "renewal waiting" read as a payment, mistranslated do-not-pay-partners note, review/comment and rating/flagged confusion, English left in Swahili mode, iOS location prompts (one English, one incomplete), alt text on `/join` | mobile `69c19de`, portal `f9af1aa`, website `66ad0ac` |
+
+Open:
+
+| Item | Effect | Next |
+|---|---|---|
+| No client passes campaign data into the app (TestFlight and App Store cannot; Android does not read the Play referrer yet) | Campaign rows show visits and taps, never registrations | Build the Android referrer reader |
+| Website counts a visit under partner and code together; the app sends only the code | Partner rows join only for links with a code and no partner name | Align the two; until then use code-only links |
+| `lead_submitted` is never sent | "Leads" from the web is always 0 | Send it from the partner form, or drop the column |
+| `ANDROID_APP_ID` / `IOS_APP_STORE_ID` can be changed on the backend only; website and portal pin the values | Changing the env alone would make `/join` refuse the links | Documented in `ACQUISITION_GATEWAY.md`; leave defaults |
+| No report control for the buyer side of shop conversations, and none for gym owners | Narrower than the backend allows | Decide with D-IOS-25 |
+| Maintenance and iPhone notes fall back to English for Swahili visitors when the Swahili field is empty | English text on the Swahili page | Decide: require both, or keep the fallback |
+| "Credited" on partner invoices in Swahili | Meaning unconfirmed; marked do not ship in the workbook | Finance to confirm |
+| Cross-product Swahili terms (mobile money, trainer, renew, app, check-in) | Inconsistent between app, portal and website | Settle before native review |
+| Backend ops strings (job titles, TestFlight expiry exception titles) are English only | Staff-facing only | Follow existing ops convention unless told otherwise |
+
+Switch order that avoids a broken state: backend deployed and migrated first; then `ACQUISITION_GATEWAY` on and check `GET /public/app-distribution` serves the Play link; then the portal flag; then the website merge; mobile `ACQUISITION_SOURCE_PROMPT` and `UGC_REPORTS` only in a build released after the matching backend flag (`ACQUISITION_GATEWAY`, `UGC_REPORTS_EXTENDED`) is on. Each step needs the owner's go-ahead.
+
 ### Branches and `release-candidate`
 
 `release-candidate` moved during the day. It was merged into the functions, portal and mobile branches on 28 Dec. All work for this initiative sits on one branch per repo, so each PR now carries more than one piece; the PR descriptions list them.

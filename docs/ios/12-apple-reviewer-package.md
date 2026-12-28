@@ -13,6 +13,27 @@ Status: **template. No reviewer account exists yet and nothing has been sent to 
 
 Rules: dedicated accounts on a FitFlex-controlled mailbox; no real person's data; normal permissions for the role (no admin rights, no bypass of PIN or approval rules); accounts must not expire during review; change the PINs after approval.
 
+### 1a. How the demo data gets there (draft plan, R2)
+
+The data is created through the product's own screens by the owner or an admin, in this order, so every record goes through the normal rules and nothing is written straight into a database. No script is run against the live database.
+
+| Step | Where | Who | Result | Depends on |
+|---|---|---|---|---|
+| 1 | Mailbox provider | Owner | Four addresses on a FitFlex-controlled mailbox (member, trainer, gym owner, vendor) | D-IOS-05 (support mailbox) |
+| 2 | App | Owner | Register the gym owner; portal admin approves; create the demo gym with photos, hours and a clear demo name | R3 (test gyms) |
+| 3 | App + portal | Owner, admin | Register the trainer; admin approves; trainer sets availability | — |
+| 4 | App + portal | Owner, admin | Register the vendor; admin approves; add three products with stock | — |
+| 5 | App | Owner | Register the member with email + PIN | — |
+| 6 | Portal or payment | Owner | Member gets an active pass that outlasts the review (how depends on the payment decision) | D-IOS-07, R4 |
+| 7 | Two phones | Owner + one helper | Two real check-ins at the demo gym on different days; record the 60–90 second video during one | Step 6 |
+| 8 | App | Owner | Member books the trainer for a date at least three weeks ahead; member places one shop order; vendor confirms it | Steps 3–6 |
+| 9 | App | Owner | Sign in to each account on a clean iPhone install and walk the reviewer path in §4 | Review build installed |
+| 10 | App Store Connect | Owner | Type the sign-in details into App Review Information | Never anywhere else |
+
+Checks before submission: each account signs in with email + PIN without an SMS; none has admin rights; the pass end date and the booking date are after the expected end of review; the demo gym shows in the list with location off; no real member, trainer or vendor appears in what these accounts can see beyond what any new user sees.
+
+Still open: which backend the review build points at. Today the app has one production backend and AzamPay there is in sandbox, so step 6 and the wording in §3 wait on D-IOS-07. Demo records are real rows in that backend; they should carry the demo name so reports can exclude them, and be removed or deactivated after approval.
+
 ## 2. Demo gym and check-in without being in Tanzania
 
 - One demo gym, clearly named (for example "FitFlex Demo Gym, Dar es Salaam"), approved, with photos and hours, visible in the list regardless of the phone's location.
