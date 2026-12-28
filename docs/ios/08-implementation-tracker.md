@@ -12,7 +12,7 @@ All are drafts. None is approved, merged, deployed or activated. Nothing here is
 | fitflex-portal | [#393](https://github.com/fahamutech/fitflex-portal/pull/393) | `release-candidate` | `0311ea8` | `/admin/growth`: overview, campaigns, partners, distribution management | Yes | Yes | No | No | No | No (`NEXT_PUBLIC_ACQUISITION_GATEWAY` off) |
 | fitflex-mobile | [#388](https://github.com/fahamutech/fitflex-mobile/pull/388) | `release-candidate` | `461f7e0` | Optional "How did you hear of us" sheet; iPhone wording fix (C-10) | Yes | Yes (CI only) | No | No | No | No (`ACQUISITION_SOURCE_PROMPT` off; the wording fix has no switch) |
 | fitflex-website | [#19](https://github.com/nassabuba/fitflex-website/pull/19) | `main` (its production branch; the repo has no release-candidate) | `a1284c3` | `/join` page, link checks, QR, tracking client | Yes | Yes | No | No | No | No (iOS channel `none`; no TestFlight link set) |
-| fitflex (parent) | docs PR | `release-candidate` | n/a | This directory | Yes | n/a | No | No | n/a | n/a |
+| fitflex (parent) | [#230](https://github.com/fahamutech/fitflex/pull/230) | `release-candidate` | n/a | This directory | Yes | n/a | No | No | n/a | n/a |
 
 Merging the website PR publishes `/join`, because Cloudflare Pages builds from `main`. That merge is part of gate G1 in [09](09-owner-decision-register.md).
 
