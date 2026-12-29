@@ -15,5 +15,6 @@ Authorised by the owner's "P6.1 Acceptance and P7.0 Commercial Readiness Authori
 | `06-external-dependency-register.md` | §12 |
 | `07-activation-gates-p7-1-to-p7-6.md` | §13 |
 | `evidence/` | Simulator screenshot |
+| `closure/` | Final closure (24 Dec 2026): support targets, UAT operator actions, schedule, checklists, external packs, readiness matrix |
 
 Code PRs into release-candidate are listed in the P7.0 readiness report. They are not merged without authorisation.
