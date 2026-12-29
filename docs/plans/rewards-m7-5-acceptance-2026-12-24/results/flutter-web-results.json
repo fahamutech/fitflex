@@ -1,0 +1,492 @@
+{
+ "category": "Flutter web simulation",
+ "note": "One run from a fresh isolated database (phases A to I); the screenshot set X was re-taken once after a network blip left one image blank in the first pass (first-pass FW-X recorded as failed: 1 blank of 36).",
+ "firstPassFWX": {
+  "id": "FW-X",
+  "title": "Main partner and member screens render at 320, 390, 430 and tablet widths, light and dark, English and Swahili (screenshots for review, not a judgement of layout quality)",
+  "ok": false,
+  "detail": "36 screenshots; empty: owner-campaign-en-320"
+ },
+ "results": [
+  {
+   "id": "FW-1",
+   "title": "Manager creates campaign on mobile (wizard, 6 steps, saved as draft)",
+   "ok": true,
+   "detail": "server status draft"
+  },
+  {
+   "id": "FW-2a",
+   "title": "Manager hands over to the owner; manager has no submit control",
+   "ok": true,
+   "detail": "handover ready"
+  },
+  {
+   "id": "FW-2",
+   "title": "Owner receives it (shown here in the app; the portal view is covered by the portal tests)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "FW-3",
+   "title": "Owner returns it with a reason",
+   "ok": true,
+   "detail": "handover returned"
+  },
+  {
+   "id": "FW-4",
+   "title": "Manager sees the reason, corrects on mobile and hands over again",
+   "ok": true,
+   "detail": "reason shown true, editor opened true, handover ready"
+  },
+  {
+   "id": "FW-5",
+   "title": "Owner submits on mobile",
+   "ok": true,
+   "detail": "server status pending_approval"
+  },
+  {
+   "id": "FW-6",
+   "title": "FitFlex rejects (decision made through the admin API); the owner reads the reason in the app",
+   "ok": true,
+   "detail": "reject 200, required change shown true, internal note hidden true"
+  },
+  {
+   "id": "FW-7",
+   "title": "Owner corrects and resubmits on mobile",
+   "ok": true,
+   "detail": "server status pending_approval"
+  },
+  {
+   "id": "FW-8",
+   "title": "Same eligible reviewer approves (admin API); the owner sees it approved in the app",
+   "ok": true,
+   "detail": "approve 200 "
+  },
+  {
+   "id": "FW-9",
+   "title": "Campaign activates (lifecycle job through the admin API); the owner sees it running in the app",
+   "ok": true,
+   "detail": "server status active; submit 200 ; approve 200 ; lifecycle 200"
+  },
+  {
+   "id": "FW-10",
+   "title": "Direct member joins through the app",
+   "ok": true,
+   "detail": "cards on the server 1"
+  },
+  {
+   "id": "FW-19",
+   "title": "Manager pauses campaign on mobile",
+   "ok": true,
+   "detail": "server status paused"
+  },
+  {
+   "id": "FW-20",
+   "title": "Owner receives the action item in the app",
+   "ok": true,
+   "detail": "1 unread 1 need action"
+  },
+  {
+   "id": "FW-21",
+   "title": "Owner resumes on mobile",
+   "ok": true,
+   "detail": "server status active"
+  },
+  {
+   "id": "FW-22",
+   "title": "Enrolment closes (owner, on mobile)",
+   "ok": true,
+   "detail": "server displayStatus active; a new join now answers 409 enrolment_closed"
+  },
+  {
+   "id": "FW-23s",
+   "title": "Existing member keeps the card after closure (on-screen state only; completing the card is covered by the service test)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "FW-24",
+   "title": "New enrolment is refused (no join control in the app; the server refuses too)",
+   "ok": true,
+   "detail": "server 409 enrolment_closed"
+  },
+  {
+   "id": "FW-28a",
+   "title": "Redeem-only staff: no campaign management in the app, and the server refuses",
+   "ok": true,
+   "detail": "server 403 acl_forbidden"
+  },
+  {
+   "id": "FW-28b",
+   "title": "Manage-only staff: no redeeming in the app, and the server refuses",
+   "ok": true,
+   "detail": "server 403 acl_forbidden"
+  },
+  {
+   "id": "FW-26s",
+   "title": "Emergency termination shown in the app: member sees \"under review\", then \"ended\" (two administrators through the admin API)",
+   "ok": true,
+   "detail": "propose 200; proposer approves 403 second_approver_required; second administrator 200 "
+  },
+  {
+   "id": "FW-X",
+   "title": "Main partner and member screens render at 320, 390, 430 and tablet widths, light and dark, English and Swahili (screenshots for review, not a judgement of layout quality)",
+   "ok": true,
+   "detail": "36 screenshots; empty: none"
+  }
+ ],
+ "shots": [
+  {
+   "file": "A01-manager-dashboard-empty-en-390.png",
+   "caption": "Manager: campaign area, nothing yet"
+  },
+  {
+   "file": "A02-wizard-step1-start-en-390.png",
+   "caption": "Wizard step 1: objective and template"
+  },
+  {
+   "file": "A03-wizard-step2-basics-en-390.png",
+   "caption": "Wizard step 2: name and description, English and Swahili"
+  },
+  {
+   "file": "A04-wizard-step3-audience-en-390.png",
+   "caption": "Wizard step 3: who can join, welcome stamps"
+  },
+  {
+   "file": "A05b-wizard-step4-conditions-en-390.png",
+   "caption": "Wizard step 4: conditions, English and Swahili"
+  },
+  {
+   "file": "A05-wizard-step4-reward-en-390.png",
+   "caption": "Wizard step 4: stamps and reward"
+  },
+  {
+   "file": "A06-wizard-step5-stock-dates-en-390.png",
+   "caption": "Wizard step 5: stock, dates, cost"
+  },
+  {
+   "file": "A07-wizard-step5-cost-plan-en-390.png",
+   "caption": "Wizard step 5: cost planning aid"
+  },
+  {
+   "file": "A08-wizard-step6-preview-en-390.png",
+   "caption": "Wizard step 6: server check and member preview"
+  },
+  {
+   "file": "A09-wizard-step6-preview-sw-390.png",
+   "caption": "Wizard step 6: member preview in Swahili"
+  },
+  {
+   "file": "A10-manager-draft-handover-en-390.png",
+   "caption": "Manager: draft, can only send to the owner"
+  },
+  {
+   "file": "A11-manager-handover-sent-en-390.png",
+   "caption": "Manager: waiting for the owner"
+  },
+  {
+   "file": "B01-owner-dashboard-handover-waiting-en-390.png",
+   "caption": "Owner: dashboard with a campaign waiting for them"
+  },
+  {
+   "file": "B02-owner-campaign-handover-en-390.png",
+   "caption": "Owner: handover from the manager, with the note"
+  },
+  {
+   "file": "B03-owner-returned-en-390.png",
+   "caption": "Owner: sent back to the manager"
+  },
+  {
+   "file": "B04-manager-sees-return-reason-en-390.png",
+   "caption": "Manager: the owner sent it back, with the reason"
+  },
+  {
+   "file": "B05-manager-edit-draft-en-390.png",
+   "caption": "Manager: correcting the draft"
+  },
+  {
+   "file": "B06-owner-submit-confirm-en-390.png",
+   "caption": "Owner: confirm sending to FitFlex"
+  },
+  {
+   "file": "B07-owner-with-fitflex-en-390.png",
+   "caption": "Owner: campaign is with FitFlex"
+  },
+  {
+   "file": "C01-owner-rejected-with-reason-en-390.png",
+   "caption": "Owner: FitFlex sent it back, with the reason"
+  },
+  {
+   "file": "C02-owner-dashboard-approved-scheduled-en-390.png",
+   "caption": "Owner: approved, waiting for its first day"
+  },
+  {
+   "file": "D01-owner-dashboard-running-en-390.png",
+   "caption": "Owner: a running campaign on the dashboard"
+  },
+  {
+   "file": "E01-member-rewards-home-en-390.png",
+   "caption": "Member: Rewards, a campaign they can join"
+  },
+  {
+   "file": "E02-member-campaign-before-joining-en-390.png",
+   "caption": "Member: campaign page before joining"
+  },
+  {
+   "file": "E02b-member-campaign-terms-en-390.png",
+   "caption": "Member: rules and the join control"
+  },
+  {
+   "file": "E03-member-after-joining-en-390.png",
+   "caption": "Member: straight after joining"
+  },
+  {
+   "file": "E04-member-card-en-390.png",
+   "caption": "Member: stamp card"
+  },
+  {
+   "file": "F01-manager-running-campaign-en-390.png",
+   "caption": "Manager: running campaign"
+  },
+  {
+   "file": "F02-manager-stock-and-actions-en-390.png",
+   "caption": "Manager: reward stock counted once; only the owner can add stock"
+  },
+  {
+   "file": "F03-manager-pause-form-en-390.png",
+   "caption": "Manager: pause with a reason"
+  },
+  {
+   "file": "F04-manager-paused-en-390.png",
+   "caption": "Manager: paused; the owner is told"
+  },
+  {
+   "file": "F05-member-card-while-paused-en-390.png",
+   "caption": "Member: card while the gym has paused"
+  },
+  {
+   "file": "F06-owner-dashboard-action-needed-en-390.png",
+   "caption": "Owner: dashboard after the manager paused"
+  },
+  {
+   "file": "F07-owner-notices-en-390.png",
+   "caption": "Owner: notices, the manager paused the campaign"
+  },
+  {
+   "file": "F08-owner-paused-actions-en-390.png",
+   "caption": "Owner: resume control"
+  },
+  {
+   "file": "F09-owner-resumed-en-390.png",
+   "caption": "Owner: running again"
+  },
+  {
+   "file": "G01-owner-close-impact-en-390.png",
+   "caption": "Owner: what closing would do, before confirming"
+  },
+  {
+   "file": "G01b-owner-close-confirm-en-390.png",
+   "caption": "Owner: reason and the permanent-change acknowledgement"
+  },
+  {
+   "file": "G02-owner-closed-to-new-members-en-390.png",
+   "caption": "Owner: closed to new members"
+  },
+  {
+   "file": "G03-member-card-enrolment-closed-en-390.png",
+   "caption": "Member (en): card after enrolment closed, still collecting"
+  },
+  {
+   "file": "G03-member-card-enrolment-closed-sw-390.png",
+   "caption": "Member (sw): card after enrolment closed, still collecting"
+  },
+  {
+   "file": "G04-new-member-refused-en-390.png",
+   "caption": "A member who had not joined: no way to join"
+  },
+  {
+   "file": "G05-new-member-rewards-home-en-390.png",
+   "caption": "A member who had not joined: Rewards home after closure"
+  },
+  {
+   "file": "H01-desk-staff-campaigns-refused-en-390.png",
+   "caption": "Redeem-only staff opening the campaign area"
+  },
+  {
+   "file": "H02-desk-staff-rewards-home-en-390.png",
+   "caption": "Redeem-only staff: Rewards home (give a reward, no campaign entry)"
+  },
+  {
+   "file": "H03-manager-rewards-home-en-390.png",
+   "caption": "Manage-only staff: Rewards home (campaigns, no give-a-reward)"
+  },
+  {
+   "file": "H04-manager-redeem-refused-en-390.png",
+   "caption": "Manage-only staff opening the redeem screen"
+  },
+  {
+   "file": "I01-member-card-under-review-en-390.png",
+   "caption": "Member: card while FitFlex reviews the campaign"
+  },
+  {
+   "file": "I02-owner-campaign-under-review-en-390.png",
+   "caption": "Owner: campaign while FitFlex reviews it"
+  },
+  {
+   "file": "I03-member-card-terminated-en-390.png",
+   "caption": "Member (en): card after FitFlex ended the campaign"
+  },
+  {
+   "file": "I03-member-card-terminated-sw-390.png",
+   "caption": "Member (sw): card after FitFlex ended the campaign"
+  },
+  {
+   "file": "I04-owner-campaign-terminated-en-390.png",
+   "caption": "Owner: campaign ended by FitFlex"
+  },
+  {
+   "file": "X-owner-dashboard-en-320.png",
+   "caption": "owner dashboard (en-320)"
+  },
+  {
+   "file": "X-owner-dashboard-sw-390.png",
+   "caption": "owner dashboard (sw-390)"
+  },
+  {
+   "file": "X-owner-dashboard-en-390-dark.png",
+   "caption": "owner dashboard (en-390-dark)"
+  },
+  {
+   "file": "X-owner-dashboard-sw-320-dark.png",
+   "caption": "owner dashboard (sw-320-dark)"
+  },
+  {
+   "file": "X-owner-dashboard-en-tablet-820.png",
+   "caption": "owner dashboard (en-tablet-820)"
+  },
+  {
+   "file": "X-owner-dashboard-sw-430.png",
+   "caption": "owner dashboard (sw-430)"
+  },
+  {
+   "file": "X-owner-campaign-en-320.png",
+   "caption": "owner campaign (en-320)"
+  },
+  {
+   "file": "X-owner-campaign-sw-390.png",
+   "caption": "owner campaign (sw-390)"
+  },
+  {
+   "file": "X-owner-campaign-en-390-dark.png",
+   "caption": "owner campaign (en-390-dark)"
+  },
+  {
+   "file": "X-owner-campaign-sw-320-dark.png",
+   "caption": "owner campaign (sw-320-dark)"
+  },
+  {
+   "file": "X-owner-campaign-en-tablet-820.png",
+   "caption": "owner campaign (en-tablet-820)"
+  },
+  {
+   "file": "X-owner-campaign-sw-430.png",
+   "caption": "owner campaign (sw-430)"
+  },
+  {
+   "file": "X-manager-wizard-en-320.png",
+   "caption": "manager wizard (en-320)"
+  },
+  {
+   "file": "X-manager-wizard-sw-390.png",
+   "caption": "manager wizard (sw-390)"
+  },
+  {
+   "file": "X-manager-wizard-en-390-dark.png",
+   "caption": "manager wizard (en-390-dark)"
+  },
+  {
+   "file": "X-manager-wizard-sw-320-dark.png",
+   "caption": "manager wizard (sw-320-dark)"
+  },
+  {
+   "file": "X-manager-wizard-en-tablet-820.png",
+   "caption": "manager wizard (en-tablet-820)"
+  },
+  {
+   "file": "X-manager-wizard-sw-430.png",
+   "caption": "manager wizard (sw-430)"
+  },
+  {
+   "file": "X-owner-notices-en-320.png",
+   "caption": "owner notices (en-320)"
+  },
+  {
+   "file": "X-owner-notices-sw-390.png",
+   "caption": "owner notices (sw-390)"
+  },
+  {
+   "file": "X-owner-notices-en-390-dark.png",
+   "caption": "owner notices (en-390-dark)"
+  },
+  {
+   "file": "X-owner-notices-sw-320-dark.png",
+   "caption": "owner notices (sw-320-dark)"
+  },
+  {
+   "file": "X-owner-notices-en-tablet-820.png",
+   "caption": "owner notices (en-tablet-820)"
+  },
+  {
+   "file": "X-owner-notices-sw-430.png",
+   "caption": "owner notices (sw-430)"
+  },
+  {
+   "file": "X-member-card-en-320.png",
+   "caption": "member card (en-320)"
+  },
+  {
+   "file": "X-member-card-sw-390.png",
+   "caption": "member card (sw-390)"
+  },
+  {
+   "file": "X-member-card-en-390-dark.png",
+   "caption": "member card (en-390-dark)"
+  },
+  {
+   "file": "X-member-card-sw-320-dark.png",
+   "caption": "member card (sw-320-dark)"
+  },
+  {
+   "file": "X-member-card-en-tablet-820.png",
+   "caption": "member card (en-tablet-820)"
+  },
+  {
+   "file": "X-member-card-sw-430.png",
+   "caption": "member card (sw-430)"
+  },
+  {
+   "file": "X-member-rewards-home-en-320.png",
+   "caption": "member rewards home (en-320)"
+  },
+  {
+   "file": "X-member-rewards-home-sw-390.png",
+   "caption": "member rewards home (sw-390)"
+  },
+  {
+   "file": "X-member-rewards-home-en-390-dark.png",
+   "caption": "member rewards home (en-390-dark)"
+  },
+  {
+   "file": "X-member-rewards-home-sw-320-dark.png",
+   "caption": "member rewards home (sw-320-dark)"
+  },
+  {
+   "file": "X-member-rewards-home-en-tablet-820.png",
+   "caption": "member rewards home (en-tablet-820)"
+  },
+  {
+   "file": "X-member-rewards-home-sw-430.png",
+   "caption": "member rewards home (sw-430)"
+  }
+ ]
+}

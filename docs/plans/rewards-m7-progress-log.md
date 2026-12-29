@@ -154,3 +154,92 @@ portal#372 → d93b444; #371 → fd0bd0d; #373 (retargeted to RC, CI green) → 
 - **fitflex-mobile#372 closed, not merged:** another session's fitflex-mobile#371 had already fixed the same visit-tile clock defect on release-candidate (2a657f2, build green), so #372 was redundant.
 - **fitflex-mobile#370 (D-R118)** refreshed with release-candidate (clean), UAT + activity tests 52/52 locally, build green on head ba3539e → merged 8fbf2a8 (pinned, ordinary merge). RC tree identical to the tested head; no Xcode project or workflow file changed; `uat/rewards-apk` not triggered.
 - **Open:** parent#216 only. Not on main; flags off; no device tested; M7-5 not started.
+
+## Checkpoint 10 — 2026-12-24 — Part A reconciliation (brief "M7-3/M7-4 closure and M7-5 authorisation")
+
+**Branch heads (fetched 2026-12-24):** functions main 299c2f7 / RC 8bab620; portal main e1e3215 / RC b36572b; mobile main 5e3dda5 / RC 8fbf2a8; parent main b8e2a93 / RC d3533b5.
+
+| Rewards work | main | release-candidate |
+|---|---|---|
+| M0–M6e (backend, portal, member + partner app) | yes | yes |
+| M7-1A..1E backend (#482–#485, #487, #488), UAT isolation (#480, #489), flake fix #486 | yes (functions#492) | yes |
+| **F-1 reviewer attribution (functions#490, ff12fba)** | **no** | yes |
+| M7-2 builder, M7-3a/b/c (portal#369, #372, #373, #371) | yes (portal#375) | yes |
+| **M7-4 admin governance + Part F acceptance spec (portal#374, b36572b)** | **no** | yes |
+| UAT APK workflow (mobile#357), visit-tile clock fix (mobile#371) | yes (mobile#373) | yes |
+| **iOS Simulator UAT (mobile#370, 8fbf2a8)** | **no** | yes |
+| Rewards docs (parent#216, d3533b5) | no | yes |
+
+- **Open Rewards PRs:** none. **Unpublished Rewards work:** none (only local, never-pushed integration branch `int/rewards-m73-m74-1223`, tree equal to portal RC). Open PRs from other sessions, untouched: portal#376, #368; mobile#374, #369, #313; parent#221. functions RC also carries another session's partner P6 (#493), not on main.
+- **Consequence on main:** main has the M7-3 partner screens and the M7-1E backend **without** the F-1 fix and without the M7-4 admin screens. Harmless while switches are off; **F-1 and M7-4 must be promoted before any campaign switch is turned on in production** (otherwise a reviewer who rejects becomes the author and cannot approve the resubmission, and there is no admin review screen).
+- **Switch defaults:** backend `LOYALTY*` (15 switches) are read per request, all default off; routes answer 404 `feature_disabled`. Portal `NEXT_PUBLIC_LOYALTY_CAMPAIGNS`, `…_PARTNER_REDEMPTION`, `…_REDEMPTION_CASES` appear in no deploy workflow (only in the CI e2e job). Mobile `LOYALTY_REWARDS`, `LOYALTY_REDEMPTION`, `LOYALTY_PARTNER_REDEMPTION` appear only in `uat-rewards-apk.yml`.
+- **Activation risk noted:** `uat-rewards-apk.yml` is now on mobile main and runs on any push to a branch named `uat/rewards-apk`. It builds a debug UAT app only and refuses the live server, and it needs a secret that does not exist yet, so it cannot ship anything today; nobody should push that branch without the founder's go-ahead. No production configuration was read or changed.
+- **Docs:** #216 is merged; this log continues on branch `docs/rewards-m7-5-1224` (new PR).
+
+**D-R124 storage:** data volume was 100 % full, 2.4 GB free. Removed only regenerable build output in this workstream's own worktrees whose PRs are merged (`.next` in 4 portal worktrees, Flutter `build/` in 10 mobile worktrees): now 11 GB free (98 %). Nothing else touched. Further candidates needing the founder's or another session's say-so: Xcode DerivedData 11 GB, CoreSimulator 9.4 GB, Gradle cache 6.7 GB, npm cache 4.3 GB, `.worktrees/` 32 GB (other sessions), ~45 old portal worktrees (~2 GB each, mostly `node_modules` + `.next`), ~40 old `fitflex_ci_*` databases (~70 MB each).
+
+## Checkpoint 11 — 2026-12-24 — permission assessment and D-R119/D-R120/D-R122
+
+- **D-R119:** manage and redeem permissions made independent (functions#494, open). Local 418 specs pass; remote CI pass.
+- **D-R120:** reviewer-attribution journey repeated on the integrated backend and portal (portal#377, open): submit → A sends back → resubmit → A approves → active → A proposes ending → A refused → B decides.
+- **D-R122:** optional campaign-enabled UAT profile `UAT_REWARDS_CAMPAIGNS=true` (functions#497, open); the ordinary M6f baseline is unchanged.
+- **D-R125:** mobile#371 confirmed on mobile RC; baseline Flutter suite green before any M7-5 change.
+
+## Checkpoint 12 — 2026-12-24 — M7-5 implementation PRs (all open, none merged)
+
+| Phase | PR | Content |
+|---|---|---|
+| 5A | fitflex-mobile#375 | Partner campaign area: dashboard, list, detail, permissions; "TSh" money label fix |
+| 5B | #376 | Six-step campaign wizard, drafts, recovery |
+| 5C | #377 | Manager handover, owner review/return, submit, approval tracking |
+| 5D | #378 | Operations: stock, pause/resume, close enrolment, cancel |
+| 5E | #379 | Staff permission and campaign notices |
+| 5F | #380 | Member lifecycle presentation (D-R127) |
+
+The stack is linear (each PR contains the one before). On #380: analyze clean; full suite 5,288 passed, 1 skipped, 0 failed. `LOYALTY_PARTNER_CAMPAIGNS` defaults off. First remote CI on 5A/5B failed the repository rule "no string shows TZS"; fixed in the generator and merged forward; **all six now pass remote CI** (read once, 2026-12-24).
+
+## Checkpoint 13 — 2026-12-24 — cross-application acceptance (Part E)
+
+Full results: `docs/plans/rewards-m7-5-acceptance-results-2026-12-24.md`. API test 30/30; service test 14/14; portal browser 45 passed, 2 skipped; Flutter web simulation 21/21. iOS Simulator and physical devices **not run**. Money tables unchanged (43 checked).
+
+Incident, recorded plainly: the desktop app quit mid-run and the session's temporary folder was emptied, taking the test scripts and the first set of screenshots (including the M7-3/M7-4 portal images) with it. Scripts were rebuilt from the session record, every run was repeated, and all evidence now lives in this branch. A process-cleanup line in the local reset script that could have affected unrelated programs in an edge case was replaced. Later the disk filled during the portal run; work stopped until the founder freed space.
+
+New observations M75-D5..D8 are in the M7-6 defect register.
+
+## Checkpoint 14 — 2026-12-24 — M7-6 preparation and final handover
+
+- M7-6 preparation: `docs/plans/rewards-m7-6-preparation-2026-12-24.md` (not an acceptance).
+- Parity matrix: `docs/plans/rewards-m7-5-mobile-parity-matrix-2026-12-24.md`.
+- Final report: `docs/plans/rewards-m7-5-final-report-2026-12-24.md`.
+- portal#377 picked up a comment-only conflict when another session's work reached portal RC; release-candidate was merged into the branch (5ecf95f) and pushed; the e2e suite was not re-run locally after that merge (remote CI re-runs it).
+- **Stopped for founder review.** Nothing merged, nothing on main, no deployment, no production switch touched.
+
+
+---
+
+# Round: M7-5 conditional acceptance, defect closure, M7-6 execution and M8 discovery (brief of 2026-12-24)
+
+Decisions D-R129..D-R140 recorded in `docs/decisions/rewards-decision-register.md`.
+
+## Checkpoint 15 — 2026-12-24 — repository and storage review (D-R138)
+
+- Heads read fresh (not assumed): functions RC 7271dbc, portal RC 02e1881, mobile RC 868e24b, parent RC 650647c. functions#494 0a32f03 green; functions#497 63274da conflicting with RC (another work package added a UAT profile); portal#377 5ecf95f (one unrelated CI job failed, re-run green); mobile#375–#380 open and green.
+- Storage: 7.9 GB free at the start. Removed only this workstream's inactive, regenerable outputs (dependency folders and build outputs of finished Rewards worktrees): about 13 GB free afterwards. Nothing of another session, no database, no simulator device, no evidence removed. Larger shared candidates were itemised for separate approval and left alone.
+
+## Checkpoint 16 — 2026-12-24 — defect correction (Part B)
+
+| Decision | Defect | Backend | Portal | App |
+|---|---|---|---|---|
+| D-R129 | M75-D5 | new contract + migration (category, partner-facing explanation, ≥1 required change, legacy classification) — NEW PR, stays open | screens + browser tests — NEW PR, stays open | display in a NEW PR, stays open |
+| D-R130 | M75-D6 | already authoritative (unchanged) | n/a | redeem gate, in the M7-5 stack |
+| D-R131 | M75-D4 | `primaryStatus`, `restrictions`, `operations` (in the new contract PR) | one primary status, works with and without the new fields | one primary status (owner screens and member card), in the M7-5 stack |
+| D-R132 | M75-D8 | `terminationReview`, and the review category no longer reaches the gym in notices or history (in the new contract PR) | neutral review note | shown when the server says a review is open |
+| D-R133 | M75-D7 | overview rows carry `terminated`, `outstandingCommitments` | fixed | fixed, in the M7-5 stack |
+| D-R134 | M75-D1 | n/a | label map + fallback | label map + fallbacks, in the M7-5 stack |
+
+Found while fixing: the `termination_under_review` notice and the partner history carried the internal termination category to the gym. Removed in the new backend contract PR.
+
+## Checkpoint 17 — 2026-12-24 — merges into release-candidate (Part C)
+
+- **functions#494 MERGED**: verified on RC 7271dbc + #494 (all 363 Rewards specs, including the permission matrix: owner, manage-only, redeem-only, both, neither, revoked, former staff, another gym). Ordinary merge commit `5016d7b1403716787c24c0c5052770cbb5a4b603`, pinned to head 0a32f03. The merged tree is byte-identical to the verified local merge.
+- **functions#497**: conflict resolved in `scripts/uat/uat.mjs` by keeping both the Rewards campaign profile and the other work package's partner commercial block (branch head ad2991d). Against RC the branch still changes only its own four files. UAT operator, database guard, health proof, HTTPS gateway, instances and sign-in specs: 74 passed on RC 5016d7b + #497.

@@ -1,0 +1,165 @@
+{
+ "run": "97702f",
+ "gyms": {
+  "gA": "gym_acc97702f_2e9f4c",
+  "gB": "gym_acc97702f_62a2b5"
+ },
+ "campaigns": {
+  "CA": "lcp_8e410b0b013843a3",
+  "CB": "lcp_cc32d2cdfe48497b"
+ },
+ "results": [
+  {
+   "journey": 8,
+   "title": "Campaign becomes eligible for activation and starts on its first day",
+   "how": "service (lifecycle job on a fake clock)",
+   "ok": true,
+   "detail": {
+    "statusBefore": "scheduled",
+    "statusAfter": "active"
+   }
+  },
+  {
+   "journey": 9,
+   "title": "Member joins through direct membership",
+   "how": "service (member enrolment)",
+   "ok": true,
+   "detail": {
+    "eligible": true
+   }
+  },
+  {
+   "journey": 10,
+   "title": "Member joins through historical FitFlex Pass attendance; one visit is not enough",
+   "how": "service (member enrolment)",
+   "ok": true,
+   "detail": {
+    "oneVisitOnly": "visits_required"
+   }
+  },
+  {
+   "journey": 11,
+   "title": "Welcome credits applied correctly (capped at the approved 2, one below the target)",
+   "how": "service (member enrolment)",
+   "ok": true,
+   "detail": {
+    "stampsAtJoin": 2,
+    "target": 4
+   }
+  },
+  {
+   "journey": 12,
+   "title": "Campaign revision protects existing members",
+   "how": "service (owner revision + reviewer approval + enrolment)",
+   "ok": true,
+   "detail": {
+    "existingMemberTarget": 4,
+    "newMemberTarget": 5
+   }
+  },
+  {
+   "journey": 27,
+   "title": "Duplicate retry of a member join creates one enrolment (idempotency key)",
+   "how": "service (member enrolment)",
+   "ok": true,
+   "detail": {
+    "enrolments": 1
+   }
+  },
+  {
+   "journey": 18,
+   "title": "Existing member completes their card after enrolment closed",
+   "how": "service (stamps from check-ins + issuance)",
+   "ok": true,
+   "detail": {
+    "cardStatus": "active",
+    "stamps": 4,
+    "issued": true
+   }
+  },
+  {
+   "journey": 19,
+   "title": "New enrolment and rejoining are refused after closure",
+   "how": "service (member enrolment)",
+   "ok": true,
+   "detail": {
+    "newMember": "enrolment_closed",
+    "rejoinAfterWithdraw": "enrolment_closed",
+    "withdraw": "ok"
+   }
+  },
+  {
+   "journey": 24,
+   "title": "Redemption after controlled closure (and a retried confirmation counts once)",
+   "how": "service (member code + desk validate/confirm)",
+   "ok": true,
+   "detail": {
+    "rewardStatus": "redeemed",
+    "confirmRetry": "same answer"
+   }
+  },
+  {
+   "journey": 21,
+   "title": "Independent termination approval (the proposer is refused; a second administrator ends it)",
+   "how": "service (admin termination)",
+   "ok": true,
+   "detail": {
+    "proposerApproves": "second_approver_required",
+    "secondApprover": "ended",
+    "terminated": true
+   }
+  },
+  {
+   "journey": 23,
+   "title": "Previously earned reward protection after termination; a visit after the end earns nothing",
+   "how": "service (rewards + stamps after termination)",
+   "ok": true,
+   "detail": {
+    "rewardBefore": "issued",
+    "rewardAfter": "issued",
+    "codeAfterTermination": "issued",
+    "stampsForLateVisit": 0
+   }
+  },
+  {
+   "journey": 26,
+   "title": "Notice recipient independence",
+   "how": "service (campaign notices)",
+   "ok": true,
+   "detail": {
+    "sharedNotice": "enrolment_closed",
+    "managerStillUnreadAfterOwnerRead": true,
+    "ownerOnlyNotices": 0
+   }
+  },
+  {
+   "journey": 28,
+   "title": "Disabled switches: campaigns, enrolment and the master switch each close their routes; stamping off earns nothing",
+   "how": "HTTP (real routes, in-process) + service",
+   "ok": true,
+   "detail": {
+    "switchesOn": {
+     "owner": "200",
+     "admin": "200"
+    },
+    "campaignsOff": {
+     "owner": "404 feature_disabled",
+     "admin": "404 feature_disabled"
+    },
+    "enrolmentOff": "404 feature_disabled",
+    "masterOff": "404 feature_disabled",
+    "stampsOffStamps": 0
+   }
+  },
+  {
+   "journey": 30,
+   "title": "Campaign financial isolation (no payment, payout, settlement, invoice, refund or commission row changed)",
+   "how": "service + database fingerprint",
+   "ok": true,
+   "detail": {
+    "tablesChecked": 43,
+    "changed": []
+   }
+  }
+ ]
+}

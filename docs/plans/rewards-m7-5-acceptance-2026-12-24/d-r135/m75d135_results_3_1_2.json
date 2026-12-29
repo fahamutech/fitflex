@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-24T12:20:37.440Z",
+ "results": [
+  {
+   "id": "J3",
+   "title": "Insufficient historical visits are explained with the requirement",
+   "ok": true,
+   "detail": "server reason visits_required; Swahili screen has text: false"
+  },
+  {
+   "id": "J1",
+   "title": "Historical Pass visitor joins in the app without a direct membership",
+   "ok": true,
+   "detail": "joined via pass_visits; card 0/8 (her visits were before the campaign began, so no welcome stamps)"
+  },
+  {
+   "id": "J2",
+   "title": "Expired Pass visitor qualifies from historical verified attendance",
+   "ok": true,
+   "detail": "server: eligible true (eligible)"
+  },
+  {
+   "id": "J4",
+   "title": "Welcome credits appear on the stamp card",
+   "ok": true,
+   "detail": "ledger 2/8; joined via pass_visits"
+  },
+  {
+   "id": "DEMO-1",
+   "title": "Demonstration: qualifies, joins, card shows 2 of 8, six remain, future attendance explained",
+   "ok": true,
+   "detail": "Swahili card rendered: true"
+  },
+  {
+   "id": "DEMO-2",
+   "title": "Demonstration: moving to a direct membership keeps the card and its progress; no duplicate credits",
+   "ok": true,
+   "detail": "[helper adds the membership] same card true; ledger entries 2; enrolment periods 1"
+  },
+  {
+   "id": "DEMO-3",
+   "title": "Demonstration: six further qualifying visits complete the card (8 of 8) and the reward is earned once",
+   "ok": true,
+   "detail": "[helper records the visits with the clock moved forward] ledger 8/8; rewards [\"issued\"]; issue issued"
+  }
+ ],
+ "shots": [
+  {
+   "file": "K03-member-not-enough-visits-en-390.png",
+   "caption": "Journey 3. Pass visitor with one past visit: the requirement is explained, no join control (English)"
+  },
+  {
+   "file": "K03-member-not-enough-visits-sw-390.png",
+   "caption": "Journey 3. Pass visitor with one past visit: the requirement is explained, no join control (Swahili, draft)"
+  },
+  {
+   "file": "K01a-member-pass-visitor-can-join-en-390.png",
+   "caption": "Journey 1. Pass visitor (two past visits, no gym membership): can join"
+  },
+  {
+   "file": "K01b-member-pass-visitor-card-en-390.png",
+   "caption": "Journey 1. Pass visitor: stamp card after joining (English)"
+  },
+  {
+   "file": "K01b-member-pass-visitor-card-sw-390.png",
+   "caption": "Journey 1. Pass visitor: stamp card after joining (Swahili, draft)"
+  },
+  {
+   "file": "K02a-demo-before-joining-en-390.png",
+   "caption": "Demonstration. Neema: Pass ended 3 days ago, two verified visits after the campaign began, no gym membership (English)"
+  },
+  {
+   "file": "K02a-demo-before-joining-sw-390.png",
+   "caption": "Demonstration. Neema: Pass ended 3 days ago, two verified visits after the campaign began, no gym membership (Swahili, draft)"
+  },
+  {
+   "file": "K02b-demo-card-2-of-8-en-390.png",
+   "caption": "Demonstration. Card straight after joining: 2 of 8, six to go (English)"
+  },
+  {
+   "file": "K02b-demo-card-2-of-8-sw-390.png",
+   "caption": "Demonstration. Card straight after joining: 2 of 8, six to go (Swahili, draft)"
+  },
+  {
+   "file": "K02c-demo-after-direct-membership-en-390.png",
+   "caption": "Demonstration. After Neema takes a direct membership: same card, still 2 of 8 (English)"
+  },
+  {
+   "file": "K02c-demo-after-direct-membership-sw-390.png",
+   "caption": "Demonstration. After Neema takes a direct membership: same card, still 2 of 8 (Swahili, draft)"
+  },
+  {
+   "file": "K02d-demo-card-complete-en-390.png",
+   "caption": "Demonstration. After six more qualifying visits (helper, later days): card complete (English)"
+  },
+  {
+   "file": "K02d-demo-card-complete-sw-390.png",
+   "caption": "Demonstration. After six more qualifying visits (helper, later days): card complete (Swahili, draft)"
+  }
+ ]
+}

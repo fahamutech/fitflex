@@ -1,0 +1,49 @@
+✓   1 loyalty-acceptance.spec.ts:60:7 › Part F integrated acceptance (M7-3 + M7-4) › service-level journeys 8–12, 18, 19, 21, 23, 24, 26, 27, 28, 30 (labelled as service level: the member screens are in the mobile app, not
+✓   2 loyalty-acceptance.spec.ts:67:7 › Part F integrated acceptance (M7-3 + M7-4) › J25: a manager loses `loyalty_manage` mid-operation; the next action is refused in words, then the page is closed to them
+✓   3 loyalty-acceptance.spec.ts:82:7 › Part F integrated acceptance (M7-3 + M7-4) › J27: a stale version is refused and reloaded; a lost connection says so and the retry succeeds
+✓   4 loyalty-acceptance.spec.ts:110:7 › Part F integrated acceptance (M7-3 + M7-4) › J29: another gym's owner is refused every campaign route of this gym, owner and admin side
+✓   5 loyalty-acceptance.spec.ts:124:7 › Part F integrated acceptance (M7-3 + M7-4) › J30 (whole run): no money table changed while every journey above ran (308ms)
+✓   6 loyalty-admin-campaigns.spec.ts:50:7 › M7-4 admin governance, flag on › dashboard, queue with indicators, search and status filter; cards on a phone
+✓   7 loyalty-admin-campaigns.spec.ts:85:7 › M7-4 admin governance, flag on › first campaign: identity, terms, EN/SW, stock; a connected admin cannot decide; send back with required changes and a FitFlex-only note
+✓   8 loyalty-admin-campaigns.spec.ts:128:7 › M7-4 admin governance, flag on › D-R116 revision: original vs proposed with what members keep; approve
+✓   9 loyalty-admin-campaigns.spec.ts:147:7 › M7-4 admin governance, flag on › D-R101 Pass: approval needs the exposure acknowledgement; a renewed review raises the ceiling the gym can add up to
+✓  10 loyalty-admin-campaigns.spec.ts:171:7 › M7-4 admin governance, flag on › hold and lift: kinds in words, what members can still do; the gym cannot resume a FitFlex hold
+✓  11 loyalty-admin-campaigns.spec.ts:193:7 › M7-4 admin governance, flag on › D-R106 ending early: propose, the proposer cannot approve, decline, withdraw, stale then refresh, second administrator ends it
+✓  12 loyalty-admin-campaigns.spec.ts:260:7 › M7-4 admin governance, flag on › Swahili: queue and review read in Swahili with no raw keys, at 360 and 768
+✓  13 loyalty-admin-campaigns.spec.ts:275:7 › M7-4 admin governance, flag on › failure and loading states: the list says so and can try again
+✓  14 loyalty-admin-campaigns.spec.ts:293:7 › M7-4 admin governance, flag on › permission: staff without `loyalty` are sent away and refused by the server; no new permission exists
+-  15 loyalty-admin-campaigns.spec.ts:307:7 › M7-4 admin governance, flag off › the page is not found and makes no request
+-  16 loyalty-campaigns.spec.ts:54:7 › flag off › no page, no menu entry and nothing requested
+✓  17 loyalty-campaigns.spec.ts:73:7 › flag on › access: staff without permission, redeem-only staff and a gym that is not enabled (direct URLs too)
+✓  18 loyalty-campaigns.spec.ts:98:7 › flag on › manager: first-campaign guide, example, combined audience, welcome stamps, cost planner, bilingual preview, send to owner
+✓  19 loyalty-campaigns.spec.ts:191:7 › flag on › owner: notice, review, return for changes; manager fixes and sends again; owner submits to FitFlex
+✓  20 loyalty-campaigns.spec.ts:242:7 › flag on › approval tracking: FitFlex asks for changes, the owner fixes and resubmits, FitFlex approves
+✓  21 loyalty-campaigns.spec.ts:279:7 › flag on › direct-only and Pass-only campaigns: who can join is explained and the preview matches
+✓  22 loyalty-campaigns.spec.ts:315:7 › flag on › draft recovery after a refresh, and two people editing the same draft
+✓  23 loyalty-campaigns.spec.ts:348:7 › flag on › API failure and retry: the dashboard and a save
+✓  24 loyalty-campaigns.spec.ts:370:7 › flag on › D-R114: phone and tablet widths (320–768), 200% text, compact progress and step picker, banner never over the actions, Swahili screens
+✓  25 loyalty-campaigns.spec.ts:461:7 › flag on › M7-3 item 26: the owner gives and removes "Manage reward campaigns"; other permissions are kept; removal applies at the next call
+✓  26 loyalty-campaigns.spec.ts:498:7 › flag on › partner cost privacy: the member preview and member-facing answers carry no cost or inventory figure (8ms)
+✓  27 loyalty-lifecycle.spec.ts:50:7 › M7-3 lifecycle, flag on › items 1–2: every state is explained in plain words; FitFlex hold reasons stay internal
+✓  28 loyalty-lifecycle.spec.ts:66:7 › M7-3 lifecycle, flag on › D-R116, items 3, 10, 11: approved terms beside the change, what members keep, a change with FitFlex
+✓  29 loyalty-lifecycle.spec.ts:87:7 › M7-3 lifecycle, flag on › item 6: a manager cannot take a change back; the owner can, the change is set aside and a new one can be prepared
+✓  30 loyalty-lifecycle.spec.ts:108:7 › M7-3 lifecycle, flag on › items 5, 8: a change FitFlex sent back shows what was asked, never the internal note; a new change can be prepared
+✓  31 loyalty-lifecycle.spec.ts:119:7 › M7-3 lifecycle, flag on › item 9: preparing a change from approved terms; the first save creates it; the owner sends it to FitFlex
+✓  32 loyalty-lifecycle.spec.ts:147:7 › M7-3 lifecycle, flag on › closed enrolment: no change can be prepared; the scheduled campaign can be changed
+✓  33 loyalty-lifecycle.spec.ts:162:7 › M7-3 lifecycle, flag on › another gym's owner cannot see or change these campaigns (803ms)
+✓  34 loyalty-lifecycle.spec.ts:169:7 › M7-3 lifecycle, flag on › phone width and Swahili: the comparison stacks, nothing scrolls sideways, no raw text
+✓  35 loyalty-operations.spec.ts:56:7 › M7-3b operations, flag on › D-R117: the stock picture counts each reward once, explains itself and matches what FitFlex sees
+✓  36 loyalty-operations.spec.ts:72:7 › M7-3b operations, flag on › items 16–18: full stock is flagged; only the owner adds stock, after seeing the extra cost
+✓  37 loyalty-operations.spec.ts:101:7 › M7-3b operations, flag on › D-R101: a Pass campaign cannot grow past the stock FitFlex reviewed; the server refuses it too
+✓  38 loyalty-operations.spec.ts:114:7 › M7-3b operations, flag on › items 13–14: a manager pauses with a reason, the owner is told and resumes; a FitFlex hold cannot be lifted here
+✓  39 loyalty-operations.spec.ts:147:7 › M7-3b operations, flag on › items 21–22: a campaign members joined cannot be cancelled; the screen leads to closing instead
+✓  40 loyalty-operations.spec.ts:158:7 › M7-3b operations, flag on › D-R107/D-R110: a manager sees the closure picture but is sent to the owner
+✓  41 loyalty-operations.spec.ts:167:7 › M7-3b operations, flag on › D-R107/D-R110 items 19–20: the owner sees who is affected, pause vs close, a category, and confirms an irreversible close
+✓  42 loyalty-operations.spec.ts:222:7 › M7-3b operations, flag on › item 21, 27: a campaign nobody joined is cancelled after confirmation and moves to Ended campaigns, read-only
+✓  43 loyalty-operations.spec.ts:248:7 › M7-3b operations, flag on › phone width and Swahili: stock and closure screens fit, no raw text
+✓  44 loyalty-reviewer-attribution.spec.ts:55:7 › D-R120 reviewer attribution (integrated RC backend + portal) › 1–2: the owner submits; Reviewer A sends it back with a required change
+✓  45 loyalty-reviewer-attribution.spec.ts:75:7 › D-R120 reviewer attribution (integrated RC backend + portal) › 3: the owner corrects and resubmits on the partner screens
+✓  46 loyalty-reviewer-attribution.spec.ts:94:7 › D-R120 reviewer attribution (integrated RC backend + portal) › 4–5: the SAME Reviewer A approves the resubmission; the campaign starts
+✓  47 loyalty-reviewer-attribution.spec.ts:109:7 › D-R120 reviewer attribution (integrated RC backend + portal) › 6–8: Reviewer A proposes ending it early and cannot approve it; Reviewer B decides
+  2 skipped
+  45 passed (3.1m)
