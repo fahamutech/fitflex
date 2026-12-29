@@ -68,7 +68,7 @@ All target `release-candidate`. None is merged.
 |---|---|
 | Backend | https://github.com/fahamutech/fitflex-functions/pull/540 |
 | Portal | https://github.com/fahamutech/fitflex-portal/pull/417 |
-| Documentation (this pack) | @@DOC@@ |
+| Documentation (this pack) | https://github.com/fahamutech/fitflex/pull/232 |
 
 Order: backend, then portal. The portal's browser tests need the backend branch, which has the same name so that CI picks it up.
 
