@@ -17,22 +17,22 @@
 
 Standing reminders: payments still run on the AzamPay sandbox as last recorded; vendor and trainer payouts are made by hand. Rewards moves no money.
 
-## 2. Rollout, in order. Nothing here has been done
+## 2. Rollout. Nothing here has been done
 
-The releases hold only this change, on top of today's main, not the other work waiting on release-candidate: functions#537, portal#415, mobile#404. All three are drafts and pass CI. The app's also holds two web fixes that are already live.
+**Founder, 30 December 2026 (D-R147): Rewards is not released on its own.** In the app it goes out together with the new look, the gym directory and the feature tour, through mobile#402. mobile#404 (Rewards alone) must not be merged. functions#537 and portal#415 wait as drafts for the same release.
 
 | Step | Action | Effect |
 |---|---|---|
-| 1 | Merge the backend release to main | New code, switch off: nothing opens |
-| 2 | Merge the portal release to main | Live portal shows the first-campaign step at open gyms |
+| 1 | Merge mobile#402 into release-candidate | Releases nothing. Google Play builds will then carry all four parts, unless a variable holds one back |
+| 2 | Release the backend, then the portal, to main | New code, automatic opening still off. The live portal shows the first-campaign step at open gyms |
 | 3 | Count the gyms: `node scripts/loyalty-rollout.mjs` (read only) | Shows how many are ready to open |
 | 4 | BFast: `LOYALTY_AUTO_ENABLE=true` | New partners open on approval; **the backfill runs at the next :40** |
-| 5 | GitHub, mobile: set `LOYALTY_REWARDS`, `LOYALTY_REDEMPTION`, `LOYALTY_PARTNER_REDEMPTION`, `LOYALTY_PARTNER_CAMPAIGNS` to `true` | Next builds carry Rewards |
-| 6 | Merge the mobile release to main | **Starts by itself:** live web app, TestFlight, tester build |
-| 7 | Play: internal track, short phone check, then production | Members and owners get it on Android |
+| 5 | Decide on the web app and iPhone: they show Rewards only if `LOYALTY_REWARDS`, `LOYALTY_REDEMPTION`, `LOYALTY_PARTNER_REDEMPTION` and `LOYALTY_PARTNER_CAMPAIGNS` are `true` in the mobile repository | #402 turns them on by default for Google Play only |
+| 6 | Promote the app's release-candidate to main | **Starts by itself:** live web app, TestFlight, tester build |
+| 7 | Play: internal track, phone check, then production | Members and owners get all four parts on Android |
 | 8 | Re-point the parent repository | Record only |
 
-**Step 7 carries more than Rewards.** Play still has version 1.0.5 of 7 December, so the next release brings everything merged to main since.
+Each production step still needs the founder's go-ahead. Google Play still has version 1.0.5 of 7 December, so the next release brings everything merged since.
 
 **Automatic opening lets in** gym members, and FitFlex Pass visitors while `LOYALTY_PLATFORM_MEMBERS` is on. A campaign that includes Pass visitors still needs FitFlex's review of the exposure.
 
@@ -52,7 +52,7 @@ The releases hold only this change, on top of today's main, not the other work w
 | All gyms opened by the backfill | They are marked `system:loyalty-auto-enable`; close them one by one | Gyms opened by a person are not touched |
 | Portal | Portal variable `NEXT_PUBLIC_LOYALTY_CAMPAIGNS=false`, redeploy | Campaign area hidden |
 | Web app | The four mobile variables to `false`, redeploy web | Rewards hidden |
-| Android app | Halt the rollout in Play Console, or release again with the variables `false` | **Phones already updated keep the screens** until the next update |
+| Android app | Halt the rollout in Play Console, or set the four variables to `false` (leaving them unset means on, after mobile#402) and release again | **Phones already updated keep the screens** until the next update |
 | Everything, at once | BFast: `LOYALTY=false` | Every Rewards route answers "not available"; records are kept |
 
 Before the last one, remember that members may hold earned rewards: they could not be redeemed while it is off.

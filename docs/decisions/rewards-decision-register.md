@@ -172,3 +172,4 @@ M7-5 conditionally accepted. M8 implementation, M9 and M10 not authorised.
 | **D-R144** | First-campaign setup is part of partner onboarding. It is an invitation: approval and payouts never wait for it. Permissions and FitFlex approval unchanged. | portal, mobile | Built; production go-ahead needed |
 | **D-R145** | Rewards is available in the production app and portal, not only tester builds. The production builds have their own switches, off by default, and never read the testers' ones. Replaces the earlier rule that only the tester build may carry Rewards. | mobile workflows | Built, switches unset; production go-ahead needed |
 | **D-R146** | M8, M9 and M10 are tracked separately. No further milestone work without the founder's instruction. | roadmap | standing |
+| **D-R147** | Rewards is not released on its own. In the app it goes out with the new look, the gym directory and the feature tour. | mobile#402; mobile#404 not to be merged | standing |
