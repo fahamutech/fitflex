@@ -159,8 +159,11 @@ function swFromSource(file, kind) {
   if (!file || !fs.existsSync(file)) return out;
   const t = fs.readFileSync(file, 'utf8');
   if (kind === 'mobile') {
+    // The Swahili map follows the English one in i18n.dart, so a key's LAST entry is its Swahili slot: either an English
+    // placeholder ([SW-PENDING] …) or, since the 28 Dec 2026 drafts on release-candidate, a draft marked TODO(sw-review)
+    // that still awaits native review. Neither is approved.
     const re = /'(pcc\.[^']+)':\s*"((?:[^"\\]|\\.)*)"/g; let m;
-    while ((m = re.exec(t))) if (m[2].startsWith('[SW-PENDING]')) out.set(m[1], m[2]);
+    while ((m = re.exec(t))) out.set(m[1], m[2]);
   } else if (/sw:\s*en\b/.test(t)) out.set('*', 'sw = en (placeholder table)');
   return out;
 }
@@ -177,11 +180,17 @@ for (const r of rows) {
   let swCheck = 'source not given';
   if (r.platform === 'mobile' && mobSw.size) {
     const sw = mobSw.get(r.key);
-    swCheck = sw == null ? 'no [SW-PENDING] entry found' : (JSON.stringify(ph(sw)) === JSON.stringify(p) ? 'placeholders match' : `MISMATCH: ${ph(sw).join(' ')}`);
-    if (sw != null && !sw.startsWith('[SW-PENDING] ')) issues.push('Swahili slot not marked [SW-PENDING]');
+    // Language-neutral text (a dash, only placeholders, the brand name) is rightly the same in both languages.
+    const neutral = !/[a-z]{2,}/i.test(r.en.replace(/\{[^}]+\}/g, '').replace(/FitFlex/g, ''));
+    const kind = sw == null ? null : sw.startsWith('[SW-PENDING] ') ? 'placeholder' : sw === r.en ? (neutral ? 'neutral' : 'english') : 'draft';
+    swCheck = sw == null ? 'no Swahili entry found'
+      : kind === 'english' ? 'Swahili slot holds the English text unmarked'
+        : kind === 'neutral' ? 'language-neutral: same text in both languages'
+        : `${kind === 'draft' ? 'draft pending native review' : '[SW-PENDING] placeholder'}: ${JSON.stringify(ph(sw)) === JSON.stringify(p) ? 'placeholders match' : `MISMATCH: ${ph(sw).join(' ')}`}`;
+    if (kind === 'english') issues.push('Swahili slot is English without a [SW-PENDING] marker');
   } else if (r.platform === 'portal' && porSw.size) swCheck = 'portal sw table = English (placeholders identical by construction)';
   const limit = limitOf(r.constraints);
-  if (p.length || issues.length || /MISMATCH|no \[SW/.test(swCheck)) fmt.push([r.key, r.platform, r.en, p.join(' '), limit ?? '', r.en.length, swCheck, issues.join('; ') || 'ok']);
+  if (p.length || issues.length || /MISMATCH|no Swahili|unmarked/.test(swCheck)) fmt.push([r.key, r.platform, r.en, p.join(' '), limit ?? '', r.en.length, swCheck, issues.join('; ') || 'ok']);
 }
 write('15-placeholder-check.csv', 'Placeholders & format', ['key', 'platform', 'English', 'placeholders', 'length_limit', 'english_length', 'swahili_slot_check', 'format_issues'], fmt);
 

@@ -1,49 +1,49 @@
 key,platform,English,placeholders,length_limit,english_length,swahili_slot_check,format_issues
-pcc.err.code,mobile,Refused: {code},{code},21,15,placeholders match,ok
-pcc.err.too_many_open_enquiries,mobile,You have {max} open questions. Wait for an answer before opening another. Payment and invoice problems can still be reported.,{max},175,125,placeholders match,ok
-pcc.err.rate_limited,mobile,Too many payment tries. Try again in {seconds} seconds.,{seconds},77,55,placeholders match,ok
-pcc.ov.payableSub,mobile,{count} open invoices,{count},29,21,placeholders match,ok
-pcc.ov.overdue,mobile,{count} overdue,{count},21,15,placeholders match,ok
-pcc.ov.nextDue,mobile,Next due {date},{date},21,15,placeholders match,ok
-pcc.ov.reviewSub,mobile,{count} payments being checked by FitFlex,{count},57,41,placeholders match,ok
-pcc.ov.unknown,mobile,{count} payments with no answer yet. Do not pay again: FitFlex will confirm what happened.,{count},125,90,placeholders match,ok
-pcc.ov.included,mobile,{count} included,{count},22,16,placeholders match,ok
-pcc.ov.limited,mobile,{count} with limits,{count},26,19,placeholders match,ok
-pcc.ov.unlimited,mobile,{count} unlimited,{count},23,17,placeholders match,ok
-pcc.ov.planned,mobile,{count} coming later,{count},28,20,placeholders match,ok
-pcc.sub.period,mobile,{start} to {end},{end} {start},22,16,placeholders match,ok
-pcc.sub.trialEnds,mobile,Trial ends {date},{date},23,17,placeholders match,ok
-pcc.sub.graceEnds,mobile,Grace ends {date},{date},23,17,placeholders match,ok
-pcc.sub.cancelBooked,mobile,Ends on {date}; you then return to the Free plan.,{date},68,49,placeholders match,ok
-pcc.sub.changeBooked,mobile,Changes to {plan} on {date}.,{date} {plan},39,28,placeholders match,ok
-pcc.ent.status.limited,mobile,Limit: {value},{value},19,14,placeholders match,ok
-pcc.ent.protectedUntil,mobile,Protected until {date},{date},30,22,placeholders match,ok
-pcc.cat.perPeriod,mobile,{price} {period},{period} {price},22,16,placeholders match,ok
-pcc.cat.withTax,mobile,incl. TEST tax {tax}: {total},{tax} {total},40,29,placeholders match,ok
-pcc.cat.trial,mobile,{days}-day free trial available,{days},43,31,placeholders match,ok
-pcc.pv.kept,mobile,kept by your {origin},{origin},29,21,placeholders match,ok
-pcc.pv.overlap,mobile,These add-ons would no longer be needed. You keep them until {date}; they do not renew.,{date},121,87,placeholders match,ok
-pcc.pv.effective.period_end,mobile,"Takes effect on {date}, the end of your paid period.",{date},72,52,placeholders match,ok
-pcc.pv.nextRenewal,mobile,From then on: {price} {period}.,{period} {price},43,31,placeholders match,ok
-pcc.pv.trial,mobile,"{days} days free, ending {date}. Nothing is charged.",{date} {days},72,52,placeholders match,ok
-pcc.ao.qty,mobile,Quantity {qty},{qty},19,14,placeholders match,ok
-pcc.ao.until,mobile,Until {date},{date},16,12,placeholders match,ok
-pcc.ao.price,mobile,{price} {period},{period} {price},22,16,placeholders match,ok
-pcc.bill.payTitle,mobile,Pay invoice {number},{number},28,20,placeholders match,ok
-pcc.bill.payAmount,mobile,Amount to pay: {amount} (the whole balance),{amount},60,43,placeholders match,ok
-pcc.bill.nextCheck,mobile,Checking again in {seconds}s,{seconds},39,28,placeholders match,ok
-pcc.bill.creditBody,mobile,{amount}. Not cash: FitFlex applies it to future FitFlex invoices. It cannot be withdrawn.,{amount},125,90,placeholders match,ok
-pcc.use.packLeft,mobile,{left} left,{left},15,11,placeholders match,ok
-pcc.use.expires,mobile,Expires {date},{date},19,14,placeholders match,ok
-pcc.use.budgetLeft,mobile,{left} of {cap} left,{cap} {left},28,20,placeholders match,ok
-pcc.use.rate,mobile,Extra usage: {price} each,{price},35,25,placeholders match,ok
-pcc.help.sent,mobile,Sent. Your reference is {ref}.,{ref},42,30,placeholders match,ok
-pcc.terms.trial,mobile,"Free trial: {days} days, once per account.",{days},58,42,placeholders match,ok
-pcc.terms.due,mobile,Invoices are due {days} days after they are issued.,{days},71,51,placeholders match,ok
-pcc.terms.grace,mobile,If a payment is late you keep access for {days} more days.,{days},81,58,placeholders match,ok
-pcc.err.self_service_rate_limited,mobile,Too many plan requests today. Try again in {seconds} seconds.,{seconds},85,61,placeholders match,ok
-pcc.err.too_many_open_financial_enquiries,mobile,You have {max} open payment questions. FitFlex finance will answer those first.,{max},110,79,placeholders match,ok
-pcc.err.duplicate_enquiry,mobile,You already asked this in {reference}. Add to that conversation instead.,{reference},100,72,placeholders match,ok
+pcc.err.code,mobile,Refused: {code},{code},21,15,draft pending native review: placeholders match,ok
+pcc.err.too_many_open_enquiries,mobile,You have {max} open questions. Wait for an answer before opening another. Payment and invoice problems can still be reported.,{max},175,125,draft pending native review: placeholders match,ok
+pcc.err.rate_limited,mobile,Too many payment tries. Try again in {seconds} seconds.,{seconds},77,55,draft pending native review: placeholders match,ok
+pcc.ov.payableSub,mobile,{count} open invoices,{count},29,21,draft pending native review: placeholders match,ok
+pcc.ov.overdue,mobile,{count} overdue,{count},21,15,draft pending native review: placeholders match,ok
+pcc.ov.nextDue,mobile,Next due {date},{date},21,15,draft pending native review: placeholders match,ok
+pcc.ov.reviewSub,mobile,{count} payments being checked by FitFlex,{count},57,41,draft pending native review: placeholders match,ok
+pcc.ov.unknown,mobile,{count} payments with no answer yet. Do not pay again: FitFlex will confirm what happened.,{count},125,90,draft pending native review: placeholders match,ok
+pcc.ov.included,mobile,{count} included,{count},22,16,draft pending native review: placeholders match,ok
+pcc.ov.limited,mobile,{count} with limits,{count},26,19,draft pending native review: placeholders match,ok
+pcc.ov.unlimited,mobile,{count} unlimited,{count},23,17,draft pending native review: placeholders match,ok
+pcc.ov.planned,mobile,{count} coming later,{count},28,20,draft pending native review: placeholders match,ok
+pcc.sub.period,mobile,{start} to {end},{end} {start},22,16,draft pending native review: placeholders match,ok
+pcc.sub.trialEnds,mobile,Trial ends {date},{date},23,17,draft pending native review: placeholders match,ok
+pcc.sub.graceEnds,mobile,Grace ends {date},{date},23,17,draft pending native review: placeholders match,ok
+pcc.sub.cancelBooked,mobile,Ends on {date}; you then return to the Free plan.,{date},68,49,draft pending native review: placeholders match,ok
+pcc.sub.changeBooked,mobile,Changes to {plan} on {date}.,{date} {plan},39,28,draft pending native review: placeholders match,ok
+pcc.ent.status.limited,mobile,Limit: {value},{value},19,14,draft pending native review: placeholders match,ok
+pcc.ent.protectedUntil,mobile,Protected until {date},{date},30,22,draft pending native review: placeholders match,ok
+pcc.cat.perPeriod,mobile,{price} {period},{period} {price},22,16,language-neutral: same text in both languages,ok
+pcc.cat.withTax,mobile,incl. TEST tax {tax}: {total},{tax} {total},40,29,draft pending native review: placeholders match,ok
+pcc.cat.trial,mobile,{days}-day free trial available,{days},43,31,draft pending native review: placeholders match,ok
+pcc.pv.kept,mobile,kept by your {origin},{origin},29,21,draft pending native review: placeholders match,ok
+pcc.pv.overlap,mobile,These add-ons would no longer be needed. You keep them until {date}; they do not renew.,{date},121,87,draft pending native review: placeholders match,ok
+pcc.pv.effective.period_end,mobile,"Takes effect on {date}, the end of your paid period.",{date},72,52,draft pending native review: placeholders match,ok
+pcc.pv.nextRenewal,mobile,From then on: {price} {period}.,{period} {price},43,31,draft pending native review: placeholders match,ok
+pcc.pv.trial,mobile,"{days} days free, ending {date}. Nothing is charged.",{date} {days},72,52,draft pending native review: placeholders match,ok
+pcc.ao.qty,mobile,Quantity {qty},{qty},19,14,draft pending native review: placeholders match,ok
+pcc.ao.until,mobile,Until {date},{date},16,12,draft pending native review: placeholders match,ok
+pcc.ao.price,mobile,{price} {period},{period} {price},22,16,language-neutral: same text in both languages,ok
+pcc.bill.payTitle,mobile,Pay invoice {number},{number},28,20,draft pending native review: placeholders match,ok
+pcc.bill.payAmount,mobile,Amount to pay: {amount} (the whole balance),{amount},60,43,draft pending native review: placeholders match,ok
+pcc.bill.nextCheck,mobile,Checking again in {seconds}s,{seconds},39,28,draft pending native review: placeholders match,ok
+pcc.bill.creditBody,mobile,{amount}. Not cash: FitFlex applies it to future FitFlex invoices. It cannot be withdrawn.,{amount},125,90,draft pending native review: placeholders match,ok
+pcc.use.packLeft,mobile,{left} left,{left},15,11,draft pending native review: placeholders match,ok
+pcc.use.expires,mobile,Expires {date},{date},19,14,draft pending native review: placeholders match,ok
+pcc.use.budgetLeft,mobile,{left} of {cap} left,{cap} {left},28,20,draft pending native review: placeholders match,ok
+pcc.use.rate,mobile,Extra usage: {price} each,{price},35,25,draft pending native review: placeholders match,ok
+pcc.help.sent,mobile,Sent. Your reference is {ref}.,{ref},42,30,draft pending native review: placeholders match,ok
+pcc.terms.trial,mobile,"Free trial: {days} days, once per account.",{days},58,42,draft pending native review: placeholders match,ok
+pcc.terms.due,mobile,Invoices are due {days} days after they are issued.,{days},71,51,draft pending native review: placeholders match,ok
+pcc.terms.grace,mobile,If a payment is late you keep access for {days} more days.,{days},81,58,draft pending native review: placeholders match,ok
+pcc.err.self_service_rate_limited,mobile,Too many plan requests today. Try again in {seconds} seconds.,{seconds},85,61,draft pending native review: placeholders match,ok
+pcc.err.too_many_open_financial_enquiries,mobile,You have {max} open payment questions. FitFlex finance will answer those first.,{max},110,79,draft pending native review: placeholders match,ok
+pcc.err.duplicate_enquiry,mobile,You already asked this in {reference}. Add to that conversation instead.,{reference},100,72,draft pending native review: placeholders match,ok
 pcc.err.code,portal,Refused: {code},{code},21,15,portal sw table = English (placeholders identical by construction),ok
 pcc.err.too_many_open_enquiries,portal,You have {max} open questions. Wait for an answer before opening another. Payment and invoice problems can still be reported.,{max},175,125,portal sw table = English (placeholders identical by construction),ok
 pcc.err.too_many_open_financial_enquiries,portal,You have {max} open payment questions. FitFlex finance will answer those first.,{max},110,79,portal sw table = English (placeholders identical by construction),ok
@@ -89,7 +89,7 @@ pcc.help.sent,portal,Sent. Your reference is {ref}.,{ref},42,30,portal sw table 
 pcc.terms.trial,portal,"Free trial: {days} days, once per account.",{days},58,42,portal sw table = English (placeholders identical by construction),ok
 pcc.terms.due,portal,Invoices are due {days} days after they are issued.,{days},71,51,portal sw table = English (placeholders identical by construction),ok
 pcc.terms.grace,portal,If a payment is late you keep access for {days} more days.,{days},81,58,portal sw table = English (placeholders identical by construction),ok
-pcc.ao.scopeConfirm,mobile,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",{excluded} {gyms},,144,placeholders match,ok
+pcc.ao.scopeConfirm,mobile,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",{excluded} {gyms},,144,[SW-PENDING] placeholder: placeholders match,ok
 pcc.ao.scopeConfirm,portal,"Before you confirm: this pack is used only at {gyms}. It is not used at {excluded}. Your plan, protected benefits and commitments do not change.",{excluded} {gyms},,144,portal sw table = English (placeholders identical by construction),ok
 pcc.adm.target.due,portal,due {date},{date},,10,portal sw table = English (placeholders identical by construction),ok
 pcc.adm.target.days,portal,{n} working day(s),{n},,18,portal sw table = English (placeholders identical by construction),ok
