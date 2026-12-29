@@ -12,7 +12,7 @@
 | M7-1 to M7-4 | Campaign builder, operations, FitFlex governance | yes | yes, 28 Dec | **Accepted** |
 | M7-5 | Same functions in the mobile app | yes | yes, 28 Dec | **Accepted** |
 | M7-6 | Integrated test round (U-01 to U-37, R-1 to R-10) | prepared | n/a | Full round **not run**. Core accepted by the founder without it (D-R141) |
-| Partner access | Automatic opening, first-campaign step, production builds (D-R142 to D-R145) | yes | **no** | On release-candidate (functions#536 `42c31a4f`, mobile#403 `bab52a06`, portal#414). Production releases prepared as drafts; needs a go-ahead |
+| Partner access | Automatic opening, first-campaign step, production builds (D-R142 to D-R145) | yes | **no** | On release-candidate (functions#536 `42c31a4f`, mobile#403 `bab52a06`, portal#414 `7d38496e`). Goes out with the combined release, mobile#402 (D-R147); needs a go-ahead |
 | M8 | Commercial analytics | design only | no | **Not started.** Needs the founder's instruction |
 | M9 | Language and design polish, notices | no | no | **Not started.** Needs the founder's instruction |
 | M10 | End-to-end regression and pilot runbook | no | no | **Not started.** Needs the founder's instruction |
