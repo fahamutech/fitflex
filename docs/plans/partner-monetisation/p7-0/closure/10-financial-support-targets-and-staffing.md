@@ -24,6 +24,10 @@ Approved initial **internal response** targets. They are not resolution times an
 
 Until the gap is closed, the support routine treats the approved figures as working guidance. Staff answer the three priority classes first, the same business day.
 
+**Owner acceptance (30 Dec 2026, Final Integration §9):** the one-working-day default and the priority queue are accepted for the pilot. The approved targets are monitored **manually**. There is no SLA engine.
+
+**Post-pilot backlog item P7-BL-SLA-01:** business-hours SLA support covering items 1–3 of the configuration gap above. It is not scheduled and not authorised for build. It needs an owner decision after the pilot, and the holiday list must come from finance.
+
 ## 1. Targets (built, configurable, internal)
 
 Owner decision (24 Dec 2026): **one working day** is the initial target for a financial enquiry. The higher-priority classes get their own targets, which are configurable. Their values are an owner decision: until set, they equal the standard target. No faster figure has been assumed.
