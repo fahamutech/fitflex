@@ -161,3 +161,14 @@ M7-5 conditionally accepted. M8 implementation, M9 and M10 not authorised.
 | **D-R138** | Storage readiness: measure and itemise before heavy work; remove only clearly regenerable, inactive outputs of this workstream; separately itemised approval request for larger shared candidates; no parallel heavy builds. | local machine | see progress log |
 | **D-R139** | M7-6 execution: U-01..U-37 and R-1..R-10 wherever the environment supports them; blocked cases recorded accurately; no physical-device claim from simulation; exit criteria not weakened; 43-table financial fingerprint on the integrated candidate; updated workbook and evidence pack. | all repos + docs | see progress log |
 | **D-R140** | M8 commercial analytics: discovery and design only (partner dashboard, FitFlex admin analytics, measurement methodology, metric dictionary, data mapping, alerts, pilot strategy, acceptance criteria, phases, founder decisions). No M8 code. Payout engine not modified; no flat per-visit payout assumption. | docs | see progress log |
+
+## D-R141..D-R146 (founder sign-off and instruction, 30 December 2026)
+
+| ID | Decision | Where it lands | Status |
+|---|---|---|---|
+| **D-R141** | Core Rewards (M0 to M7) accepted by the founder after a personal end-to-end test on the current Android app, subject to minor non-blocking UI and UX refinements. Does not authorise deployments, production settings, store releases or wider rollout. | `docs/plans/rewards-closure-2026-12-30/` | ACCEPTED 2026-12-30 |
+| **D-R142** | Rewards is available at every approved FitFlex partner gym with no manual step per gym, including a directory gym after claim and onboarding. Existing approved partners are backfilled. Directory-only, unapproved and administratively disabled gyms are excluded. Module only: no campaign is created or published and no commitment is made. | functions `LOYALTY_AUTO_ENABLE` | Built, switch off; production go-ahead needed |
+| **D-R143** | Engineering choice within D-R142, for the founder to confirm: automatic opening allows gym members, and Pass visitors while `LOYALTY_PLATFORM_MEMBERS` is on. Sponsored members stay an administrator's choice. | functions | Built; confirm |
+| **D-R144** | First-campaign setup is part of partner onboarding. It is an invitation: approval and payouts never wait for it. Permissions and FitFlex approval unchanged. | portal, mobile | Built; production go-ahead needed |
+| **D-R145** | Rewards is available in the production app and portal, not only tester builds. The production builds have their own switches, off by default, and never read the testers' ones. Replaces the earlier rule that only the tester build may carry Rewards. | mobile workflows | Built, switches unset; production go-ahead needed |
+| **D-R146** | M8, M9 and M10 are tracked separately. No further milestone work without the founder's instruction. | roadmap | standing |

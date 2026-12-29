@@ -1,5 +1,7 @@
 # FitFlex Rewards — M7-6 integrated UAT preparation (D-R128)
 
+> **Update, 30 December 2026.** The founder accepted core M0 to M7 (D-R141) without this full round. It stays **not run**; what the founder's own test covers is in [the closure workbook](rewards-closure-2026-12-30/rewards-uat-closure-workbook-2026-12-30.xlsx).
+
 Date: 2026-12-24. **This is preparation only. M7-6 has not been run and is not accepted.** Physical-device testing remains outstanding. No Apple registration, signing profile, Firebase resource or distribution build was created.
 
 Contents: 1 traceability · 2 parity checklist · 3 UAT workbook · 4 device matrix · 5 entry and exit criteria · 6 defect register · 7 regression suite · 8 evidence requirements · 9 pilot readiness checklist.
@@ -19,6 +21,10 @@ Contents: 1 traceability · 2 parity checklist · 3 UAT workbook · 4 device mat
 | … operations | D-R126 (5D) | mobile#378 | `rewards_partner_campaign_operations_test.dart` | U-17..U-25 |
 | … staff and notices | D-R126 (5E) | mobile#379 | `rewards_partner_staff_notices_test.dart` | U-20, U-28..U-30 |
 | Member lifecycle presentation | D-R127 (5F) | mobile#380 | `rewards_member_lifecycle_test.dart` | U-22..U-27 |
+| Core journey accepted by the founder | D-R141 | M1–M7 on main | suites in §7 | F-01..F-11 (closure workbook), passed 2026-12-30 |
+| Rewards opens at every approved partner; backfill; exclusions; module only | D-R142, D-R143 | functions#536 | `loyalty-auto-enable.specs.mjs` (10), `gym-activation.specs.mjs` AC-08 | not run on live |
+| First-campaign step in onboarding | D-R144 | portal#414, mobile#403 | `loyalty-first-campaign.spec.ts` (6), `rewards_first_campaign_test.dart` | not run on a phone |
+| Rewards in production builds | D-R145 | mobile#403 | `rewards_switches_workflows_test.dart` | not run on a phone |
 | Earlier decisions D-R01..D-R118 | register | M1–M7-4 | existing suites | regression suite §7 |
 
 ## 2. Portal / mobile functional parity checklist

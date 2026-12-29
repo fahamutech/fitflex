@@ -118,3 +118,10 @@ Known pre-existing defect (not from these PRs): the Swahili development-environm
 - M7-5F member lifecycle lines (enrolment closed, paused, FitFlex review, ended by FitFlex, original-terms protection) are in the member Rewards strings, draft Swahili.
 - All Swahili is DRAFT pending native review; no placeholder text is shown on screen. Screens for the reviewer: `docs/plans/rewards-m7-5-acceptance-2026-12-24/mobile/*-sw-*`.
 
+
+## Partner access and first campaign (2026-12-30, functions#536, portal#414, mobile#403)
+
+New or changed keys, English and DRAFT Swahili, **pending native review**. The app's copy is generated from the portal's.
+
+- `pc.setup.start.*`, `pc.setup.resume.*`, `pc.setup.later.*`, `pc.setup.notNow`: the first-campaign card.
+- `pc.notEnabled.approval.*`, `pc.notEnabled.off.*`: why a gym cannot use Rewards yet. `pc.notEnabled.body` changed: it no longer says FitFlex opens gyms one by one.
