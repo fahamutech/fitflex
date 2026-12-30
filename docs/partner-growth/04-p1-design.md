@@ -32,11 +32,13 @@ All read live from existing records. Nothing here is stored. A date is shown onl
 | Partner activated | All | Active **and** claimed **and** owner KYC approved (D4) | The gym was active and its owner's KYC was approved |
 | Bookable | All | The platform's own gates, asked for a gym plan and for a FitFlex Pass visit separately | Bookable now, or a visit happened |
 | First member visit | All | A valid check-in | Same (a voided visit does not count) |
-| First recognised revenue | All | A confirmed member payment to the gym, or an approved live settlement | Same, with refunded payments left out of "now" |
+| First qualifying commercial transaction | All | A confirmed member payment to the gym, or an approved live settlement | Same, with refunded payments left out of "now" |
 
 **Self-registered gyms.** They are `active` from the first minute, before anyone checks them. The module shows this honestly: *active, owner not verified*; not activated; bookable for the gym's own plans; not open to FitFlex Pass members. No registration rule changes (D11).
 
-**Assumption to confirm:** FitFlex has no accounting definition of "recognised revenue". P1 uses the definition above and labels its basis.
+**Decided 30 December 2026 (Q1).** The milestone is not revenue. It shows its basis (member payment or partner settlement), the kind of transaction and its date, and keeps four records apart: successful payment, monetized transaction, approved settlement, recognized revenue. FitFlex records no earning per payment and no recognized revenue today, so those two always say "not recorded". No amount is shown or calculated.
+
+**Contacts (Q2).** Every contact says where the details came from, and that cannot be changed later. A "no" cannot be softened to "unknown". A person who asked us to stop cannot be added again elsewhere as "may contact". No call, visit or message can be planned when everyone at a business said no.
 
 **Commercial approval** means the live terms a staff member set. The formal commercial case is P3.
 

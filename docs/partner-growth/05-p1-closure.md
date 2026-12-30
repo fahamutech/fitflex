@@ -1,6 +1,6 @@
 # P1 closure: relationship core
 
-30 December 2026. **Built and tested, not merged, not deployed, all switches off.** It waits for the founder's UAT and approval.
+30 December 2026, updated the same day after the founder's conditional technical acceptance. **Built and tested, not merged, not deployed, all switches off.** It waits for the founder's UAT on real phones: [06-p1-founder-uat.md](06-p1-founder-uat.md).
 
 | Deliverable asked for | Where |
 |---|---|
@@ -72,19 +72,25 @@ All target `release-candidate`. None is merged.
 
 Order: backend, then portal. The portal's browser tests need the backend branch, which has the same name so that CI picks it up.
 
-## 5. Test results
+## 5. Test results on the final combined code
+
+Base: release-candidate functions `ccd29595`, portal `7d38496`, parent `818bf94`. No newer commit existed when this was run.
 
 | Check | Result |
 |---|---|
-| New backend tests | **24 of 24**, with KYC enforcement on and off |
-| Gym, claim, KYC, permission and intake tests, on the final base | **542 of 542** |
-| Full backend regression (460 files) | 5,773 tests: 1 failure, 1 skip that was there before. The failure is explained below, fixed and passing. Run before another session's gym-demand change was merged under this branch |
-| Browser suite, switch on (real backend, test database; computer and three phone sizes) | **93 of 93**, of which 18 new and 75 existing directory, claim, activation and sign-in tests |
-| Browser suite, switch off | **4 of 4** |
-| Type check | Clean |
-| Production build | Switch off and on: both build |
+| Full backend regression, all 462 spec files, in four parts on four fresh databases | 5,791 tests: **5,790 passed, 0 failed**, 1 skipped (a load test that runs only on request, skipped before too). Every file reported |
+| P1 tests within it | 26 of 26, plus 3 for the UAT set-up |
+| Migration | Up, down, up: the schema is identical. Going down removes only what it added |
+| Browser suite, switch on (real backend; computer and three phone sizes) | **96 passed**, 0 failed. The 4 switch-off tests are skipped here |
+| Browser suite, switch off | **4 passed**, 0 failed |
+| Twelve UAT journeys on the HTTPS phone stack, emulated iPhone 13 | **12 of 12** |
+| Portal build, switch on and off | Both build |
 
-The browser suite checks names for controls and one main heading per page. It is not a full accessibility audit; no such tool is installed and none was added.
+After the backend regression, one line of a UAT-only script and its test changed (P-1 in file 06). The UAT tool tests were run again: 25 of 25.
+
+**One run was thrown away.** The first regression attempt left out `KYC_ENFORCEMENT=off`, which CI sets, so 16 tests failed on verification checks. With CI's settings none fails.
+
+**Keyboard and accessibility.** Tested with the keyboard alone: reach and open "Add", focus stays in the dialog, Escape closes it and focus returns, arrow keys move between tabs, a gym's milestones open and close. Every control has a name and each page one main heading. **Not done:** a screen reader (VoiceOver, TalkBack), a contrast tool, 200% text. Tabs and filter buttons are 36 px tall. No accessibility tool is installed and none was added.
 
 | Criterion | Backend test | Browser test |
 |---|---|---|
@@ -103,34 +109,14 @@ The browser suite checks names for controls and one main heading per page. It is
 | P1-13 Phones and Swahili placeholders | n/a | Phone suite, three sizes |
 | P1-14 One account, two businesses | PR-14 | n/a |
 | P1-15 Source fixed | PR-15 | n/a |
+| Q1 Payment, settlement and revenue kept apart | PR-V1, PR-V2 | The first transaction |
+| Q2 Contact source, do-not-contact | PR-C2 | Contacts |
 
-**What the tests caught, now fixed:** an existing safety test requires every new reader of payment records to use the shared "member payments only" rule. The first version of the revenue milestone had its own. It now uses the shared rule.
+**What the tests caught, now fixed:** an existing safety test requires every new reader of payment records to use the shared "member payments only" rule. The first version of the transaction milestone had its own.
 
-## 6. UAT scenarios
+## 6. UAT
 
-Use an isolated database and made-up businesses. Three staff accounts: **Officer A**, **Officer B** (`partner_relations`), **Manager** (`partner_relations_manage`).
-
-| # | As | Do | Expect |
-|---|---|---|---|
-| U1 | Officer A | Add a business that is not on FitFlex. Source: referral | It opens, assigned to A. It says no gym is linked |
-| U2 | Officer A | Add a contact, record a call answered "Interested", plan a visit for tomorrow | All three show. The visit is in Follow-ups under "Coming up" |
-| U3 | Officer A | Change stage from Identified to Meeting | A reason is required. The change is in the history |
-| U4 | Officer A | Correct the call | The first entry stays, marked "Corrected later" |
-| U5 | Officer A | Record a call answered "Asked us to stop" for that contact | The contact shows "Do not contact" |
-| U6 | Officer A | Inbox: review a gym its owner registered, not verified | "Open for business, but the owner is not verified". Not activated. Draft and permission "Does not apply" |
-| U7 | Officer A | Add that gym as a new relationship | It leaves the inbox. "Converted" cannot be chosen |
-| U8 | Officer B | Try to link the same gym to another business | Not offered in the search; refused if tried directly |
-| U9 | Officer A | Open a relationship with a directory draft. In the directory, record the owner's yes and publish. Reload | Draft: "Before, not now". Permission and published: "Yes" with dates |
-| U10 | Officer A | One business, two gyms, one with a verified owner | "1 of 2 places activated". "Converted" cannot be chosen |
-| U11 | Staff with KYC, then Officer A | Approve the second owner. Reload | "All 2 places activated". "Converted" can be chosen |
-| U12 | Staff with gyms, then Officer A | Suspend one gym. Reload | That gym: activated "Before, not now" with the old date; members can buy or visit "No". "1 of 2". Still marked converted on its date |
-| U13 | Officer B | Open the link to A's relationship | "Not found, or a colleague looks after it" |
-| U14 | Manager, then Officer B | Manager assigns U1 to nobody. B opens it | No contacts, no notes, a "Take it" button. After taking it, they show |
-| U15 | Manager | Close it as declined, then reopen | A reason each time. Open follow-ups are cancelled. An officer has no "Reopen" |
-| U16 | Manager | Erase the contact and a note | The words are gone; that it happened stays |
-| U17 | Staff with only gyms, directory, KYC or payments | Look for the page | No menu item; the address sends them away |
-| U18 | Officer A | On a phone, from Follow-ups: open, record the visit, plan the next one | Everything fits; no sideways scrolling except inside the board |
-| U19 | Anyone | Build with the flags off | No page, menu item or permission. Every route answers "feature_disabled" |
+The checklist, accounts, made-up records, reset steps and defect register are in [06-p1-founder-uat.md](06-p1-founder-uat.md). It replaces the earlier list here.
 
 ## 7. Screenshots
 
@@ -156,29 +142,35 @@ In [p1-screenshots/](p1-screenshots/). Made-up businesses, test database.
 | Phone: record a visit | [21-record-visit-small](p1-screenshots/p1-21-record-visit-small.png) |
 | Phone: a relationship | [22-relationship-small](p1-screenshots/p1-22-relationship-small.png) |
 | iPhone size: a relationship | [22-relationship-iphone](p1-screenshots/p1-22-relationship-iphone.png) |
+| Phone stack: an activated gym | [31-phone-activated](p1-screenshots/p1-31-phone-activated.png) |
+| Phone stack: what the money records show | [32-phone-records-show](p1-screenshots/p1-32-phone-records-show.png) |
+| Phone stack: "asked us to stop" | [33-phone-do-not-contact](p1-screenshots/p1-33-phone-do-not-contact.png) |
+| Phone stack: follow-ups | [34-phone-follow-ups](p1-screenshots/p1-34-phone-follow-ups.png) |
 
 ## 8. Feature flags
 
 | Flag | Where | Default | Now |
 |---|---|---|---|
 | `PARTNER_RELATIONSHIPS` | Backend (BFast) | Off | Not set anywhere |
-| `NEXT_PUBLIC_PARTNER_RELATIONSHIPS` | Portal build | Off | Not set anywhere. **It is not in the deploy workflow yet**, so it cannot be switched on in the live portal until that one line is added |
+| `NEXT_PUBLIC_PARTNER_RELATIONSHIPS` | Portal build | Off | In the deploy workflow in the portal pull request, defaulting to `false` (Q3). The repository variable is not set |
 
 No existing flag was changed or switched on.
 
 ## 9. Known limitations and remaining risks
 
-**Your decisions**
+**Your decisions, 30 December 2026**
 
-| # | Decision | Why it matters |
+| # | Decision | Done |
 |---|---|---|
-| Q1 | What counts as "first recognised revenue"? | FitFlex has no accounting definition. P1 uses a member's confirmed payment for the gym's own plan or pass, or an approved live settlement |
-| Q2 | How long are contacts and notes kept, and what are people told? | Needed before real contacts are entered (D7). Privacy texts are still drafts pending Tanzanian counsel |
-| Q3 | May the portal flag be added to the deploy workflow? | CI/CD changes need your approval |
+| Q1 | "First qualifying commercial transaction"; payments, settlements and revenue kept apart; no new accounting | Yes. FitFlex records no earning per payment, so "monetized" always says "not recorded" |
+| Q2 | Only needed business contacts, with source, access limits, do-not-contact, correction and erasure | Yes. **Still open:** privacy wording (counsel) and how long to keep records. No real contacts until both are settled |
+| Q3 | One line in the deploy workflow, off by default | Yes. Nothing deployed or enabled |
 
 **Limits**
 
-- Nobody has used it on a real phone or in Safari. Phones were emulated in Chromium.
+- Nobody has used it on a real phone or in Safari yet. Phones were emulated in Chromium.
+- A person is recognised as having asked us to stop by the same phone number or email. A different number is not recognised.
+- No portal screen suspends a gym, so UAT journey 7 uses an operator command.
 - Swahili is a marked placeholder in English. A native speaker must write it.
 - Self-registration and opening through KYC write no gym history today, so some milestone dates are shown as "date not recorded" or leave out who approved the gym.
 - "Bookable" repeats the platform's own answer. The existing rule lets a self-registered, unverified gym sell its own plans. P1 reports it and changes nothing (D11).

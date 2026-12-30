@@ -3,7 +3,7 @@
 | Phase | Status | Read |
 |---|---|---|
 | P0 discovery | Approved with amendments, 30 December 2026 | Files 00 to 03, below |
-| **P1 relationship core** | Built, tested, switched off. **Waiting for the founder's UAT and approval.** Not merged, not deployed | [04-p1-design.md](04-p1-design.md), [05-p1-closure.md](05-p1-closure.md) |
+| **P1 relationship core** | Conditional technical acceptance, 30 December 2026. **Ready for the founder's UAT on real phones.** Switched off, not merged, not deployed | [04-p1-design.md](04-p1-design.md), [05-p1-closure.md](05-p1-closure.md), [06-p1-founder-uat.md](06-p1-founder-uat.md) |
 | P2 and later | Not authorised | [05-p1-closure.md](05-p1-closure.md) §10 |
 
 Where file 02 and file 04 differ, file 04 wins.
